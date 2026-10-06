@@ -41,8 +41,11 @@ def validator(root,store):
             if any(json.dumps(x['brief'],sort_keys=True) in d for x in holdout): raise Gate('HOLDOUT_OVERLAP')
         clean={k:v for k,v in os.environ.items() if k.upper() in ('PATH','SYSTEMROOT','WINDIR','TEMP','TMP')}
         if any(p.endswith('.py') for p in merged):
-            proc=subprocess.run([sys.executable,'-I',str(Path(root)/'product_checks.py')],
-                input=json.dumps({'files':merged}),text=True,capture_output=True,env=clean,timeout=30)
+            try:
+                proc=subprocess.run([sys.executable,'-I',str(Path(root)/'product_checks.py')],
+                    input=json.dumps({'files':merged}),text=True,capture_output=True,env=clean,timeout=30)
+            except subprocess.TimeoutExpired:
+                raise Gate('PRODUCT_EXECUTION_TIMEOUT') from None
             try: outcome=json.loads(proc.stdout)
             except ValueError: raise Gate('PRODUCT_ACCEPTANCE_FAILED') from None
             if proc.returncode: raise Gate('PRODUCT_ACCEPTANCE_FAILED')
