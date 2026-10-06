@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generation": 6,
-  "status": "BLOCKED",
+  "generation": 7,
+  "status": "READY",
   "next_step": 0,
   "completed": [],
-  "blocker": "SECRET_IN_ARTIFACT",
-  "updated_at": "2026-10-06T17:14:36.018765Z",
+  "blocker": null,
+  "updated_at": "2026-10-06T17:17:12.370769Z",
   "linear_outbox": [],
   "public_release_allowed": false
 }
