@@ -431,7 +431,8 @@ class Worker:
         try: self.store.report_snapshot(cp)
         except (Gate,Transient): self.journal.event('report_snapshot_pending','integration')
         # Linear uses an explicit writable key only. No borrowing UI credentials.
-        key=os.environ.get('LINEAR_WRITE_API_KEY')
+        from credentials import linear_write_key
+        key=linear_write_key()
         if not key or not cp['linear_outbox']: return
         from integrations import flush_linear
         try: remaining=flush_linear(self.config,key,cp['linear_outbox'])
