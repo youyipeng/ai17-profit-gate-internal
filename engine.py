@@ -5,6 +5,7 @@ import hashlib
 import json
 import os
 import re
+import shutil
 import sqlite3
 import subprocess
 import threading
@@ -236,11 +237,19 @@ class CodexModel:
                     'Only allowed files: benchmarks/raw-model.json and specs/baseline-protocol.md. '+step['instruction']+'\nBRIEFS:\n'+context)
         inference=self.runtime/'inference'
         inference.mkdir(exist_ok=True)
-        cmd=[self.config['codex_binary'],'exec','--ignore-user-config','--ignore-rules','--ephemeral','--skip-git-repo-check',
+        binary=self.config['codex_binary']
+        if not Path(binary).is_file():
+            binary=shutil.which(binary)
+            if not binary and os.name=='nt':
+                installed=Path(os.environ.get('LOCALAPPDATA',''))/'OpenAI/Codex/bin'
+                candidates=[p for p in installed.glob('*/codex.exe') if p.is_file()]
+                if candidates: binary=str(max(candidates,key=lambda p:p.stat().st_mtime))
+            if not binary: raise Gate('MODEL_RUNTIME_MISSING')
+        cmd=[binary,'exec','--ignore-user-config','--ignore-rules','--ephemeral','--skip-git-repo-check',
              '-C',str(inference),'-s','read-only','--json','--color','never','--output-schema',str(self.root/'config/result-schema.json'),
              '-o',str(output),'-c','approval_policy="never"','-c','mcp_servers={}',
              '-c','web_search="'+('disabled' if step['id']=='baseline-comparison-v01' else 'live')+'"']
-        for feature in ('apps','plugins','shell_tool','unified_exec','multi_agent','browser_use','computer_use','image_generation','workspace_dependencies','skill_search','sleep_tool'):
+        for feature in ('apps','plugins','shell_tool','unified_exec','multi_agent','browser_use','computer_use','image_generation','view_image','workspace_dependencies','skill_search','sleep_tool'):
             cmd+=['-c','features.'+feature+'=false']
         cmd+=['-']
         log=self.runtime/(step['id']+'-model.jsonl')
