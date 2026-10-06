@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generation": 11,
+  "generation": 12,
   "status": "READY",
-  "next_step": 1,
+  "next_step": 2,
   "completed": [
     {
       "id": "reuse-license-v01",
@@ -15,10 +15,30 @@
       "validation": {
         "fixed_tests": 0
       }
+    },
+    {
+      "id": "profit-math-v01",
+      "at": "2026-10-06T17:26:17.545162Z",
+      "hashes": {
+        "product/profit.py": "724ed85cee15242b290fa2a0fd31d15926badc86cdfba44341b3b9a1b720346f",
+        "specs/profit-math.md": "0b785360daa0b2642576216147eabce017b6422621a2ea2cada4ad39e95644cc",
+        "benchmarks/profit-vectors.json": "afb45c4ebfaeaf585423ab7716f1752c093c7258d813a77862e15417e220f30c",
+        "runtime/receipts/profit-math-v01.json": "39ed0b6bb2a78c3a3cce94bafac770008f6bc73d495b7b81a2b5e3a8e60e512a"
+      },
+      "validation": {
+        "fixed_tests": 22
+      }
     }
   ],
   "blocker": null,
-  "updated_at": "2026-10-06T17:24:10.780906Z",
-  "linear_outbox": [],
+  "updated_at": "2026-10-06T17:26:17.546161Z",
+  "linear_outbox": [
+    {
+      "key": "AI17-profit-math-v01",
+      "step": "profit-math-v01",
+      "generation": 12,
+      "at": "2026-10-06T17:26:17.546161Z"
+    }
+  ],
   "public_release_allowed": false
 }

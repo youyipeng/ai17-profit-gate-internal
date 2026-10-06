@@ -1,0 +1,18 @@
+[
+  {"id":"zero","costs":{"labor":"0","api_saas":"0","hosting":"0","qa":"0","deployment":"0","maintenance_reserve":"0","risk_contingency":"0"},"fee":"0","margin":"0","expected":"0.00"},
+  {"id":"all-categories","costs":{"labor":"100","api_saas":"20","hosting":"10","qa":"30","deployment":"15","maintenance_reserve":"20","risk_contingency":"5"},"fee":"0.10","margin":"0.20","expected":"285.72"},
+  {"id":"recurring-quotient","costs":{"labor":"100","api_saas":"0","hosting":"0","qa":"0","deployment":"0","maintenance_reserve":"0","risk_contingency":"0"},"fee":"0.10","margin":"0.20","expected":"142.86"},
+  {"id":"exact-cent","costs":{"labor":"100","api_saas":"0","hosting":"0","qa":"0","deployment":"0","maintenance_reserve":"0","risk_contingency":"0"},"fee":"0.20","margin":"0.30","expected":"200.00"},
+  {"id":"subcent-up","costs":{"labor":"0.001","api_saas":"0","hosting":"0","qa":"0","deployment":"0","maintenance_reserve":"0","risk_contingency":"0"},"fee":"0","margin":"0","expected":"0.01"},
+  {"id":"above-cent-boundary","costs":{"labor":"1.000000000000000000000000000001","api_saas":"0","hosting":"0","qa":"0","deployment":"0","maintenance_reserve":"0","risk_contingency":"0"},"fee":"0","margin":"0","expected":"1.01"},
+  {"id":"near-unit-rate-sum","costs":{"labor":"1","api_saas":"0","hosting":"0","qa":"0","deployment":"0","maintenance_reserve":"0","risk_contingency":"0"},"fee":"0.499999999999999999999999999999","margin":"0.5","expected":"1000000000000000000000000000000.00"},
+  {"id":"missing-key","costs":{"labor":"1","api_saas":"0","hosting":"0","qa":"0","deployment":"0","maintenance_reserve":"0"},"fee":"0","margin":"0","error":true},
+  {"id":"unknown-key","costs":{"labor":"1","api_saas":"0","hosting":"0","qa":"0","deployment":"0","maintenance_reserve":"0","risk_contingency":"0","hours":"1"},"fee":"0","margin":"0","error":true},
+  {"id":"negative-cost","costs":{"labor":"-0.01","api_saas":"0","hosting":"0","qa":"0","deployment":"0","maintenance_reserve":"0","risk_contingency":"0"},"fee":"0","margin":"0","error":true},
+  {"id":"nan-cost","costs":{"labor":"NaN","api_saas":"0","hosting":"0","qa":"0","deployment":"0","maintenance_reserve":"0","risk_contingency":"0"},"fee":"0","margin":"0","error":true},
+  {"id":"infinite-cost","costs":{"labor":"Infinity","api_saas":"0","hosting":"0","qa":"0","deployment":"0","maintenance_reserve":"0","risk_contingency":"0"},"fee":"0","margin":"0","error":true},
+  {"id":"rate-sum-one","costs":{"labor":"1","api_saas":"0","hosting":"0","qa":"0","deployment":"0","maintenance_reserve":"0","risk_contingency":"0"},"fee":"0.4","margin":"0.6","error":true},
+  {"id":"fee-one","costs":{"labor":"1","api_saas":"0","hosting":"0","qa":"0","deployment":"0","maintenance_reserve":"0","risk_contingency":"0"},"fee":"1","margin":"0","error":true},
+  {"id":"negative-margin","costs":{"labor":"1","api_saas":"0","hosting":"0","qa":"0","deployment":"0","maintenance_reserve":"0","risk_contingency":"0"},"fee":"0","margin":"-0.1","error":true},
+  {"id":"nonfinite-rate","costs":{"labor":"1","api_saas":"0","hosting":"0","qa":"0","deployment":"0","maintenance_reserve":"0","risk_contingency":"0"},"fee":"NaN","margin":"0","error":true}
+]
