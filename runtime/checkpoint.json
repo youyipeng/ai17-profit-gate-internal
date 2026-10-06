@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generation": 2,
-  "status": "BLOCKED",
+  "generation": 3,
+  "status": "READY",
   "next_step": 0,
   "completed": [],
-  "blocker": "AUTH_PERMISSION",
-  "updated_at": "2026-10-06T17:08:07.177396Z",
+  "blocker": null,
+  "updated_at": "2026-10-06T17:09:14.391420Z",
   "linear_outbox": [],
   "public_release_allowed": false
 }
