@@ -7,7 +7,8 @@ from engine import Gate
 
 
 def fixture_shape(cases,minimum):
-    if not isinstance(cases,list) or len(cases)<minimum: raise Gate('BENCHMARK_CASE_COUNT')
+    if not isinstance(cases,list): raise Gate('BENCHMARK_TOP_LEVEL_ARRAY_REQUIRED')
+    if len(cases)<minimum: raise Gate('BENCHMARK_CASE_COUNT')
     try:
         ids=[x['id'] for x in cases]
         if len(ids)!=len(set(ids)): raise Gate('BENCHMARK_DUPLICATE_ID')
