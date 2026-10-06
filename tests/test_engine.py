@@ -1,0 +1,97 @@
+import copy
+import json
+import tempfile
+import unittest
+from pathlib import Path
+from engine import Worker, Gate, Transient, ProcessLock, initial_checkpoint, proposal_files, validate_checkpoint, validate_python
+
+
+class MemoryStore:
+    def __init__(self):
+        self.cp=initial_checkpoint(); self.artifacts={}; self.head='initial'; self.ambiguous=False
+    def load(self): return self.head,copy.deepcopy(self.cp)
+    def files(self,paths,head): return {p:self.artifacts.get(p,'frozen-source') for p in paths}
+    def publish(self,head,files,cp):
+        if head!=self.head: raise Transient('CONFLICT')
+        self.artifacts.update(files); self.cp=copy.deepcopy(cp); self.head=str(cp['generation'])
+        if self.ambiguous: self.ambiguous=False; raise Transient('LOST_REPLY')
+        return self.head
+    def report_snapshot(self,cp): pass
+
+
+class Model:
+    def __init__(self,blocked=False): self.calls=[]; self.blocked=blocked
+    def execute(self,step,context,repair=None):
+        self.calls.append(step['id'])
+        if self.blocked: return {'status':'BLOCKED','gate':'MISSING_INPUT','summary':'','files':[]}
+        return {'status':'SUCCESS','gate':'NONE','summary':'fixture',
+            'files':[{'path':p,'content':'artifact'} for p in step['paths']]}
+
+
+class EngineTests(unittest.TestCase):
+    def setUp(self):
+        self.tmp=tempfile.TemporaryDirectory(); self.addCleanup(self.tmp.cleanup)
+        self.store=MemoryStore(); self.model=Model()
+        self.worker=Worker({},Path(self.tmp.name),Path(__file__).resolve().parents[1],self.store,self.model)
+        self.addCleanup(self.worker.journal.db.close)
+        self.worker.plan=[{'id':'first','paths':['specs/first.md']},{'id':'second','paths':['specs/second.md']},{'id':'third','paths':['specs/third.md']}]
+    def test_two_successes_continue_without_user_input(self):
+        self.worker.run(maximum=2)
+        self.assertEqual(self.model.calls,['first','second'])
+        self.assertEqual(self.store.cp['next_step'],2)
+        self.assertEqual(len(self.store.cp['completed']),2)
+    def test_recovery_after_remote_success_local_ack_lost(self):
+        self.store.ambiguous=True
+        with self.assertRaises(Transient): self.worker.one()
+        recovered=Worker({},Path(self.tmp.name),self.worker.root,self.store,self.model)
+        self.addCleanup(recovered.journal.db.close)
+        recovered.plan=self.worker.plan
+        recovered.one()
+        self.assertEqual(self.model.calls,['first','second'])
+        self.assertEqual([x['id'] for x in self.store.cp['completed']],['first','second'])
+    def test_prepared_result_survives_validation_restart(self):
+        def fail(*a): raise Gate('PRODUCT_UNSAFE_CODE')
+        self.worker.validator=fail
+        with self.assertRaises(Gate): self.worker.one()
+        self.worker.validator=None
+        self.worker.one()
+        self.assertEqual(self.model.calls,['first'])
+    def test_blocked_has_no_inference_and_explicit_resume(self):
+        self.worker.block('MISSING_INPUT'); self.worker.run()
+        self.assertEqual(self.model.calls,[])
+        self.worker.one(resume=True); self.worker.one()
+        self.assertEqual(self.model.calls,['first'])
+    def test_model_gate_never_publishes_fake_success(self):
+        self.model.blocked=True; self.worker.run()
+        self.assertEqual(self.store.cp['status'],'BLOCKED')
+        self.assertEqual(self.store.cp['next_step'],0)
+        self.assertEqual(self.store.cp['blocker'],'MISSING_INPUT')
+    def test_stop_marker_prevents_next_step(self):
+        (Path(self.tmp.name)/'STOP').touch(); self.worker.run()
+        self.assertEqual(self.model.calls,[])
+    def test_duplicate_worker_lock_is_rejected(self):
+        path=Path(self.tmp.name)/'lock'
+        with ProcessLock(path):
+            with self.assertRaises(Gate):
+                with ProcessLock(path): pass
+    def test_hash_tampering_stops_before_model_call(self):
+        self.worker.one(); self.store.artifacts['specs/first.md']='changed'
+        with self.assertRaisesRegex(Gate,'ARTIFACT_HASH_MISMATCH'): self.worker.one()
+        self.assertEqual(self.model.calls,['first'])
+    def test_corrupt_checkpoint_never_resets(self):
+        cp=initial_checkpoint(); cp['next_step']=2
+        with self.assertRaises(Gate): validate_checkpoint(cp)
+    def test_path_escape_and_secret_rejected(self):
+        step=self.worker.plan[0]
+        for path,content in [('../../auth.json','bad'),('specs/first.md','ghp_'+'a'*30)]:
+            with self.assertRaises(Gate): proposal_files(step,{'status':'SUCCESS','gate':'NONE','files':[{'path':path,'content':content}]})
+    def test_product_code_cannot_read_files_or_introspect(self):
+        for text in ["from os import environ", "open('auth.json')", "def f():\n return (1).__class__", "x = __import__('os')", "def f():\n return getattr(1, 'secret')"]:
+            with self.assertRaises(Gate): validate_python(text)
+    def test_public_release_is_never_automatic(self):
+        self.worker.run(maximum=3); self.worker.one()
+        self.assertEqual(self.store.cp['blocker'],'BENCHMARK_GATE_FAILED_BASELINE')
+        self.assertFalse(self.store.cp['public_release_allowed'])
+
+
+if __name__=='__main__': unittest.main()

@@ -1,2 +1,15 @@
-# ai17-profit-gate-internal
-Private AI-17 continuous state-machine worker and internal benchmark-gated product artifacts.
+# AI-17 private continuous executor
+
+This repository owns the worker, product specifications, executable product modules, test cases and checkpoint. The existing ops reporter remains responsible only for hourly Slack delivery.
+
+The worker performs one bounded inference, validates it, atomically publishes artifacts and the next checkpoint to the private GitHub branch, then immediately runs the next step. The local SQLite journal caches prepared model results. A process lock prevents concurrent workers. GitHub checkpoint recovery handles interruption after remote publication and before local acknowledgement. No model has write, shell, plugin, MCP or subagent tools; it returns a constrained JSON proposal. Only trusted code handles persistence.
+
+Runtime: Python 3.9+, existing Codex CLI account authentication, existing Git credential manager. No subscription purchase or secret copied to chat/GitHub. Local machine must remain awake with network access. Login-triggered Task Scheduler restarts the process; loss of power resumes on login. This is a local always-running worker, not cloud 24/7 availability.
+
+`python -m unittest discover -s tests -v` runs meaningful state recovery, de-duplication, gate and product acceptance tests. `python worker.py --config PATH` starts the loop, `--status` reads checkpoint, `--resume` explicitly retries a blocked checkpoint. Place `STOP` in the private runtime directory to request stop at the next safe boundary. Health lives at localhost `/health` and `/ready`; no secrets or proposal text appear there.
+
+Only milestones enter the Linear outbox. If `LINEAR_WRITE_API_KEY` is absent, pending milestones remain durable, without stopping product work. The read-only existing Linear key cannot perform writes. The reporter receives a sanitized checkpoint snapshot on its ops-state branch and includes it in the existing hourly message. The worker never posts Slack messages.
+
+All artifacts are internal candidates. Public release remains blocked until every required benchmark gate passes AND explicit public release confirmation is supplied. Synthetic holdout fixtures are separate from development fixtures; they are not actual client calibration and cannot prove broad empirical superiority. Baseline inference does not receive target labels or AI-17 instructions.
+
+Authentication expiry, account permissions, material license ambiguity, required missing input, failed benchmark or public release approval become explicit BLOCKED checkpoints. Temporary network outages use bounded exponential backoff; they never mark a step completed. Validated successes continue without a timer delay.
