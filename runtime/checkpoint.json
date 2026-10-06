@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generation": 9,
-  "status": "READY",
+  "generation": 10,
+  "status": "BLOCKED",
   "next_step": 1,
   "completed": [
     {
@@ -17,8 +17,8 @@
       }
     }
   ],
-  "blocker": null,
-  "updated_at": "2026-10-06T17:20:20.732246Z",
+  "blocker": "PRODUCT_UNSAFE_CODE",
+  "updated_at": "2026-10-06T17:21:58.145164Z",
   "linear_outbox": [],
   "public_release_allowed": false
 }
