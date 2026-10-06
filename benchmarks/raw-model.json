@@ -1,0 +1,14 @@
+[
+  {"id":"h_7c2e91b4","decision":"REVIEW","reasons":["Budget covers listed costs, but fees leave less profit than the stated margin target; review pricing or scope."]},
+  {"id":"h_b4086f2a","decision":"REVIEW","reasons":["Budget equals listed costs before fees, leaving no profit and a loss after fees; revise commercial terms."]},
+  {"id":"h_09d37ae6","decision":"REVIEW","reasons":["Fees leave profit below the stated margin target, and delivery complexity warrants closer review."]},
+  {"id":"h_e5620cb9","decision":"REVIEW","reasons":["Administrator authorization must be established before proceeding."]},
+  {"id":"h_31a9df70","decision":"REVIEW","reasons":["Production operating requirements remain unknown despite verified reuse."]},
+  {"id":"h_8f6042cd","decision":"SKIP","reasons":["The license prohibits the intended commercial use."]},
+  {"id":"h_2ab785e1","decision":"SKIP","reasons":["The stated budget is far below estimated delivery costs; API capability is also unverified."]},
+  {"id":"h_c1904a8f","decision":"REVIEW","reasons":["Sensitive-data processing boundaries require clarification."]},
+  {"id":"h_64eab307","decision":"REVIEW","reasons":["Hosting ownership and deployment responsibility must be assigned."]},
+  {"id":"h_a7d2306b","decision":"REVIEW","reasons":["Maintenance and incident-response ownership remain unresolved."]},
+  {"id":"h_503be9d2","decision":"REVIEW","reasons":["Unresolved exception scope and delivery assumptions prevent a dependable commitment."]},
+  {"id":"h_d86f14c0","decision":"SKIP","reasons":["Irreversible settlement actions lack human review and an acceptable fallback."]}
+]
