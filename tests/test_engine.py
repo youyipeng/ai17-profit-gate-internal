@@ -92,6 +92,15 @@ class EngineTests(unittest.TestCase):
         self.worker.run(maximum=3); self.worker.one()
         self.assertEqual(self.store.cp['blocker'],'BENCHMARK_GATE_FAILED_BASELINE')
         self.assertFalse(self.store.cp['public_release_allowed'])
+    def test_resolved_model_gate_retries_once(self):
+        self.model.blocked=True; self.worker.run()
+        self.model.blocked=False; self.worker.one(resume=True); self.worker.one()
+        self.assertEqual(self.model.calls,['first','first'])
+        self.assertEqual(self.store.cp['next_step'],1)
+    def test_queue_change_cannot_reuse_wrong_checkpoint(self):
+        self.worker.one(); self.worker.plan[0]['id']='different-step'
+        with self.assertRaisesRegex(Gate,'CHECKPOINT_PLAN_MISMATCH'): self.worker.one()
+        self.assertEqual(self.model.calls,['first'])
 
 
 if __name__=='__main__': unittest.main()

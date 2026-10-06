@@ -287,10 +287,12 @@ def proposal_files(step, result):
 def validate_python(text):
     try: tree=ast.parse(text)
     except SyntaxError: raise Gate('PRODUCT_SYNTAX') from None
-    forbidden=(ast.Import,ast.With,ast.AsyncWith,ast.AsyncFunctionDef,ast.Await,ast.ClassDef,ast.Global,ast.Nonlocal)
+    forbidden=(ast.With,ast.AsyncWith,ast.AsyncFunctionDef,ast.Await,ast.ClassDef,ast.Global,ast.Nonlocal)
     banned={'eval','exec','compile','open','input','globals','locals','vars','getattr','setattr','delattr','hasattr','breakpoint','dir','type','object','super','help','exit','quit','memoryview'}
     for node in ast.walk(tree):
         if isinstance(node,forbidden): raise Gate('PRODUCT_UNSAFE_CODE')
+        if isinstance(node,ast.Import) and any(x.name not in ('decimal','math') for x in node.names):
+            raise Gate('PRODUCT_UNSAFE_IMPORT')
         if isinstance(node,ast.ImportFrom) and (node.module not in ('decimal','math') or node.level or any(x.name.startswith('_') or x.name=='*' for x in node.names)):
             raise Gate('PRODUCT_UNSAFE_IMPORT')
         if isinstance(node,ast.Name) and (node.id.startswith('__') or node.id in banned): raise Gate('PRODUCT_UNSAFE_CODE')
@@ -301,10 +303,12 @@ def validate_python(text):
         if isinstance(node,ast.FunctionDef):
             if node.decorator_list or any(any(isinstance(x,ast.Call) for x in ast.walk(d)) for d in node.args.defaults+node.args.kw_defaults if d is not None):
                 raise Gate('PRODUCT_UNSAFE_CODE')
-        elif isinstance(node,(ast.ImportFrom,ast.Expr)):
+        elif isinstance(node,(ast.Import,ast.ImportFrom,ast.Expr)):
             if isinstance(node,ast.Expr) and not isinstance(node.value,ast.Constant): raise Gate('PRODUCT_UNSAFE_CODE')
         elif isinstance(node,(ast.Assign,ast.AnnAssign)):
-            if any(isinstance(x,ast.Call) for x in ast.walk(node)): raise Gate('PRODUCT_UNSAFE_CODE')
+            for call in (x for x in ast.walk(node) if isinstance(x,ast.Call)):
+                if not isinstance(call.func,ast.Name) or call.func.id!='Decimal' or len(call.args)!=1 or call.keywords or not isinstance(call.args[0],ast.Constant):
+                    raise Gate('PRODUCT_UNSAFE_CODE')
         else: raise Gate('PRODUCT_UNSAFE_CODE')
 
 
@@ -341,6 +345,8 @@ class Worker:
         head,cp=self.store.load()
         self.update_health(cp)
         if cp['next_step']>len(self.plan): raise Gate('CHECKPOINT_PLAN_MISMATCH')
+        if [x['id'] for x in cp['completed']] != [x['id'] for x in self.plan[:cp['next_step']]]:
+            raise Gate('CHECKPOINT_PLAN_MISMATCH')
         if cp['status']=='BLOCKED' and not resume: return False
         if resume and cp['status']=='BLOCKED':
             cp.update(status='READY',blocker=None,generation=cp['generation']+1,updated_at=now())
@@ -355,7 +361,7 @@ class Worker:
             self.store.publish(head,{},cp); self.update_health(cp)
             return False
         step=self.plan[cp['next_step']]
-        key=step['id']+':'+digest(json.dumps([x['hashes'] for x in cp['completed']],sort_keys=True))
+        key=step['id']+':'+digest(json.dumps({'step':step,'inputs':[x['hashes'] for x in cp['completed']]},sort_keys=True))
         self.health.update(status='RUNNING',active_step=step['id'],updated_at=now())
         context=self.context(cp,head,step)
         result=self.journal.cached(key)
