@@ -151,22 +151,24 @@ def validate_checkpoint(cp):
 
 class Journal:
     def __init__(self, path):
-        self.db=sqlite3.connect(str(path))
+        self.db=sqlite3.connect(str(path),check_same_thread=False)
+        self.lock=threading.Lock()
         self.db.execute('PRAGMA journal_mode=WAL')
         self.db.execute('PRAGMA synchronous=FULL')
         self.db.executescript('CREATE TABLE IF NOT EXISTS prepared (id TEXT PRIMARY KEY, content TEXT NOT NULL);'
                              'CREATE TABLE IF NOT EXISTS events (n INTEGER PRIMARY KEY, at TEXT, kind TEXT, step TEXT);')
 
     def cached(self, key):
-        row=self.db.execute('SELECT content FROM prepared WHERE id=?',(key,)).fetchone()
+        with self.lock:
+            row=self.db.execute('SELECT content FROM prepared WHERE id=?',(key,)).fetchone()
         return json.loads(row[0]) if row else None
 
     def save(self, key, result):
-        with self.db:
+        with self.lock,self.db:
             self.db.execute('INSERT OR REPLACE INTO prepared VALUES (?,?)',(key,json.dumps(result)))
 
     def event(self, kind, step):
-        with self.db:
+        with self.lock,self.db:
             self.db.execute('INSERT INTO events (at,kind,step) VALUES (?,?,?)',(now(),kind,step))
 
 
@@ -259,7 +261,7 @@ class CodexModel:
         return result
 
 
-SECRET = re.compile(r'(?:gh[pousr]_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|xox[baprs]-[A-Za-z0-9-]{15,}|sk-[A-Za-z0-9_-]{20,}|lin_api_[A-Za-z0-9]{15,}|-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----)')
+SECRET = re.compile(r'(?<![A-Za-z0-9_])(?:gh[pousr]_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|xox[baprs]-[A-Za-z0-9-]{15,}|sk-[A-Za-z0-9_-]{20,}|lin_api_[A-Za-z0-9]{15,}|-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----)')
 
 
 def proposal_files(step, result):
@@ -424,7 +426,6 @@ class Worker:
             try:
                 progress=self.one(resume=resume)
                 resume=False
-                self.integrations()
                 if not progress: return self.health
                 count+=1; failures=0
                 if maximum and count>=maximum: return self.health
@@ -432,7 +433,7 @@ class Worker:
             except Gate as error:
                 if error.code=='INTERRUPTED':
                     self.health.update(status='INTERRUPTED',blocker='STOP_REQUESTED'); return self.health
-                try: self.block(error.code); self.integrations()
+                try: self.block(error.code)
                 except (Gate,Transient): self.health.update(status='BLOCKED',blocker=error.code)
                 return self.health
             except Transient:

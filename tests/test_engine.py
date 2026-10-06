@@ -101,6 +101,10 @@ class EngineTests(unittest.TestCase):
         self.worker.one(); self.worker.plan[0]['id']='different-step'
         with self.assertRaisesRegex(Gate,'CHECKPOINT_PLAN_MISMATCH'): self.worker.one()
         self.assertEqual(self.model.calls,['first'])
+    def test_task_url_is_not_mistaken_for_api_secret(self):
+        step=self.worker.plan[0]
+        result={'status':'SUCCESS','gate':'NONE','files':[{'path':'specs/first.md','content':'https://example.org/automated-task-reminders-and-daily-recaps-for-teams'}]}
+        self.assertEqual(list(proposal_files(step,result)),['specs/first.md'])
 
 
 if __name__=='__main__': unittest.main()

@@ -4,7 +4,7 @@ import signal
 import threading
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
-from engine import Gate, ProcessLock, Worker
+from engine import Gate, Transient, ProcessLock, Worker
 from validation import validator
 
 
@@ -42,6 +42,14 @@ def main():
         with ProcessLock(runtime/'worker.lock'):
             server=health_server(worker,config.get('health_port',18117))
             signal.signal(signal.SIGINT,lambda *a:worker.model.stop.set())
+            sync_stop=threading.Event()
+            def sync():
+                while not sync_stop.is_set():
+                    try: worker.integrations()
+                    except (Gate,Transient): worker.health['reporting_snapshot']='pending'
+                    sync_stop.wait(60)
+            if not args.maximum:
+                threading.Thread(target=sync,daemon=True).start()
             try:
                 result=worker.run(args.resume,args.maximum)
                 print(json.dumps(result))
@@ -51,7 +59,7 @@ def main():
                         marker.unlink(); result=worker.run(resume=True)
                         print(json.dumps(result))
                     worker.model.stop.wait(5)
-            finally: server.shutdown()
+            finally: sync_stop.set(); server.shutdown()
     except Gate as e:
         print(json.dumps({'status':'BLOCKED','blocker':e.code}))
 
