@@ -1,0 +1,209 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AI-17 Reuse Evidence v0.1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "assessment_id", "assessed_on", "intended_use", "search_log", "evidence", "assets", "decision", "decision_reasons", "unknowns"],
+  "properties": {
+    "schema_version": {"const": "0.1"},
+    "assessment_id": {"type": "string", "minLength": 1},
+    "assessed_on": {"type": "string", "format": "date"},
+    "intended_use": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["models", "hosting_owner", "instance_owner", "credential_owner", "ui_access", "beneficiaries", "delivered_code"],
+      "properties": {
+        "models": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"enum": ["internal_operation", "paid_consulting", "source_distribution", "binary_distribution", "client_handoff", "provider_hosting", "embedding", "white_labeling", "platform_resale", "unknown"]}},
+        "hosting_owner": {"$ref": "#/$defs/fact"},
+        "instance_owner": {"$ref": "#/$defs/fact"},
+        "credential_owner": {"$ref": "#/$defs/fact"},
+        "ui_access": {"$ref": "#/$defs/fact"},
+        "beneficiaries": {"$ref": "#/$defs/fact"},
+        "delivered_code": {"$ref": "#/$defs/fact"}
+      }
+    },
+    "search_log": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["order", "query", "source", "retrieved_on", "result_urls", "outcome"],
+        "properties": {
+          "order": {"type": "integer", "minimum": 1},
+          "query": {"type": "string", "minLength": 1},
+          "source": {"type": "string", "minLength": 1},
+          "retrieved_on": {"type": "string", "format": "date"},
+          "result_urls": {"type": "array", "items": {"type": "string", "format": "uri"}},
+          "outcome": {"type": "string", "minLength": 1}
+        }
+      }
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "kind", "url", "retrieved_on", "locator", "version", "commit", "license_file", "supporting_summary", "limitations", "supersedes"],
+        "properties": {
+          "id": {"type": "string", "minLength": 1},
+          "kind": {"enum": ["license_text", "vendor_guidance", "official_docs", "template_listing", "asset_source", "dependency_manifest", "service_terms", "technical_validation", "internal_ownership"]},
+          "url": {"type": "string", "format": "uri"},
+          "retrieved_on": {"type": "string", "format": "date"},
+          "locator": {"type": "string", "minLength": 1},
+          "version": {"$ref": "#/$defs/fact"},
+          "commit": {"$ref": "#/$defs/fact"},
+          "license_file": {"$ref": "#/$defs/fact"},
+          "supporting_summary": {"type": "string", "minLength": 1},
+          "limitations": {"type": "array", "items": {"type": "string", "minLength": 1}},
+          "supersedes": {"$ref": "#/$defs/refs"}
+        }
+      }
+    },
+    "assets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "name", "role", "material", "materiality_reason", "selection", "original_url", "publisher", "version", "commit", "license_identifier", "license_file", "notice_status", "license_scope", "dependency_inventory", "dependency_ids", "compatibility", "permissions", "obligations", "reuse", "decision", "decision_reasons", "unknowns"],
+        "properties": {
+          "id": {"type": "string", "minLength": 1},
+          "name": {"type": "string", "minLength": 1},
+          "role": {"enum": ["template", "platform", "runtime", "connector", "dependency", "snippet", "media", "dataset", "model", "external_service", "internal_asset"]},
+          "material": {"type": "boolean"},
+          "materiality_reason": {"type": "string", "minLength": 1},
+          "selection": {"enum": ["candidate", "selected", "excluded"]},
+          "original_url": {"$ref": "#/$defs/fact"},
+          "publisher": {"$ref": "#/$defs/fact"},
+          "version": {"$ref": "#/$defs/fact"},
+          "commit": {"$ref": "#/$defs/fact"},
+          "license_identifier": {"$ref": "#/$defs/fact"},
+          "license_file": {"$ref": "#/$defs/fact"},
+          "notice_status": {"$ref": "#/$defs/fact"},
+          "license_scope": {"$ref": "#/$defs/fact"},
+          "dependency_inventory": {"$ref": "#/$defs/fact"},
+          "dependency_ids": {"$ref": "#/$defs/refs"},
+          "compatibility": {"$ref": "#/$defs/fact"},
+          "permissions": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["commercial_use", "modification", "source_distribution", "binary_distribution", "client_handoff", "provider_hosting", "embedding", "white_labeling", "platform_resale"],
+            "properties": {
+              "commercial_use": {"$ref": "#/$defs/permission"},
+              "modification": {"$ref": "#/$defs/permission"},
+              "source_distribution": {"$ref": "#/$defs/permission"},
+              "binary_distribution": {"$ref": "#/$defs/permission"},
+              "client_handoff": {"$ref": "#/$defs/permission"},
+              "provider_hosting": {"$ref": "#/$defs/permission"},
+              "embedding": {"$ref": "#/$defs/permission"},
+              "white_labeling": {"$ref": "#/$defs/permission"},
+              "platform_resale": {"$ref": "#/$defs/permission"}
+            }
+          },
+          "obligations": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["id", "description", "status", "evidence_refs", "unknown_reason"],
+              "properties": {
+                "id": {"type": "string", "minLength": 1},
+                "description": {"type": "string", "minLength": 1},
+                "status": {"enum": ["satisfied", "pending", "unknown", "not_applicable"]},
+                "evidence_refs": {"$ref": "#/$defs/refs"},
+                "unknown_reason": {"type": ["string", "null"]}
+              },
+              "allOf": [
+                {"if": {"properties": {"status": {"const": "unknown"}}}, "then": {"properties": {"unknown_reason": {"type": "string", "minLength": 1}}}},
+                {"if": {"properties": {"status": {"const": "satisfied"}}}, "then": {"properties": {"evidence_refs": {"minItems": 1}}}}
+              ]
+            }
+          },
+          "reuse": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["architecture", "connectors", "business_logic", "error_handling", "qa"],
+            "properties": {
+              "architecture": {"$ref": "#/$defs/band"},
+              "connectors": {"$ref": "#/$defs/band"},
+              "business_logic": {"$ref": "#/$defs/band"},
+              "error_handling": {"$ref": "#/$defs/band"},
+              "qa": {"$ref": "#/$defs/band"}
+            }
+          },
+          "decision": {"enum": ["PASS", "REVIEW", "SKIP"]},
+          "decision_reasons": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}},
+          "unknowns": {"type": "array", "items": {"$ref": "#/$defs/unknown"}}
+        }
+      }
+    },
+    "decision": {"enum": ["PASS", "REVIEW", "SKIP"]},
+    "decision_reasons": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}},
+    "unknowns": {"type": "array", "items": {"$ref": "#/$defs/unknown"}}
+  },
+  "$defs": {
+    "refs": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+    "fact": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status", "value", "evidence_refs", "reason"],
+      "properties": {
+        "status": {"enum": ["known", "unknown", "not_applicable"]},
+        "value": {"type": ["string", "null"]},
+        "evidence_refs": {"$ref": "#/$defs/refs"},
+        "reason": {"type": ["string", "null"]}
+      },
+      "allOf": [
+        {"if": {"properties": {"status": {"const": "known"}}}, "then": {"properties": {"value": {"type": "string", "minLength": 1}, "evidence_refs": {"minItems": 1}}}},
+        {"if": {"properties": {"status": {"enum": ["unknown", "not_applicable"]}}}, "then": {"properties": {"value": {"type": "null"}, "reason": {"type": "string", "minLength": 1}}}}
+      ]
+    },
+    "permission": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status", "scope", "evidence_refs", "obligation_ids", "unknown_reason"],
+      "properties": {
+        "status": {"enum": ["permitted", "conditional", "prohibited", "unknown", "not_applicable"]},
+        "scope": {"type": "string", "minLength": 1},
+        "evidence_refs": {"$ref": "#/$defs/refs"},
+        "obligation_ids": {"$ref": "#/$defs/refs"},
+        "unknown_reason": {"type": ["string", "null"]}
+      },
+      "allOf": [
+        {"if": {"properties": {"status": {"enum": ["permitted", "conditional", "prohibited"]}}}, "then": {"properties": {"evidence_refs": {"minItems": 1}, "unknown_reason": {"type": "null"}}}},
+        {"if": {"properties": {"status": {"const": "conditional"}}}, "then": {"properties": {"obligation_ids": {"minItems": 1}}}},
+        {"if": {"properties": {"status": {"const": "unknown"}}}, "then": {"properties": {"unknown_reason": {"type": "string", "minLength": 1}}}}
+      ]
+    },
+    "band": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["band", "coverage", "residual_work", "evidence_refs", "validation", "unknowns"],
+      "properties": {
+        "band": {"enum": ["U", "B0", "B1", "B2", "B3"]},
+        "coverage": {"type": "string", "minLength": 1},
+        "residual_work": {"type": "array", "items": {"type": "string", "minLength": 1}},
+        "evidence_refs": {"$ref": "#/$defs/refs"},
+        "validation": {"$ref": "#/$defs/fact"},
+        "unknowns": {"type": "array", "items": {"$ref": "#/$defs/unknown"}}
+      },
+      "allOf": [
+        {"if": {"properties": {"band": {"enum": ["B1", "B2", "B3"]}}}, "then": {"properties": {"evidence_refs": {"minItems": 1}}}},
+        {"if": {"properties": {"band": {"const": "U"}}}, "then": {"properties": {"unknowns": {"minItems": 1}}}},
+        {"if": {"properties": {"band": {"const": "B3"}}}, "then": {"properties": {"validation": {"properties": {"status": {"const": "known"}}}}}}
+      ]
+    },
+    "unknown": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["field", "reason", "material", "owner", "next_evidence_needed", "evidence_refs"],
+      "properties": {
+        "field": {"type": "string", "minLength": 1},
+        "reason": {"type": "string", "minLength": 1},
+        "material": {"type": "boolean"},
+        "owner": {"type": ["string", "null"]},
+        "next_evidence_needed": {"type": "string", "minLength": 1},
+        "evidence_refs": {"$ref": "#/$defs/refs"}
+      }
+    }
+  }
+}

@@ -1,11 +1,24 @@
 {
   "version": 1,
-  "generation": 7,
+  "generation": 8,
   "status": "READY",
-  "next_step": 0,
-  "completed": [],
+  "next_step": 1,
+  "completed": [
+    {
+      "id": "reuse-license-v01",
+      "at": "2026-10-06T17:18:29.219784Z",
+      "hashes": {
+        "specs/reuse-license-v0.1.md": "1be006ff1160a7851867585212cfd3145cc9b8cc064bbc87b736652b7531173d",
+        "schemas/reuse-evidence.json": "534cef3efa2726efbf37de17dc92f9dcc37b2a868f9ffb8c21f846a55f0177d4",
+        "runtime/receipts/reuse-license-v01.json": "350dae8eb1d67543e2ba855c52eaf553de4072989a05659b8981dfca4e3d89ec"
+      },
+      "validation": {
+        "fixed_tests": 0
+      }
+    }
+  ],
   "blocker": null,
-  "updated_at": "2026-10-06T17:17:12.370769Z",
+  "updated_at": "2026-10-06T17:18:29.219784Z",
   "linear_outbox": [],
   "public_release_allowed": false
 }
