@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generation": 12,
+  "generation": 13,
   "status": "READY",
   "next_step": 2,
   "completed": [
@@ -31,7 +31,7 @@
     }
   ],
   "blocker": null,
-  "updated_at": "2026-10-06T17:26:17.546161Z",
+  "updated_at": "2026-10-06T17:28:19.743816Z",
   "linear_outbox": [
     {
       "key": "AI17-profit-math-v01",

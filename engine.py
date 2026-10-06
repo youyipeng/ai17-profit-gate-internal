@@ -91,10 +91,24 @@ class GitHub:
         return head, checkpoint
 
     def files(self, paths, head):
-        result = {}
-        for path in paths:
-            entry = self.api(self.base()+'/contents/'+path+'?ref='+head)
-            result[path] = base64.b64decode(entry['content']).decode('utf-8')
+        # Fetch a fixed checkpoint's context in one read. This keeps network
+        # latency from growing with every completed step; no branch reread race.
+        if not paths: return {}
+        owner,name=self.config['repository'].split('/')
+        fields=[]
+        for index,path in enumerate(paths):
+            expression=json.dumps(head+':'+path)
+            fields.append('f'+str(index)+':object(expression:'+expression+'){... on Blob{text}}')
+        query='query($owner:String!,$name:String!){repository(owner:$owner,name:$name){isPrivate '+' '.join(fields)+'}}'
+        value=self.api('/graphql',{'query':query,'variables':{'owner':owner,'name':name}},'POST')
+        if value.get('errors'): raise Transient('GITHUB_CONTEXT_READ')
+        repo=value.get('data',{}).get('repository')
+        if not repo or repo.get('isPrivate') is not True: raise Gate('PRIVATE_REPOSITORY_REQUIRED')
+        result={}
+        for index,path in enumerate(paths):
+            blob=repo.get('f'+str(index))
+            if not blob or not isinstance(blob.get('text'),str): raise Gate('ARTIFACT_MISSING')
+            result[path]=blob['text']
         return result
 
     def publish(self, head, files, checkpoint):
@@ -289,10 +303,17 @@ def proposal_files(step, result):
 def validate_python(text):
     try: tree=ast.parse(text)
     except SyntaxError: raise Gate('PRODUCT_SYNTAX') from None
-    forbidden=(ast.With,ast.AsyncWith,ast.AsyncFunctionDef,ast.Await,ast.ClassDef,ast.Global,ast.Nonlocal)
+    forbidden=(ast.AsyncWith,ast.AsyncFunctionDef,ast.Await,ast.ClassDef,ast.Global,ast.Nonlocal)
     banned={'eval','exec','compile','open','input','globals','locals','vars','getattr','setattr','delattr','hasattr','breakpoint','dir','type','object','super','help','exit','quit','memoryview'}
     for node in ast.walk(tree):
         if isinstance(node,forbidden): raise Gate('PRODUCT_UNSAFE_CODE')
+        if isinstance(node,ast.With):
+            for item in node.items:
+                ctx=item.context_expr
+                named=isinstance(ctx,ast.Call) and isinstance(ctx.func,ast.Name) and ctx.func.id=='localcontext'
+                qualified=isinstance(ctx,ast.Call) and isinstance(ctx.func,ast.Attribute) and isinstance(ctx.func.value,ast.Name) and ctx.func.value.id=='decimal' and ctx.func.attr=='localcontext'
+                if not (named or qualified) or len(ctx.args)>1 or ctx.keywords:
+                    raise Gate('PRODUCT_UNSAFE_CODE')
         if isinstance(node,ast.Import) and any(x.name not in ('decimal','math') for x in node.names):
             raise Gate('PRODUCT_UNSAFE_IMPORT')
         if isinstance(node,ast.ImportFrom) and (node.module not in ('decimal','math') or node.level or any(x.name.startswith('_') or x.name=='*' for x in node.names)):

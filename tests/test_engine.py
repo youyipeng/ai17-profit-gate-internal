@@ -105,6 +105,10 @@ class EngineTests(unittest.TestCase):
         step=self.worker.plan[0]
         result={'status':'SUCCESS','gate':'NONE','files':[{'path':'specs/first.md','content':'https://example.org/automated-task-reminders-and-daily-recaps-for-teams'}]}
         self.assertEqual(list(proposal_files(step,result)),['specs/first.md'])
+    def test_decimal_local_context_allowed_but_file_context_forbidden(self):
+        validate_python('from decimal import Decimal, localcontext\ndef f():\n with localcontext() as ctx:\n  ctx.prec=40\n  return Decimal("1")')
+        validate_python('import decimal\ndef f():\n ctx=decimal.Context(prec=40)\n with decimal.localcontext(ctx):\n  return decimal.Decimal("1")')
+        with self.assertRaises(Gate): validate_python('def f():\n with open("auth.json"):\n  return 1')
 
 
 if __name__=='__main__': unittest.main()

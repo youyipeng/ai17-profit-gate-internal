@@ -15,7 +15,7 @@ def safe_module(source):
         if name=='decimal' and level==0: return decimal
         if name=='math' and level==0: return math
         raise ImportError('DENIED')
-    names=['abs','all','any','bool','dict','enumerate','filter','float','int','isinstance','len','list','map','max','min',
+    names=['abs','all','any','bool','dict','divmod','enumerate','filter','float','int','isinstance','len','list','map','max','min',
            'range','reversed','round','set','sorted','str','sum','tuple','zip','Exception','ValueError','TypeError','KeyError','ArithmeticError']
     import builtins
     namespace={'__builtins__':{x:getattr(builtins,x) for x in names},'__name__':'private_product'}
