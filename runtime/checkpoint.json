@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generation": 14,
+  "generation": 15,
   "status": "READY",
-  "next_step": 3,
+  "next_step": 4,
   "completed": [
     {
       "id": "reuse-license-v01",
@@ -41,16 +41,35 @@
       "validation": {
         "fixed_tests": 38
       }
+    },
+    {
+      "id": "benchmark-harness-v01",
+      "at": "2026-10-06T17:34:39.592750Z",
+      "hashes": {
+        "product/decision.py": "293a4fad3efbf04414cf51155422ae26f89d7d8464aaabb978d458f536bd83bd",
+        "specs/benchmark-harness.md": "64bb28d91abc483e5ac3dd20e794e620044b07268ed13a0c7f03aa5631395b55",
+        "benchmarks/manifest.json": "8e177613771a21ee917d4a780ce98d9687e83931ad58975f5223f620a23d91fa",
+        "runtime/receipts/benchmark-harness-v01.json": "613656ea85665d6ceef22c75650a600dd0f347ce94312cb58abe3c896fbf998d"
+      },
+      "validation": {
+        "fixed_tests": 83
+      }
     }
   ],
   "blocker": null,
-  "updated_at": "2026-10-06T17:29:28.571780Z",
+  "updated_at": "2026-10-06T17:34:39.592750Z",
   "linear_outbox": [
     {
       "key": "AI17-profit-math-v01",
       "step": "profit-math-v01",
       "generation": 12,
       "at": "2026-10-06T17:26:17.546161Z"
+    },
+    {
+      "key": "AI17-benchmark-harness-v01",
+      "step": "benchmark-harness-v01",
+      "generation": 15,
+      "at": "2026-10-06T17:34:39.592750Z"
     }
   ],
   "public_release_allowed": false

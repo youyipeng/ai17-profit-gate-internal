@@ -1,0 +1,18 @@
+{
+  "step": "benchmark-harness-v01",
+  "receipt": {
+    "at": "2026-10-06T17:34:33.951140Z",
+    "runtime": "codex-cli",
+    "web_search_events": 0,
+    "usage": {
+      "input_tokens": 31793,
+      "cached_input_tokens": 14720,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 5765,
+      "reasoning_output_tokens": 94
+    }
+  },
+  "validation": {
+    "fixed_tests": 83
+  }
+}

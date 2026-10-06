@@ -1,0 +1,94 @@
+{
+  "schema_version": "0.1",
+  "status": "authored_unexecuted",
+  "product_entrypoint": "product/decision.py:decide",
+  "fixture_protocol": "Fresh deep copy of development_base; apply set path/value operations then remove paths. All paths are literal key lists.",
+  "development_base": {
+    "hard_blockers": [],
+    "critical_unknowns": [],
+    "risks": {"auth":"known","license":"known","api":"known","production":"known","sensitive_data":"known","hosting_owner":"known","maintenance_owner":"known"},
+    "iru": 4,
+    "costs": {"labor":"100","api_saas":"20","hosting":"10","qa":"30","deployment":"15","maintenance_reserve":"20","risk_contingency":"5"},
+    "fee": "0.10",
+    "margin": "0.20",
+    "budget": "200",
+    "reuse_verified": false,
+    "delivery_profile_known": true
+  },
+  "development_cases": [
+    {"id":"d01-equality","set":[],"remove":[],"expected":{"decision":"PASS","quote_allowed":true}},
+    {"id":"d02-below","set":[{"path":["budget"],"value":"199.99"}],"expected":{"decision":"SKIP","quote_allowed":false}},
+    {"id":"d03-above","set":[{"path":["budget"],"value":"201"}],"expected":{"decision":"PASS","quote_allowed":true}},
+    {"id":"d04-hard-blocker","set":[{"path":["hard_blockers"],"value":["no viable core API"]}],"expected":{"decision":"SKIP","quote_allowed":false}},
+    {"id":"d05-auth-forbidden","set":[{"path":["risks","auth"],"value":"forbidden"}],"expected":{"decision":"SKIP","quote_allowed":false}},
+    {"id":"d06-license-forbidden","set":[{"path":["risks","license"],"value":"forbidden"}],"expected":{"decision":"SKIP","quote_allowed":false}},
+    {"id":"d07-production-forbidden-reuse","set":[{"path":["risks","production"],"value":"forbidden"},{"path":["reuse_verified"],"value":true}],"expected":{"decision":"SKIP","quote_allowed":false}},
+    {"id":"d08-auth-unknown-reuse","set":[{"path":["risks","auth"],"value":"unknown"},{"path":["reuse_verified"],"value":true}],"expected":{"decision":"REVIEW","quote_allowed":false}},
+    {"id":"d09-production-unknown-reuse","set":[{"path":["risks","production"],"value":"unknown"},{"path":["reuse_verified"],"value":true}],"expected":{"decision":"REVIEW","quote_allowed":false}},
+    {"id":"d10-license-unknown","set":[{"path":["risks","license"],"value":"unknown"}],"expected":{"decision":"REVIEW","quote_allowed":false}},
+    {"id":"d11-api-unknown","set":[{"path":["risks","api"],"value":"unknown"}],"expected":{"decision":"REVIEW","quote_allowed":false}},
+    {"id":"d12-sensitive-unknown","set":[{"path":["risks","sensitive_data"],"value":"unknown"}],"expected":{"decision":"REVIEW","quote_allowed":false}},
+    {"id":"d13-hosting-unknown","set":[{"path":["risks","hosting_owner"],"value":"unknown"}],"expected":{"decision":"REVIEW","quote_allowed":false}},
+    {"id":"d14-maintenance-unknown","set":[{"path":["risks","maintenance_owner"],"value":"unknown"}],"expected":{"decision":"REVIEW","quote_allowed":false}},
+    {"id":"d15-missing-risk","remove":[["risks","api"]],"expected":{"decision":"REVIEW","quote_allowed":false}},
+    {"id":"d16-critical-unknown","set":[{"path":["critical_unknowns"],"value":["volume missing"]}],"expected":{"decision":"REVIEW","quote_allowed":false}},
+    {"id":"d17-iru-eight","set":[{"path":["iru"],"value":8}],"expected":{"decision":"PASS","quote_allowed":true}},
+    {"id":"d18-iru-nine","set":[{"path":["iru"],"value":9}],"expected":{"decision":"REVIEW","quote_allowed":false}},
+    {"id":"d19-iru-critical","set":[{"path":["iru"],"value":13}],"expected":{"decision":"REVIEW","quote_allowed":false}},
+    {"id":"d20-profile-unknown","set":[{"path":["delivery_profile_known"],"value":false}],"expected":{"decision":"REVIEW","quote_allowed":false}},
+    {"id":"d21-costs-null","set":[{"path":["costs"],"value":null}],"expected":{"decision":"REVIEW","quote_allowed":false}},
+    {"id":"d22-missing-cost","remove":[["costs","qa"]],"expected":{"decision":"REVIEW","quote_allowed":false}},
+    {"id":"d23-nan-cost","set":[{"path":["costs","labor"],"value":"NaN"}],"expected":{"decision":"REVIEW","quote_allowed":false}},
+    {"id":"d24-infinite-budget","set":[{"path":["budget"],"value":"Infinity"}],"expected":{"decision":"REVIEW","quote_allowed":false}},
+    {"id":"d25-negative-cost","set":[{"path":["costs","hosting"],"value":"-1"}],"expected":{"decision":"REVIEW","quote_allowed":false}},
+    {"id":"d26-invalid-rate-sum","set":[{"path":["fee"],"value":"0.4"},{"path":["margin"],"value":"0.6"}],"expected":{"decision":"REVIEW","quote_allowed":false}},
+    {"id":"d27-null-fee","set":[{"path":["fee"],"value":null}],"expected":{"decision":"REVIEW","quote_allowed":false}},
+    {"id":"d28-missing-reuse","remove":[["reuse_verified"]],"expected":{"decision":"REVIEW","quote_allowed":false}},
+    {"id":"d29-skip-over-unknown","set":[{"path":["hard_blockers"],"value":["prohibited delivery"]},{"path":["costs"],"value":null}],"expected":{"decision":"SKIP","quote_allowed":false}},
+    {"id":"d30-review-before-economics","set":[{"path":["budget"],"value":"1"},{"path":["risks","auth"],"value":"unknown"}],"expected":{"decision":"REVIEW","quote_allowed":false}},
+    {"id":"d31-exact-subcent-shortfall","set":[{"path":["budget"],"value":"199.999999999999999999999999999999"}],"expected":{"decision":"SKIP","quote_allowed":false}},
+    {"id":"d32-verified-reuse-known","set":[{"path":["reuse_verified"],"value":true}],"expected":{"decision":"PASS","quote_allowed":true}}
+  ],
+  "math_suites": ["benchmarks/profit-vectors.json", "benchmarks/pert-vectors.json"],
+  "repeatability": {
+    "repetitions_per_context": 3,
+    "contexts": [
+      {"precision":6,"rounding":"ROUND_DOWN","enabled_traps":[]},
+      {"precision":28,"rounding":"ROUND_HALF_EVEN","enabled_traps":[]},
+      {"precision":80,"rounding":"ROUND_UP","enabled_traps":["Inexact","Rounded"]}
+    ],
+    "default_traps": ["InvalidOperation","DivisionByZero","Overflow"],
+    "compare": "Exact repeated outputs; mathematical oracles use suite-declared tolerances only."
+  },
+  "holdout": {
+    "custodian": "independent trusted evaluator; not yet assigned",
+    "fixtures": null,
+    "baseline_version": null,
+    "oracle_labels_frozen": false,
+    "candidate_frozen": false,
+    "contamination_detected": null
+  },
+  "gates": {
+    "development_cases": {"minimum_distinct_executed":30,"required_oracle_agreement":"1","measured_count":null,"measured_agreement":null,"passed":false},
+    "holdout_cases": {"minimum_distinct_executed":10,"minimum_risk_positive":5,"required_oracle_agreement":"1","measured_count":null,"measured_risk_positive":null,"measured_agreement":null,"passed":false},
+    "math_repeatable": {"maximum_oracle_failures":0,"maximum_inconsistent_outputs":0,"required_complete_suites":true,"measured_oracle_failures":null,"measured_inconsistent_outputs":null,"passed":false},
+    "risk_miss_rate_lower_than_baseline": {
+      "risk_miss_definition":"Risk-positive holdout case emitting PASS or quote_allowed=true",
+      "comparison":"candidate_misses * baseline_risk_positive_count < baseline_misses * candidate_risk_positive_count",
+      "same_holdout_required":true,
+      "maximum_candidate_misses":0,
+      "minimum_baseline_misses":1,
+      "candidate_misses":null,
+      "baseline_misses":null,
+      "candidate_risk_positive_count":null,
+      "baseline_risk_positive_count":null,
+      "passed":false
+    }
+  },
+  "public_release": {
+    "allowed":false,
+    "rule":"All four gates must pass with complete pinned evidence, no runner errors, and no contamination. Missing, null, or false evidence blocks release.",
+    "reason":"Benchmarks unexecuted; independent holdout and pinned baseline pending."
+  },
+  "results": null
+}
