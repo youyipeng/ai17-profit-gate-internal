@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generation": 19,
-  "status": "READY",
+  "generation": 20,
+  "status": "BLOCKED",
   "next_step": 5,
   "completed": [
     {
@@ -347,8 +347,8 @@
       }
     }
   ],
-  "blocker": null,
-  "updated_at": "2026-10-06T17:48:21.053381Z",
+  "blocker": "BENCHMARK_CASE_COUNT",
+  "updated_at": "2026-10-06T17:50:30.374519Z",
   "linear_outbox": [
     {
       "key": "AI17-profit-math-v01",
