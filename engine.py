@@ -224,7 +224,7 @@ class CodexModel:
              '-C',str(inference),'-s','read-only','--json','--color','never','--output-schema',str(self.root/'config/result-schema.json'),
              '-o',str(output),'-c','approval_policy="never"','-c','mcp_servers={}',
              '-c','web_search="'+('disabled' if step['id']=='baseline-comparison-v01' else 'live')+'"']
-        for feature in ('apps','plugins','shell_tool','unified_exec','multi_agent','browser_use','computer_use','image_generation','code_mode_host','workspace_dependencies','skill_search','sleep_tool'):
+        for feature in ('apps','plugins','shell_tool','unified_exec','multi_agent','browser_use','computer_use','image_generation','workspace_dependencies','skill_search','sleep_tool'):
             cmd+=['-c','features.'+feature+'=false']
         cmd+=['-']
         log=self.runtime/(step['id']+'-model.jsonl')
@@ -359,6 +359,7 @@ class Worker:
         self.health.update(status='RUNNING',active_step=step['id'],updated_at=now())
         context=self.context(cp,head,step)
         result=self.journal.cached(key)
+        if result and result.get('status')=='BLOCKED': result=None
         repair=None
         for attempt in range(3):
             if result is None:
