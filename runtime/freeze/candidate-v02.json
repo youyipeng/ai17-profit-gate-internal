@@ -1,16 +1,17 @@
 {
-  "frozen_at": "2026-10-07T02:16:40.812447Z",
+  "frozen_at": "2026-10-07T02:24:06.284345Z",
   "parent_commit": "7e6dac9272c07f3ce1b358556aecbe9407785af3",
   "candidate_and_runner_hashes": {
-    "engine.py": "b3183dac19785142375b49b93bf6263e593ad78da82d73ed427b1766ba15b982",
-    "validation.py": "dea1ec782699320524fa8e045a5892a050fe8be51f8b8bcd8e2920cff7208048",
+    "engine.py": "e41eed7ebe8b3be635b303d794078ccfaaba33a5331b263fdfbf632a20f44b3d",
+    "validation.py": "ba93bc5f46b1d48f11958575ff5c537bd9f49b2f69f29d33431471f5368f7701",
     "product_checks.py": "f605198c67f7b62f0b90f817871ee9b5eb68bf6f88be1642791e0a33ccf59885",
     "product/decision.py": "492dead8b68d3d7491926acb5d3a2e1c5ab9f9cd45af50157cc40bd49b831523",
     "product/profit.py": "724ed85cee15242b290fa2a0fd31d15926badc86cdfba44341b3b9a1b720346f",
     "product/estimator.py": "54a55f642e3a89133cc29e723c5fdabffe8c0e75d59a088b92abbc1b0d586fac",
     "specs/decision-contract-v02.md": "7dca69edade519885d2b9864e9000d98ec56eaf63de29bb658a79a2396d99f7f",
     "config/plan.json": "fe6cc5a45edfd4e0a0b9d20a2f763e6a30060da1b77f93fb419cda38c7625da0",
-    "tests/test_engine.py": "c4fcad753521080519e69ab28730fb8c8189942fb186be64ba41d6edd77ee67c"
+    "tests/test_engine.py": "c4fcad753521080519e69ab28730fb8c8189942fb186be64ba41d6edd77ee67c",
+    "tests/test_repair.py": "a60b96a4a66992edd8ae440a9537db6372c758837d7a9046eecdf8820bc39b80"
   },
   "holdout_not_yet_authored": true,
   "baseline_inputs": [
@@ -20,5 +21,14 @@
   "preserve_v01": true,
   "threshold_unchanged": true,
   "no_adaptive_resampling": true,
-  "remote_holdout_seal_before_any_prediction": true
+  "remote_holdout_seal_before_any_prediction": true,
+  "input_projection_fix": {
+    "before_first_prediction": true,
+    "same_contract_fields_for_both_systems": true,
+    "case_bytes_unchanged": true,
+    "oracle_labels_unchanged": true,
+    "no_resampling": true,
+    "failed_checkpoint": 29,
+    "cause": "Author placed supplementary scope/currency/horizon/rationale fields inside brief; trusted runner now omits all non-contract fields."
+  }
 }

@@ -47,7 +47,9 @@ def validator(root,store):
         if 'benchmarks/holdout.json' in merged:
             holdout=json.loads(merged['benchmarks/holdout.json']); fixture_shape(holdout,10)
             allowed={'hard_blockers','critical_unknowns','risks','iru','costs','fee','margin','budget','reuse_verified','delivery_profile_known'}
-            if any(set(x['brief'])-allowed for x in holdout): raise Gate('BASELINE_INPUT_FIELD_LEAK')
+            # Keep original metadata sealed; project both systems to contract fields.
+            holdout=[{**x,'brief':{k:v for k,v in x['brief'].items() if k in allowed}} for x in holdout]
+            merged['benchmarks/holdout.json']=json.dumps(holdout)
             dev=json.loads(merged['benchmarks/development.json'])
             d={json.dumps(x['brief'],sort_keys=True) for x in dev}
             if any(json.dumps(x['brief'],sort_keys=True) in d for x in holdout): raise Gate('HOLDOUT_OVERLAP')

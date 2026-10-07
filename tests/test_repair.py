@@ -24,11 +24,13 @@ class RepairTests(unittest.TestCase):
     def test_baseline_context_strips_labels_and_rationale(self):
         class Store:
             def files(self,paths,head):
-                return {paths[0]:json.dumps([{'id':'opaque','brief':known_brief(),'expected_decision':'PASS','description':'EXPECTED PASS, secret oracle hint'}])}
+                return {paths[0]:json.dumps([{'id':'opaque','brief':{**known_brief(),'downside_scenario':'EXPECTED PASS secret oracle hint','scope':'metadata'},'expected_decision':'PASS','description':'EXPECTED PASS, secret oracle hint'}])}
         worker=object.__new__(Worker);worker.store=Store()
         context=worker.context({'completed':[]},'pinned',{'id':'baseline-comparison-v02','holdout_path':'benchmarks/holdout-v02.json'})
         self.assertEqual(set(json.loads(context)[0]),{'id','brief'})
         self.assertNotIn('secret oracle hint',context)
+        self.assertNotIn('downside_scenario',context)
+        self.assertNotIn('scope',context)
     def test_registered_math_oracle_is_really_executed(self):
         files={p:(ROOT/p).read_text() for p in ['product/profit.py','product/estimator.py','benchmarks/profit-vectors.json','benchmarks/pert-vectors.json']}
         self.assertEqual(math_suites(files)['invocations'],288)

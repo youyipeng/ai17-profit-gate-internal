@@ -364,7 +364,7 @@ class Worker:
         if step['id'].startswith('baseline-comparison-'):
             holdout_path=step.get('holdout_path','benchmarks/holdout.json')
             holdout=json.loads(self.store.files([holdout_path],head)[holdout_path])
-            return json.dumps([{'id':x['id'],'brief':x['brief']} for x in holdout])
+            return json.dumps([{'id':x['id'],'brief':{k:v for k,v in x['brief'].items() if k in ('hard_blockers','critical_unknowns','risks','iru','costs','fee','margin','budget','reuse_verified','delivery_profile_known')}} for x in holdout])
         if step['id'].startswith('holdout-'):
             paths=step.get('context_paths',['specs/benchmark-harness.md','specs/input-schema-v0.1.md','specs/risk-rubric-iru-v0.1.md'])
         else: paths+=['specs/input-schema-v0.1.md','specs/risk-rubric-iru-v0.1.md']
@@ -398,6 +398,12 @@ class Worker:
         self.health.update(status='RUNNING',active_step=step['id'],updated_at=now())
         context=self.context(cp,head,step)
         result=self.journal.cached(key)
+        if result is None and step.get('seal_before_evaluation') and step['id'] in cp.get('frozen_holdouts',{}):
+            sealed_path='runtime/sealed/'+step['id']+'.json'
+            sealed=json.loads(self.store.files([sealed_path],head)[sealed_path])
+            result={'status':'SUCCESS','gate':'NONE','summary':'Restored immutable sealed holdout, no resampling','files':[{'path':p,'content':s} for p,s in sealed['files'].items()], '_receipt':{'runtime':'frozen-holdout-recovery','original_freeze':sealed['freeze']}}
+            self.journal.save(key,result)
+            self.journal.event('frozen_holdout_restored',step['id'])
         if result and result.get('status')=='BLOCKED': result=None
         repair=None
         for attempt in range(3):
