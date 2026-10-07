@@ -24,7 +24,10 @@
     "schedule": "BEGIN:VEVENT\nDTSTART:20261007T070429Z\nRRULE:FREQ=MINUTELY;INTERVAL=60\nEND:VEVENT",
     "interval_minutes": 60,
     "source_read_interactive_verified": true,
-    "source_read_hosted_verified": false,
+    "source_read_hosted_verified": true,
+    "first_source_probe_result": "Cloud runtime successfully read target Gmail thread and related replies/bounces; only outbound message, complete searches with no next page, no new message.",
+    "source_probe_recorded_at": "2026-10-07T07:06:43.137641Z",
+    "source_probe_local_time": "2026-10-07T15:05:00+08:00",
     "first_run": {
       "run_id": "01a1152e-18f4-7006-b147-6c95d6fdde76",
       "controller_automation_id": "Automation_3244e2a0a4208191b09b5207c9e1e612"

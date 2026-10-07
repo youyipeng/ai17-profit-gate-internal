@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generation": 49,
+  "generation": 50,
   "status": "READY",
   "next_step": 10,
   "completed": [
@@ -1589,7 +1589,7 @@
     }
   ],
   "blocker": null,
-  "updated_at": "2026-10-07T07:07:51.505068Z",
+  "updated_at": "2026-10-07T07:09:58.610740Z",
   "linear_outbox": [],
   "public_release_allowed": true,
   "experiments": [
@@ -3166,7 +3166,10 @@
             "schedule": "BEGIN:VEVENT\nDTSTART:20261007T070429Z\nRRULE:FREQ=MINUTELY;INTERVAL=60\nEND:VEVENT",
             "interval_minutes": 60,
             "source_read_interactive_verified": true,
-            "source_read_hosted_verified": false,
+            "source_read_hosted_verified": true,
+            "first_source_probe_result": "Cloud runtime successfully read target Gmail thread and related replies/bounces; only outbound message, complete searches with no next page, no new message.",
+            "source_probe_recorded_at": "2026-10-07T07:06:43.137641Z",
+            "source_probe_local_time": "2026-10-07T15:05:00+08:00",
             "first_run": {
               "run_id": "01a1152e-18f4-7006-b147-6c95d6fdde76",
               "controller_automation_id": "Automation_3244e2a0a4208191b09b5207c9e1e612"
@@ -3187,7 +3190,10 @@
           "schedule": "BEGIN:VEVENT\nDTSTART:20261007T070429Z\nRRULE:FREQ=MINUTELY;INTERVAL=60\nEND:VEVENT",
           "interval_minutes": 60,
           "source_read_interactive_verified": true,
-          "source_read_hosted_verified": false,
+          "source_read_hosted_verified": true,
+          "first_source_probe_result": "Cloud runtime successfully read target Gmail thread and related replies/bounces; only outbound message, complete searches with no next page, no new message.",
+          "source_probe_recorded_at": "2026-10-07T07:06:43.137641Z",
+          "source_probe_local_time": "2026-10-07T15:05:00+08:00",
           "first_run": {
             "run_id": "01a1152e-18f4-7006-b147-6c95d6fdde76",
             "controller_automation_id": "Automation_3244e2a0a4208191b09b5207c9e1e612"
@@ -3294,7 +3300,7 @@
     "latest_public_documentation_commit": "a1bc47debde7045bdd01bc111c40e5edcf63a1fa",
     "linear_milestone_updated_at": "2026-10-07T06:24:59.762595Z",
     "agensi_gate": "REGIONAL_PAYOUT_BLOCKED_PENDING_PLATFORM_FIAT_CONFIRMATION",
-    "reporter_note": "Agensi is NOT published or submitted; US$29 saved draft. No supported lawful payout enabled for current CN individual. Inquiry for existing PayPal or non-crypto fiat alternative SENT to info@agensi.io on 2026-10-07; Gmail thread 1a115284d1f47c27. Await official reply; no user action now. Single cloud Page reply-watch active hourly, source runtime verification recorded separately. Existing publication reporter reused. Never ask user to create wallet or send identity/secrets to chat."
+    "reporter_note": "Agensi is NOT published or submitted; US$29 saved draft. No supported lawful payout enabled for current CN individual. Inquiry for existing PayPal or non-crypto fiat alternative SENT to info@agensi.io on 2026-10-07; Gmail thread 1a115284d1f47c27. Await official reply; no user action now. Single cloud Page reply-watch active hourly; first actual cloud Gmail thread read and complete reply/bounce searches succeeded, no new messages. Existing publication reporter reused. Never ask user to create wallet or send identity/secrets to chat."
   },
   "linear_outbox_acknowledgement": {
     "count": 5,
