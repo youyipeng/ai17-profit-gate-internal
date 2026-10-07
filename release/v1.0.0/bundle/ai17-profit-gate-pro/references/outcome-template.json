@@ -1,0 +1,16 @@
+{
+  "project_id": null,
+  "client_data_permission": null,
+  "prediction_record": null,
+  "actual_build_hours": null,
+  "actual_integration_hours": null,
+  "actual_maintenance_hours": null,
+  "actual_runtime_cost": null,
+  "cost_currency": null,
+  "cost_horizon": null,
+  "final_price": null,
+  "actual_margin": null,
+  "hidden_complexity": [],
+  "failure_reasons": [],
+  "calibration_change_proposal": null
+}

@@ -2,6 +2,7 @@ import argparse
 import json
 import signal
 import threading
+import time
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from engine import Gate, Transient, ProcessLock, Worker
@@ -55,7 +56,15 @@ def main():
             try:
                 result=worker.run(args.resume,args.maximum)
                 print(json.dumps(result))
+                next_observation=0
                 while not args.maximum and not worker.model.stop.is_set() and not (runtime/'STOP').exists():
+                    if worker.health.get('phase')=='POST_RELEASE_OBSERVATION' and time.monotonic()>=next_observation:
+                        try:
+                            from release_monitor import observe
+                            observe(worker)
+                        except (Gate,Transient,OSError,ValueError):
+                            worker.health['observation_transport']='retry_pending'
+                        next_observation=time.monotonic()+900
                     marker=runtime/'RESUME'
                     if marker.exists():
                         marker.unlink(); result=worker.run(resume=True)

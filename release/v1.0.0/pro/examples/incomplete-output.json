@@ -1,0 +1,36 @@
+{
+  "edition": "Pro",
+  "version": "1.0.0",
+  "currency": "USD",
+  "cost_horizon": "Unconfirmed",
+  "decision": "REVIEW",
+  "reasons": [
+    "risks: missing",
+    "iru: missing",
+    "costs: missing",
+    "fee: missing",
+    "margin: missing",
+    "budget: missing",
+    "reuse_verified: missing",
+    "delivery_profile_known: missing",
+    "critical_unknowns: nonempty",
+    "risks: dictionary required",
+    "delivery_profile_known: not confirmed",
+    "costs: exactly seven downside cost keys required",
+    "fee: invalid or missing money",
+    "margin: invalid or missing money",
+    "budget: invalid or missing money"
+  ],
+  "quote_allowed": false,
+  "minimum_safe_quote": null,
+  "delivery": null,
+  "scenarios": {},
+  "notes": [
+    "Task-level delivery estimate unavailable; not treated as zero"
+  ],
+  "next_actions": [
+    "risks: missing",
+    "iru: missing",
+    "costs: missing"
+  ]
+}

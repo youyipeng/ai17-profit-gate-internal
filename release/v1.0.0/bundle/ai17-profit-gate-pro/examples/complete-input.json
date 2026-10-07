@@ -1,0 +1,98 @@
+{
+  "synthetic_demo": true,
+  "currency": "USD",
+  "cost_horizon": "One pilot delivery plus first month reserve",
+  "brief": {
+    "hard_blockers": [],
+    "critical_unknowns": [],
+    "risks": {
+      "auth": "known",
+      "license": "known",
+      "api": "known",
+      "production": "known",
+      "sensitive_data": "known",
+      "hosting_owner": "known",
+      "maintenance_owner": "known"
+    },
+    "iru": 2,
+    "costs": {
+      "labor": "600",
+      "api_saas": "20",
+      "hosting": "10",
+      "qa": "80",
+      "deployment": "30",
+      "maintenance_reserve": "100",
+      "risk_contingency": "160"
+    },
+    "fee": "0.10",
+    "margin": "0.20",
+    "budget": "1600",
+    "reuse_verified": true,
+    "delivery_profile_known": true
+  },
+  "tasks": [
+    {
+      "category": "build",
+      "optimistic": "1",
+      "most_likely": "2",
+      "pessimistic": "3"
+    },
+    {
+      "category": "integration",
+      "optimistic": "1",
+      "most_likely": "2",
+      "pessimistic": "3"
+    },
+    {
+      "category": "discovery",
+      "optimistic": "1",
+      "most_likely": "2",
+      "pessimistic": "3"
+    },
+    {
+      "category": "qa",
+      "optimistic": "1",
+      "most_likely": "2",
+      "pessimistic": "3"
+    },
+    {
+      "category": "deployment",
+      "optimistic": "1",
+      "most_likely": "2",
+      "pessimistic": "3"
+    },
+    {
+      "category": "reliability",
+      "optimistic": "1",
+      "most_likely": "2",
+      "pessimistic": "3"
+    },
+    {
+      "category": "documentation",
+      "optimistic": "1",
+      "most_likely": "2",
+      "pessimistic": "3"
+    },
+    {
+      "category": "maintenance",
+      "optimistic": "1",
+      "most_likely": "2",
+      "pessimistic": "3"
+    }
+  ],
+  "build_factor": "0.8",
+  "scenarios": {
+    "downside": {
+      "costs": {
+        "labor": "600",
+        "api_saas": "20",
+        "hosting": "10",
+        "qa": "80",
+        "deployment": "30",
+        "maintenance_reserve": "100",
+        "risk_contingency": "160"
+      },
+      "quote": "1600"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "project_id": null,
+  "permission_to_store": null,
+  "predicted": {
+    "build_hours": null,
+    "integration_hours": null,
+    "maintenance_hours": null,
+    "runtime_cost": null,
+    "quote": null,
+    "margin": null
+  },
+  "actual": {
+    "build_hours": null,
+    "integration_hours": null,
+    "maintenance_hours": null,
+    "runtime_cost": null,
+    "final_price": null,
+    "margin": null
+  },
+  "currency": null,
+  "horizon": null,
+  "hidden_complexity": [],
+  "failure_reason": null,
+  "coefficient_change_proposal": null
+}

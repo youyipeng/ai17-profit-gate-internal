@@ -1,0 +1,39 @@
+{
+  "edition": "Pro",
+  "version": "1.0.0",
+  "currency": "USD",
+  "cost_horizon": "One pilot delivery plus first month reserve",
+  "decision": "PASS",
+  "reasons": [
+    "complete known brief; budget covers fee and margin adjusted quote"
+  ],
+  "quote_allowed": true,
+  "minimum_safe_quote": "1428.58",
+  "delivery": {
+    "expected_hours": "15.6",
+    "variance": "0.84888888888888888888888888888888888888888888888888",
+    "breakdown": {
+      "build": "1.6",
+      "integration": "2",
+      "discovery": "2",
+      "qa": "2",
+      "deployment": "2",
+      "reliability": "2",
+      "documentation": "2",
+      "maintenance": "2"
+    }
+  },
+  "scenarios": {
+    "downside": {
+      "minimum_safe_quote": "1428.58",
+      "delivery_cost": "1000",
+      "actual_margin_at_supplied_quote": "0.275"
+    }
+  },
+  "notes": [],
+  "next_actions": [
+    "Verify the source evidence remains current",
+    "Confirm acceptance and downside assumptions with the client",
+    "Record actual delivery outcomes after execution"
+  ]
+}

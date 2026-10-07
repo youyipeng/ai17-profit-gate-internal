@@ -134,7 +134,9 @@ class GitHub:
         entry = self.api(path+'?ref='+branch,absent=True)
         snapshot = {k:checkpoint[k] for k in ('status','generation','next_step','blocker','updated_at')}
         snapshot.update(repository=self.config['repository'],completed_steps=[x['id'] for x in checkpoint['completed']],
-                        linear_pending=len(checkpoint['linear_outbox']),public_release_allowed=False)
+                        linear_pending=len(checkpoint['linear_outbox']),public_release_allowed=checkpoint['public_release_allowed'],
+                        phase=checkpoint.get('phase'),publication=checkpoint.get('publication'),
+                        post_release_observation=checkpoint.get('post_release_observation'))
         body = json.dumps(snapshot,ensure_ascii=False,sort_keys=True,indent=2)+'\n'
         if entry and base64.b64decode(entry['content']).decode()==body: return
         payload={'message':'Report AI-17 continuous checkpoint','branch':branch,
@@ -156,7 +158,11 @@ def validate_checkpoint(cp):
         assert isinstance(cp['completed'],list) and isinstance(cp['linear_outbox'],list)
         ids=[x['id'] for x in cp['completed']]
         assert len(ids)==len(set(ids))==cp['next_step']
-        assert cp['public_release_allowed'] is False
+        assert type(cp['public_release_allowed']) is bool
+        if cp['public_release_allowed']:
+            approval=cp.get('release_authorization',{})
+            assert approval.get('approved') is True and approval.get('source')=='explicit_user_request'
+            assert cp['completed'] and cp['completed'][-1]['validation'].get('release_gate_passed') is True
         for item in cp['completed']:
             assert isinstance(item['hashes'],dict) and item['hashes']
             assert all(re.fullmatch('[0-9a-f]{64}',v) for v in item['hashes'].values())
@@ -357,6 +363,7 @@ class Worker:
 
     def update_health(self,cp):
         self.health={k:cp[k] for k in ('status','generation','next_step','blocker','updated_at')}
+        if cp.get('phase'):self.health['phase']=cp['phase']
         (self.runtime/'health.json').write_text(json.dumps(self.health,indent=2),encoding='utf-8')
 
     def context(self,cp,head,step):
@@ -390,6 +397,13 @@ class Worker:
             return False
         if cp['next_step']==len(self.plan):
             passed=cp['completed'][-1]['validation'].get('release_gate_passed',False)
+            if passed and cp['public_release_allowed']:
+                if cp.get('phase')!='POST_RELEASE_OBSERVATION' or cp['status']!='READY' or cp['blocker'] is not None:
+                    cp.update(status='READY',blocker=None,phase='POST_RELEASE_OBSERVATION',generation=cp['generation']+1,updated_at=now())
+                    self.store.publish(head,{},cp)
+                self.update_health(cp)
+                self.health['phase']='POST_RELEASE_OBSERVATION'
+                return False
             cp.update(status='BLOCKED',blocker='PUBLIC_RELEASE_APPROVAL' if passed else 'BENCHMARK_GATE_FAILED_BASELINE',generation=cp['generation']+1,updated_at=now())
             self.store.publish(head,{},cp); self.update_health(cp)
             return False

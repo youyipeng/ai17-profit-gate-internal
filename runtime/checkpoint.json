@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generation": 42,
-  "status": "BLOCKED",
+  "generation": 43,
+  "status": "READY",
   "next_step": 10,
   "completed": [
     {
@@ -1588,41 +1588,10 @@
       }
     }
   ],
-  "blocker": "PUBLIC_RELEASE_APPROVAL",
-  "updated_at": "2026-10-07T03:30:55.668213Z",
-  "linear_outbox": [
-    {
-      "key": "AI17-profit-math-v01",
-      "step": "profit-math-v01",
-      "generation": 12,
-      "at": "2026-10-06T17:26:17.546161Z"
-    },
-    {
-      "key": "AI17-benchmark-harness-v01",
-      "step": "benchmark-harness-v01",
-      "generation": 15,
-      "at": "2026-10-06T17:34:39.592750Z"
-    },
-    {
-      "key": "AI17-baseline-comparison-v01",
-      "step": "baseline-comparison-v01",
-      "generation": 24,
-      "at": "2026-10-06T17:58:34.951796Z"
-    },
-    {
-      "key": "AI17-product-repair-v02",
-      "step": "product-repair-v02",
-      "generation": 26,
-      "at": "2026-10-07T02:15:07.282736Z"
-    },
-    {
-      "key": "AI17-benchmark-v03-tie",
-      "step": "benchmark-v03-zero-miss-tie-needs-independent-evidence",
-      "generation": 36,
-      "at": "2026-10-07T02:39:31.913813Z"
-    }
-  ],
-  "public_release_allowed": false,
+  "blocker": null,
+  "updated_at": "2026-10-07T04:11:18.181153Z",
+  "linear_outbox": [],
+  "public_release_allowed": true,
   "experiments": [
     {
       "id": "baseline-comparison-v01",
@@ -3100,5 +3069,86 @@
     "case_count": 20,
     "at": "2026-10-07T03:30:55.668213Z",
     "public_release_allowed": false
+  },
+  "phase": "POST_RELEASE_OBSERVATION",
+  "release_authorization": {
+    "approved": true,
+    "source": "explicit_user_request",
+    "scope": [
+      "GitHub Lite",
+      "skills.sh Lite",
+      "Agensi Pro",
+      "Gumroad Pro/Bundle"
+    ],
+    "prohibited": [
+      "advertising purchases",
+      "automatic payments",
+      "bypassing OAuth/MFA/KYC",
+      "accepting new legal/payment contracts",
+      "secrets upload",
+      "fabricated customer/sales metrics"
+    ],
+    "recorded_at": "2026-10-07T04:11:18.181153Z"
+  },
+  "publication": {
+    "version": "1.0.0",
+    "channels": {
+      "github": {
+        "state": "published",
+        "url": "https://github.com/youyipeng/ai17-profit-gate-lite",
+        "release": "https://github.com/youyipeng/ai17-profit-gate-lite/releases/tag/v1.0.0"
+      },
+      "skills_sh": {
+        "state": "published",
+        "url": "https://www.skills.sh/youyipeng/ai17-profit-gate-lite/ai17-profit-gate-lite",
+        "installation_verified": true,
+        "organic_installs": null,
+        "release_smoke_install_included_in_platform_counts": true
+      },
+      "agensi": {
+        "state": "draft_saved_payout_required",
+        "pro_usd": 29,
+        "publicly_purchasable": false,
+        "platform_review_required_after_submission": true,
+        "draft_url": "https://www.agensi.io/dashboard/submit?draft=452e496d-5905-497a-9597-4b39ac2cadab",
+        "eligibility": "REVIEW: mainland China individual is not a supported standard Stripe signup; USDC route has not been cleared",
+        "user_action": "A supported lawful creator payout route must be confirmed before submission"
+      },
+      "gumroad": {
+        "state": "drafts_saved_payout_required",
+        "pro_usd": 29,
+        "bundle_usd": 49,
+        "publicly_purchasable": false,
+        "pro_draft_url": "https://gumroad.com/products/irqud/edit",
+        "bundle_draft_url": "https://gumroad.com/products/wpnidi/edit",
+        "user_action": "Creator must truthfully confirm China residence/ID and set an eligible payout method on https://gumroad.com/settings/payments"
+      }
+    },
+    "commercial_release_complete": false,
+    "packages": {
+      "ai17-bundle-v1.0.0.zip": {
+        "bytes": 18957,
+        "sha256": "12490e93c45145cc7f2a8485a94b7dbad942a4a6daff95471f59a75cab749512"
+      },
+      "ai17-lite-v1.0.0.zip": {
+        "bytes": 12974,
+        "sha256": "1ac1b35182a775b509aea9136d28334d6d8040fa5d0d6fb08e2a1f60e4645540"
+      },
+      "ai17-pro-v1.0.0.zip": {
+        "bytes": 16382,
+        "sha256": "aaa2860d16f6ca2f535d8663722375a78466271914f028b16545a0a716da19a9"
+      }
+    },
+    "linear_milestone_id": "92c995e4-451a-461c-9d5a-80487abd0781",
+    "paid_gates_pending": true,
+    "observer_interval_seconds": 900,
+    "hosting": "Existing local continuous worker; requires this PC to be awake and online; existing logon supervisor reused"
+  },
+  "linear_outbox_acknowledgement": {
+    "count": 5,
+    "via": "authenticated Linear connector",
+    "issue": "AI-17",
+    "milestone": "92c995e4-451a-461c-9d5a-80487abd0781",
+    "acknowledged_at": "2026-10-07T04:11:18.181153Z"
   }
 }

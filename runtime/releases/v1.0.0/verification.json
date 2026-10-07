@@ -1,0 +1,95 @@
+{
+  "observed_at": "2026-10-07T04:10:30.920055Z",
+  "version": "1.0.0",
+  "channels": {
+    "version": "1.0.0",
+    "github": {
+      "state": "published",
+      "url": "https://github.com/youyipeng/ai17-profit-gate-lite",
+      "release": "https://github.com/youyipeng/ai17-profit-gate-lite/releases/tag/v1.0.0"
+    },
+    "skills_sh": {
+      "state": "published",
+      "url": "https://www.skills.sh/youyipeng/ai17-profit-gate-lite/ai17-profit-gate-lite",
+      "installation_verified": true,
+      "organic_installs": null,
+      "release_smoke_install_included_in_platform_counts": true
+    },
+    "agensi": {
+      "state": "draft_saved_payout_required",
+      "pro_usd": 29,
+      "publicly_purchasable": false,
+      "platform_review_required_after_submission": true,
+      "draft_url": "https://www.agensi.io/dashboard/submit?draft=452e496d-5905-497a-9597-4b39ac2cadab",
+      "eligibility": "REVIEW: mainland China individual is not a supported standard Stripe signup; USDC route has not been cleared",
+      "user_action": "A supported lawful creator payout route must be confirmed before submission"
+    },
+    "gumroad": {
+      "state": "drafts_saved_payout_required",
+      "pro_usd": 29,
+      "bundle_usd": 49,
+      "publicly_purchasable": false,
+      "pro_draft_url": "https://gumroad.com/products/irqud/edit",
+      "bundle_draft_url": "https://gumroad.com/products/wpnidi/edit",
+      "user_action": "Creator must truthfully confirm China residence/ID and set an eligible payout method on https://gumroad.com/settings/payments"
+    },
+    "benchmark_scope": "20 public implementation briefs: 10 diagnostic + 10 final reserve; internal model-assisted labels; no future guarantee"
+  },
+  "public_http": {
+    "github": {
+      "http": 200,
+      "content_verified": true
+    },
+    "skills_sh": {
+      "http": 200,
+      "content_verified": true
+    }
+  },
+  "paid_checkout": "not_verified: both platforms block publication without payouts",
+  "paid_zip_upload": "Saved and verified in authenticated creator forms; not a completed buyer download",
+  "privacy": "Public tree created from explicit 19-file Lite allowlist; private repository remains private; no raw holdout/gold/internal prompts or Pro kernels in Lite",
+  "public_release_download": {
+    "url": "https://github.com/youyipeng/ai17-profit-gate-lite/releases/download/v1.0.0/ai17-lite-v1.0.0.zip",
+    "state": "uploaded",
+    "size": 12974,
+    "sha256": "1ac1b35182a775b509aea9136d28334d6d8040fa5d0d6fb08e2a1f60e4645540",
+    "anonymous_download_verified": true,
+    "archive_integrity": true,
+    "files": 19
+  },
+  "validation": {
+    "fixed_acceptance_checks": 83,
+    "development_correct": 39,
+    "development_count": 39,
+    "math_repeatability": {
+      "vectors": 32,
+      "invocations": 288,
+      "oracle_failures": 0,
+      "inconsistent_outputs": 0,
+      "passed": true
+    },
+    "lite_install_cli_version": "1.7.0",
+    "lite_install_exit": 0,
+    "lite_examples": {
+      "pass": "PASS",
+      "review": "REVIEW",
+      "skip": "SKIP"
+    },
+    "self_test_is_not_organic_usage": true,
+    "executor_tests": 32
+  },
+  "packages": {
+    "ai17-bundle-v1.0.0.zip": {
+      "bytes": 18957,
+      "sha256": "12490e93c45145cc7f2a8485a94b7dbad942a4a6daff95471f59a75cab749512"
+    },
+    "ai17-lite-v1.0.0.zip": {
+      "bytes": 12974,
+      "sha256": "1ac1b35182a775b509aea9136d28334d6d8040fa5d0d6fb08e2a1f60e4645540"
+    },
+    "ai17-pro-v1.0.0.zip": {
+      "bytes": 16382,
+      "sha256": "aaa2860d16f6ca2f535d8663722375a78466271914f028b16545a0a716da19a9"
+    }
+  }
+}
