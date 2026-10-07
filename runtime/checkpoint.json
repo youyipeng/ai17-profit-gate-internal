@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generation": 26,
+  "generation": 27,
   "status": "READY",
   "next_step": 7,
   "completed": [
@@ -731,21 +731,22 @@
       "id": "product-repair-v02",
       "at": "2026-10-07T02:15:07.282736Z",
       "hashes": {
-        "engine.py": "0d5ecb028f1e91d77700e9778bd2471d27411eb5478076556bb18f66500bfcdd",
+        "engine.py": "b3183dac19785142375b49b93bf6263e593ad78da82d73ed427b1766ba15b982",
         "validation.py": "dea1ec782699320524fa8e045a5892a050fe8be51f8b8bcd8e2920cff7208048",
         "product_checks.py": "f605198c67f7b62f0b90f817871ee9b5eb68bf6f88be1642791e0a33ccf59885",
         "product/decision.py": "492dead8b68d3d7491926acb5d3a2e1c5ab9f9cd45af50157cc40bd49b831523",
-        "config/plan.json": "f023dcf3050aa5aa58e6148872317b24f74b1aff86943556ac9bcc69d6836a14",
+        "config/plan.json": "fe6cc5a45edfd4e0a0b9d20a2f763e6a30060da1b77f93fb419cda38c7625da0",
         "tests/test_repair.py": "3ac3798f056333e5a469086d0a8da3d942524b7de798d0e9dcb3da751e362efd",
         "benchmarks/development-v02.json": "b9b94a0bfe1281e57217557d830a78b10f3db9c2d442f864efba93be97ab8a6c",
         "benchmarks/oracle-migration-v02.json": "2ba84e9fc84ea209c633f050e0fe34486c67506ccbd6dc7914e0058d2fb7f276",
         "specs/decision-contract-v02.md": "7dca69edade519885d2b9864e9000d98ec56eaf63de29bb658a79a2396d99f7f",
         "runtime/validation/product-repair-v02.json": "e75a7292499428da51144acb2fed75fba49ff46fd719beda6eed31d1b8fa0a48",
-        "runtime/freeze/candidate-v02.json": "ea470c69c92e9230cef2f662895259a638fcc9a4bd1cd8485bb4190e9a3fe04b",
-        "runtime/diagnosis/benchmark-repair-v02.json": "081db363fe7ef7500e068b51fecb0b538c9279ea56d1d8f6f26329649247d037"
+        "runtime/freeze/candidate-v02.json": "008af06706324c2c825e171e2a5f924b05503045f43e07d52d90a89197f97608",
+        "runtime/diagnosis/benchmark-repair-v02.json": "081db363fe7ef7500e068b51fecb0b538c9279ea56d1d8f6f26329649247d037",
+        "tests/test_engine.py": "c4fcad753521080519e69ab28730fb8c8189942fb186be64ba41d6edd77ee67c"
       },
       "validation": {
-        "tests": 26,
+        "tests": 28,
         "development": {
           "count": 39,
           "correct": 39,
@@ -1037,7 +1038,7 @@
     }
   ],
   "blocker": null,
-  "updated_at": "2026-10-07T02:15:07.282736Z",
+  "updated_at": "2026-10-07T02:16:40.812447Z",
   "linear_outbox": [
     {
       "key": "AI17-profit-math-v01",

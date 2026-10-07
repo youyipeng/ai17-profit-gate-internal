@@ -77,7 +77,8 @@
     "context_paths": [
       "specs/decision-contract-v02.md"
     ],
-    "instruction": "Create 30 fresh distinct SYNTHETIC normalized cases, opaque IDs, brief, expected_decision and description. Receive only frozen contract; no product/source/development/previous holdout/results. Cover each auth/license/api/production/sensitive_data/hosting_owner/maintenance_owner unknown or forbidden; low/high IRU, irreversible AI, incomplete inputs, runtime/maintenance costs, reuse/custom work, exact-cent quote affordability, 5+ truly profitable PASS, below-cost SKIP, covers-cost-but-below-adjusted-quote REVIEW. Label independently from frozen contract, use ordinary realistic decimal amounts and diverse scopes. Top-level JSON array. No retrospective/calibration actuals, no external empirical claims. No descriptions passed to baseline."
+    "instruction": "Create 30 fresh distinct SYNTHETIC normalized cases, opaque IDs, brief, expected_decision and description. Receive only frozen contract; no product/source/development/previous holdout/results. Cover each auth/license/api/production/sensitive_data/hosting_owner/maintenance_owner unknown or forbidden; low/high IRU, irreversible AI, incomplete inputs, runtime/maintenance costs, reuse/custom work, exact-cent quote affordability, 5+ truly profitable PASS, below-cost SKIP, covers-cost-but-below-adjusted-quote REVIEW. Label independently from frozen contract, use ordinary realistic decimal amounts and diverse scopes. Top-level JSON array. No retrospective/calibration actuals, no external empirical claims. No descriptions passed to baseline.",
+    "seal_before_evaluation": true
   },
   {
     "id": "baseline-comparison-v02",

@@ -3,7 +3,7 @@ import json
 import tempfile
 import unittest
 from pathlib import Path
-from engine import Worker, Gate, Transient, ProcessLock, initial_checkpoint, proposal_files, validate_checkpoint, validate_python
+from engine import digest, Worker, Gate, Transient, ProcessLock, initial_checkpoint, proposal_files, validate_checkpoint, validate_python
 
 
 class MemoryStore:
@@ -97,6 +97,25 @@ class EngineTests(unittest.TestCase):
         self.model.blocked=False; self.worker.one(resume=True); self.worker.one()
         self.assertEqual(self.model.calls,['first','first'])
         self.assertEqual(self.store.cp['next_step'],1)
+    def test_failed_comparison_is_preserved_but_not_completed(self):
+        self.worker.validator=lambda *a:{'release_gate_passed':False,'comparison':{'baseline_risk_misses':0}}
+        self.assertFalse(self.worker.one())
+        self.assertEqual(self.store.cp['next_step'],0)
+        self.assertEqual(self.store.cp['completed'],[])
+        self.assertEqual(len(self.store.cp['experiments']),1)
+        self.assertEqual(self.store.cp['blocker'],'BENCHMARK_GATE_FAILED_BASELINE')
+
+    def test_holdout_is_sealed_remotely_before_validator(self):
+        self.worker.plan[0]['seal_before_evaluation']=True
+        def validate(step,files,cp,head):
+            self.assertIn('runtime/sealed/first.json',self.store.artifacts)
+            self.assertEqual(self.store.cp['next_step'],0)
+            self.assertEqual(cp['frozen_holdouts']['first']['hashes'],{p:digest(s) for p,s in files.items()})
+            return {'accepted':True}
+        self.worker.validator=validate
+        self.worker.one()
+        self.assertEqual(self.store.cp['next_step'],1)
+
     def test_queue_change_cannot_reuse_wrong_checkpoint(self):
         self.worker.one(); self.worker.plan[0]['id']='different-step'
         with self.assertRaisesRegex(Gate,'CHECKPOINT_PLAN_MISMATCH'): self.worker.one()

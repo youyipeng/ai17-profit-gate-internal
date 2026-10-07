@@ -409,10 +409,22 @@ class Worker:
                 files=proposal_files(step,result)
                 if step['id']=='reuse-license-v01' and result.get('_receipt',{}).get('web_search_events',0)==0:
                     raise Gate('RESEARCH_NOT_PERFORMED')
+                if step.get('seal_before_evaluation'):
+                    hashes={p:digest(text) for p,text in files.items()}
+                    sealed=cp.setdefault('frozen_holdouts',{})
+                    if step['id'] in sealed:
+                        if sealed[step['id']]['hashes']!=hashes: raise Gate('HOLDOUT_FROZEN_HASH_CHANGED')
+                    else:
+                        sealed[step['id']]={'at':now(),'hashes':hashes,'candidate_commit':head}
+                        seal_path='runtime/sealed/'+step['id']+'.json'
+                        seal=json.dumps({'freeze':sealed[step['id']],'files':files},indent=2)+'\n'
+                        cp.update(generation=cp['generation']+1,updated_at=now())
+                        head=self.store.publish(head,{seal_path:seal},cp)
+                        self.journal.event('holdout_sealed_before_evaluation',step['id'])
                 validation=self.validator(step,files,cp,head) if self.validator else {'accepted':True}
                 break
             except Gate as error:
-                if result.get('status')=='BLOCKED' or attempt==2 or error.code in ('SECRET_IN_ARTIFACT','PRODUCT_UNSAFE_CODE','PRODUCT_UNSAFE_IMPORT'):
+                if step.get('seal_before_evaluation') or result.get('status')=='BLOCKED' or attempt==2 or error.code in ('SECRET_IN_ARTIFACT','PRODUCT_UNSAFE_CODE','PRODUCT_UNSAFE_IMPORT'):
                     raise
                 repair=error.code; result=None
         receipt=result.get('_receipt',{'runtime':'test-fixture'})
