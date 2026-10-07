@@ -1,5 +1,5 @@
 {
-  "observed_at": "2026-10-07T06:48:25.945283+00:00",
+  "observed_at": "2026-10-07T14:48:25.945283+08:00",
   "platform": "Agensi",
   "draft_id": "452e496d-5905-497a-9597-4b39ac2cadab",
   "draft_url": "https://www.agensi.io/dashboard/submit?draft=452e496d-5905-497a-9597-4b39ac2cadab",
@@ -35,11 +35,11 @@
     "Reviewed script/read/write/browser/network permissions; no environment-variable harvesting requirement"
   ],
   "next_action": {
-    "owner": "user",
-    "action": "Send prepared support inquiry to info@agensi.io asking for a supported mainland-China individual non-crypto fiat payout route or explicit no-route confirmation",
-    "expected": "Sent-email confirmation, then official platform eligibility reply. No KYC/wallet creation requested now.",
-    "email_sent": false,
-    "prepared_file": "agensi-next-action.html"
+    "owner": "platform",
+    "action": "Await Agensi official response on existing PayPal or supported non-crypto fiat payout eligibility for mainland-China individual; no current user action",
+    "expected": "Official reply with eligibility, fees, KYC/tax/agreement requirements and exact activation steps, or explicit no-route confirmation",
+    "email_sent": true,
+    "gmail_url": "https://mail.google.com/mail/u/0/#all/1a115284d1f47c27"
   },
   "alternative": {
     "name": "Alipay SkillPay",
@@ -87,5 +87,71 @@
       "finding": "Supports SKILL.md but payouts are Stripe or Zoneless: repeats Agensi regional blocker."
     }
   ],
-  "monitoring": "Reuse existing checkpoint and reporter snapshot; no new automation or monitor."
+  "monitoring": {
+    "page_id": "page_02138239566c81918a3fa1711659699c",
+    "page_url": "https://chatgpt.com/space/page_02138239566c81918a3fa1711659699c",
+    "automation_id": "Automation_3244e2a0a4208191b09b5207c9e1e612",
+    "enabled": true,
+    "status": "active",
+    "runtime": "cloud",
+    "schedule": "BEGIN:VEVENT\nDTSTART:20261007T070429Z\nRRULE:FREQ=MINUTELY;INTERVAL=60\nEND:VEVENT",
+    "interval_minutes": 60,
+    "source_read_interactive_verified": true,
+    "source_read_hosted_verified": false,
+    "first_run": {
+      "run_id": "01a1152e-18f4-7006-b147-6c95d6fdde76",
+      "controller_automation_id": "Automation_3244e2a0a4208191b09b5207c9e1e612"
+    },
+    "notification": "Only new material reply, delivery failure, required personal action or access-failure change",
+    "new_reply_watch_created": true,
+    "duplicate_monitor_created": false,
+    "existing_reporter_reused": true
+  },
+  "linear": {
+    "milestone": "AI-17 v1.0.0 — Lite + Gumroad live / Agensi payout blocked",
+    "url": "https://linear.app/ai-automation-ops/issue/AI-17",
+    "issue": "AI-17",
+    "verified": true
+  },
+  "user_existing_paypal": true,
+  "paypal_payout_status": "Existing PayPal specifically included in SENT inquiry; awaiting official eligibility confirmation. Not enabled.",
+  "support_email_sent": true,
+  "support_email": {
+    "sent": true,
+    "from": "yipengyou72@gmail.com",
+    "to": "info@agensi.io",
+    "subject": "Mainland China individual creator - non-crypto payout eligibility for AI-17 Pro",
+    "message_id": "1a115284d1f47c27",
+    "thread_id": "1a115284d1f47c27",
+    "labels_verified": [
+      "SENT"
+    ],
+    "sent_at": "2026-10-07T14:58:45+08:00",
+    "sent_at_utc": "2026-10-07T06:58:45Z",
+    "gmail_url": "https://mail.google.com/mail/u/0/#all/1a115284d1f47c27",
+    "rfc_message_id": "<CAPBtybvJawnZzAa32m_1wgS_G61J-8wXrQt8X3g7+POT=L3JoQ@mail.gmail.com>",
+    "reply_received": false,
+    "baseline_search_complete": true,
+    "monitoring": {
+      "page_id": "page_02138239566c81918a3fa1711659699c",
+      "page_url": "https://chatgpt.com/space/page_02138239566c81918a3fa1711659699c",
+      "automation_id": "Automation_3244e2a0a4208191b09b5207c9e1e612",
+      "enabled": true,
+      "status": "active",
+      "runtime": "cloud",
+      "schedule": "BEGIN:VEVENT\nDTSTART:20261007T070429Z\nRRULE:FREQ=MINUTELY;INTERVAL=60\nEND:VEVENT",
+      "interval_minutes": 60,
+      "source_read_interactive_verified": true,
+      "source_read_hosted_verified": false,
+      "first_run": {
+        "run_id": "01a1152e-18f4-7006-b147-6c95d6fdde76",
+        "controller_automation_id": "Automation_3244e2a0a4208191b09b5207c9e1e612"
+      },
+      "notification": "Only new material reply, delivery failure, required personal action or access-failure change",
+      "new_reply_watch_created": true,
+      "duplicate_monitor_created": false,
+      "existing_reporter_reused": true
+    }
+  },
+  "status_updated_at": "2026-10-07T07:07:00.491381+00:00"
 }
