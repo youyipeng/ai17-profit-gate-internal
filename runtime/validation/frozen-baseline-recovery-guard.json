@@ -1,0 +1,8 @@
+{
+  "at": "2026-10-07T02:39:31.913813Z",
+  "tests": 30,
+  "changes": "Failure records deduplicate by unchanged result artifacts; frozen failed baseline survives prepared-journal loss and infrastructure metadata changes without new inference.",
+  "product_code_unchanged": true,
+  "grading_logic_unchanged": true,
+  "baseline_results_unchanged": true
+}

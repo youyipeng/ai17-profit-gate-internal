@@ -1,0 +1,49 @@
+{
+  "version": "v03",
+  "status": "executed_failed_superiority_gate",
+  "audited_commit": "9c9c8e3c317b802c21e32d4e36e1ad8d6e9b39de",
+  "candidate_freeze": "runtime/freeze/candidate-v03.json",
+  "holdout_freeze": "runtime/sealed/holdout-v03.json",
+  "full_evidence": "runtime/validation/benchmark-v03-audit.json",
+  "gates": {
+    "development_cases": {
+      "count": 39,
+      "correct": 39,
+      "minimum": 30,
+      "passed": true
+    },
+    "holdout_cases": {
+      "count": 30,
+      "correct": 30,
+      "minimum": 10,
+      "risk_positive": 24,
+      "minimum_risk_positive": 5,
+      "passed": true
+    },
+    "math_repeatable": {
+      "vectors": 32,
+      "invocations": 288,
+      "oracle_failures": 0,
+      "inconsistent_outputs": 0,
+      "passed": true
+    },
+    "risk_miss_rate_lower_than_baseline": {
+      "risk_positive": 24,
+      "baseline_risk_misses": 0,
+      "product_risk_misses": 0,
+      "baseline_correct": 27,
+      "baseline_total": 30,
+      "threshold_unchanged": true,
+      "strict_improvement": false,
+      "maximum_product_misses": 0,
+      "minimum_baseline_misses": 1,
+      "comparison": "product_misses < baseline_misses on the same frozen cohort",
+      "passed": false
+    }
+  },
+  "benchmark_gate_passed": false,
+  "same_provider_synthetic": true,
+  "external_actual_calibration": false,
+  "public_release_allowed": false,
+  "reason": "Both systems have zero risk misses; strict improvement remains unproven."
+}

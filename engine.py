@@ -404,6 +404,18 @@ class Worker:
             result={'status':'SUCCESS','gate':'NONE','summary':'Restored immutable sealed holdout, no resampling','files':[{'path':p,'content':s} for p,s in sealed['files'].items()], '_receipt':{'runtime':'frozen-holdout-recovery','original_freeze':sealed['freeze']}}
             self.journal.save(key,result)
             self.journal.event('frozen_holdout_restored',step['id'])
+        if result is None and step['id'].startswith('baseline-comparison-'):
+            prior=next((x for x in reversed(cp.get('experiments',[])) if x['id']==step['id']),None)
+            holdout_path=step.get('holdout_path','benchmarks/holdout.json')
+            freeze=cp.get('frozen_holdouts',{}).get(Path(holdout_path).stem)
+            if prior and freeze:
+                frozen_input=self.store.files([holdout_path],head)[holdout_path]
+                if digest(frozen_input)!=freeze['hashes'].get(holdout_path): raise Gate('HOLDOUT_FROZEN_HASH_CHANGED')
+                frozen_files=self.store.files(step['paths'],head)
+                if any(digest(s)!=prior['hashes'].get(p) for p,s in frozen_files.items()): raise Gate('ARTIFACT_HASH_MISMATCH')
+                result={'status':'SUCCESS','gate':'NONE','summary':'Restored frozen baseline, no adaptive resampling','files':[{'path':p,'content':s} for p,s in frozen_files.items()], '_receipt':{'runtime':'frozen-baseline-recovery','original_experiment':prior['id'],'input_freeze':freeze}}
+                self.journal.save(key,result)
+                self.journal.event('frozen_baseline_restored',step['id'])
         if result and result.get('status')=='BLOCKED': result=None
         repair=None
         for attempt in range(3):
@@ -438,7 +450,10 @@ class Worker:
         receipts=json.dumps({'step':step['id'],'receipt':receipt,'validation':validation},indent=2)+'\n'
         published=dict(files); published[receipt_path]=receipts
         if validation.get('release_gate_passed') is False:
-            cp.setdefault('experiments',[]).append({'id':step['id'],'at':now(),'hashes':{p:digest(s) for p,s in published.items()},'validation':validation})
+            experiment={'id':step['id'],'at':now(),'hashes':{p:digest(s) for p,s in published.items()},'validation':validation}
+            experiments=cp.setdefault('experiments',[])
+            if not any(x['id']==experiment['id'] and all(x['hashes'].get(p)==experiment['hashes'][p] for p in step['paths']) for x in experiments):
+                experiments.append(experiment)
             cp.update(status='BLOCKED',blocker='BENCHMARK_GATE_FAILED_BASELINE',generation=cp['generation']+1,updated_at=now())
             self.store.publish(head,published,cp); self.update_health(cp)
             (self.runtime/'checkpoint.json').write_text(json.dumps(cp,indent=2),encoding='utf-8')

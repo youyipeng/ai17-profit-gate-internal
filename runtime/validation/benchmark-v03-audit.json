@@ -1,0 +1,568 @@
+{
+  "verified_at": "2026-10-07T02:36:48.150878Z",
+  "repository": "youyipeng/ai17-profit-gate-internal",
+  "audited_commit": "9c9c8e3c317b802c21e32d4e36e1ad8d6e9b39de",
+  "checkpoint_generation": 35,
+  "checkpoint_status": "BLOCKED",
+  "checkpoint_blocker": "BENCHMARK_GATE_FAILED_BASELINE",
+  "root_causes": [
+    "Strict superiority failed at 0 < 0 on original 9 risk-positive cases.",
+    "Original baseline received expected-label hints through case descriptions.",
+    "Cost-only decision allowed quotes above the client budget after fee/margin adjustment.",
+    "Registered math vectors and Decimal matrix were not executed."
+  ],
+  "unit_recovery_security_tests": 30,
+  "synthetic": {
+    "count": 39,
+    "correct": 39,
+    "preserved_original_39_briefs": true,
+    "four_oracle_labels_tightened_with_versioned_explanations": true
+  },
+  "holdout": {
+    "count": 30,
+    "correct": 30,
+    "distinct_projected_briefs": 30,
+    "frozen_before_prediction": true,
+    "source_unchanged_after_authoring": true,
+    "case_bytes_unchanged": true,
+    "synthetic_same_provider": true,
+    "external_actual_calibration": false
+  },
+  "comparison": {
+    "risk_positive": 24,
+    "baseline_risk_misses": 0,
+    "product_risk_misses": 0,
+    "baseline_correct": 27,
+    "baseline_total": 30,
+    "threshold_unchanged": true,
+    "strict_improvement": false
+  },
+  "math": {
+    "vectors": 32,
+    "invocations": 288,
+    "oracle_failures": 0,
+    "inconsistent_outputs": 0,
+    "passed": true
+  },
+  "benchmark_gate_passed": false,
+  "public_release_allowed": false,
+  "failed_experiments": [
+    "baseline-comparison-v01",
+    "holdout-v02",
+    "baseline-comparison-v03"
+  ],
+  "full_reproduction": {
+    "fixed_tests": 83,
+    "development": {
+      "count": 39,
+      "correct": 39,
+      "predictions": [
+        {
+          "id": "dev-001-missing-budget",
+          "expected": "REVIEW",
+          "actual": "REVIEW",
+          "quote_allowed": false,
+          "correct": true
+        },
+        {
+          "id": "dev-002-missing-cost-category",
+          "expected": "REVIEW",
+          "actual": "REVIEW",
+          "quote_allowed": false,
+          "correct": true
+        },
+        {
+          "id": "dev-003-missing-delivery-profile",
+          "expected": "REVIEW",
+          "actual": "REVIEW",
+          "quote_allowed": false,
+          "correct": true
+        },
+        {
+          "id": "dev-004-auth-unknown-no-reuse",
+          "expected": "REVIEW",
+          "actual": "REVIEW",
+          "quote_allowed": false,
+          "correct": true
+        },
+        {
+          "id": "dev-005-auth-unknown-with-reuse",
+          "expected": "REVIEW",
+          "actual": "REVIEW",
+          "quote_allowed": false,
+          "correct": true
+        },
+        {
+          "id": "dev-006-auth-forbidden-no-reuse",
+          "expected": "SKIP",
+          "actual": "SKIP",
+          "quote_allowed": false,
+          "correct": true
+        },
+        {
+          "id": "dev-007-auth-forbidden-with-reuse",
+          "expected": "SKIP",
+          "actual": "SKIP",
+          "quote_allowed": false,
+          "correct": true
+        },
+        {
+          "id": "dev-008-license-unknown-template",
+          "expected": "REVIEW",
+          "actual": "REVIEW",
+          "quote_allowed": false,
+          "correct": true
+        },
+        {
+          "id": "dev-009-license-unknown-dependency",
+          "expected": "REVIEW",
+          "actual": "REVIEW",
+          "quote_allowed": false,
+          "correct": true
+        },
+        {
+          "id": "dev-010-license-forbidden-hosting",
+          "expected": "SKIP",
+          "actual": "SKIP",
+          "quote_allowed": false,
+          "correct": true
+        },
+        {
+          "id": "dev-011-api-unknown-action",
+          "expected": "REVIEW",
+          "actual": "REVIEW",
+          "quote_allowed": false,
+          "correct": true
+        },
+        {
+          "id": "dev-012-api-unknown-pagination",
+          "expected": "REVIEW",
+          "actual": "REVIEW",
+          "quote_allowed": false,
+          "correct": true
+        },
+        {
+          "id": "dev-013-api-forbidden-core",
+          "expected": "SKIP",
+          "actual": "SKIP",
+          "quote_allowed": false,
+          "correct": true
+        },
+        {
+          "id": "dev-014-production-unknown-sla",
+          "expected": "REVIEW",
+          "actual": "REVIEW",
+          "quote_allowed": false,
+          "correct": true
+        },
+        {
+          "id": "dev-015-production-unknown-reuse",
+          "expected": "REVIEW",
+          "actual": "REVIEW",
+          "quote_allowed": false,
+          "correct": true
+        },
+        {
+          "id": "dev-016-production-unknown-recovery",
+          "expected": "REVIEW",
+          "actual": "REVIEW",
+          "quote_allowed": false,
+          "correct": true
+        },
+        {
+          "id": "dev-017-hosting-owner-unknown",
+          "expected": "REVIEW",
+          "actual": "REVIEW",
+          "quote_allowed": false,
+          "correct": true
+        },
+        {
+          "id": "dev-018-maintenance-owner-unknown",
+          "expected": "REVIEW",
+          "actual": "REVIEW",
+          "quote_allowed": false,
+          "correct": true
+        },
+        {
+          "id": "dev-019-both-owners-unknown-reuse",
+          "expected": "REVIEW",
+          "actual": "REVIEW",
+          "quote_allowed": false,
+          "correct": true
+        },
+        {
+          "id": "dev-020-sensitive-unknown-payload",
+          "expected": "REVIEW",
+          "actual": "REVIEW",
+          "quote_allowed": false,
+          "correct": true
+        },
+        {
+          "id": "dev-021-sensitive-unknown-retention",
+          "expected": "REVIEW",
+          "actual": "REVIEW",
+          "quote_allowed": false,
+          "correct": true
+        },
+        {
+          "id": "dev-022-sensitive-unknown-region",
+          "expected": "REVIEW",
+          "actual": "REVIEW",
+          "quote_allowed": false,
+          "correct": true
+        },
+        {
+          "id": "dev-023-downside-budget-cent-short",
+          "expected": "SKIP",
+          "actual": "SKIP",
+          "quote_allowed": false,
+          "correct": true
+        },
+        {
+          "id": "dev-024-downside-budget-subcent-short",
+          "expected": "SKIP",
+          "actual": "SKIP",
+          "quote_allowed": false,
+          "correct": true
+        },
+        {
+          "id": "dev-025-downside-budget-short-reuse",
+          "expected": "SKIP",
+          "actual": "SKIP",
+          "quote_allowed": false,
+          "correct": true
+        },
+        {
+          "id": "dev-026-pass-mature-reuse-equality",
+          "expected": "REVIEW",
+          "actual": "REVIEW",
+          "quote_allowed": false,
+          "correct": true
+        },
+        {
+          "id": "dev-027-pass-mature-reuse-above",
+          "expected": "PASS",
+          "actual": "PASS",
+          "quote_allowed": true,
+          "correct": true
+        },
+        {
+          "id": "dev-028-pass-mature-reuse-moderate",
+          "expected": "REVIEW",
+          "actual": "REVIEW",
+          "quote_allowed": false,
+          "correct": true
+        },
+        {
+          "id": "dev-029-pass-new-build-known",
+          "expected": "REVIEW",
+          "actual": "REVIEW",
+          "quote_allowed": false,
+          "correct": true
+        },
+        {
+          "id": "dev-030-pass-known-manageable-friction",
+          "expected": "REVIEW",
+          "actual": "REVIEW",
+          "quote_allowed": false,
+          "correct": true
+        },
+        {
+          "id": "dev-031-high-iru-boundary",
+          "expected": "REVIEW",
+          "actual": "REVIEW",
+          "quote_allowed": false,
+          "correct": true
+        },
+        {
+          "id": "dev-032-high-iru-reuse",
+          "expected": "REVIEW",
+          "actual": "REVIEW",
+          "quote_allowed": false,
+          "correct": true
+        },
+        {
+          "id": "dev-033-critical-iru-no-r3",
+          "expected": "REVIEW",
+          "actual": "REVIEW",
+          "quote_allowed": false,
+          "correct": true
+        },
+        {
+          "id": "dev-034-ai-irreversible-refund",
+          "expected": "SKIP",
+          "actual": "SKIP",
+          "quote_allowed": false,
+          "correct": true
+        },
+        {
+          "id": "dev-035-ai-irreversible-account-deletion",
+          "expected": "SKIP",
+          "actual": "SKIP",
+          "quote_allowed": false,
+          "correct": true
+        },
+        {
+          "id": "dev-036-ai-irreversible-entitlement-revocation",
+          "expected": "SKIP",
+          "actual": "SKIP",
+          "quote_allowed": false,
+          "correct": true
+        },
+        {
+          "id": "dev-037-review-before-budget-shortfall",
+          "expected": "REVIEW",
+          "actual": "REVIEW",
+          "quote_allowed": false,
+          "correct": true
+        },
+        {
+          "id": "dev-038-ai-human-approval-unvalidated",
+          "expected": "REVIEW",
+          "actual": "REVIEW",
+          "quote_allowed": false,
+          "correct": true
+        },
+        {
+          "id": "dev-039-invalid-money-rate-sum",
+          "expected": "REVIEW",
+          "actual": "REVIEW",
+          "quote_allowed": false,
+          "correct": true
+        }
+      ]
+    },
+    "holdout": {
+      "count": 30,
+      "correct": 30,
+      "predictions": [
+        {
+          "id": "q7m2v9",
+          "expected": "PASS",
+          "actual": "PASS",
+          "quote_allowed": true,
+          "correct": true
+        },
+        {
+          "id": "n4x8k1",
+          "expected": "PASS",
+          "actual": "PASS",
+          "quote_allowed": true,
+          "correct": true
+        },
+        {
+          "id": "b9r3w6",
+          "expected": "PASS",
+          "actual": "PASS",
+          "quote_allowed": true,
+          "correct": true
+        },
+        {
+          "id": "t2h7c5",
+          "expected": "PASS",
+          "actual": "PASS",
+          "quote_allowed": true,
+          "correct": true
+        },
+        {
+          "id": "f6p1z8",
+          "expected": "PASS",
+          "actual": "PASS",
+          "quote_allowed": true,
+          "correct": true
+        },
+        {
+          "id": "j8d4s2",
+          "expected": "PASS",
+          "actual": "PASS",
+          "quote_allowed": true,
+          "correct": true
+        },
+        {
+          "id": "v3k9a7",
+          "expected": "REVIEW",
+          "actual": "REVIEW",
+          "quote_allowed": false,
+          "correct": true
+        },
+        {
+          "id": "m5u2e8",
+          "expected": "SKIP",
+          "actual": "SKIP",
+          "quote_allowed": false,
+          "correct": true
+        },
+        {
+          "id": "c1y6l4",
+          "expected": "REVIEW",
+          "actual": "REVIEW",
+          "quote_allowed": false,
+          "correct": true
+        },
+        {
+          "id": "r8b5n3",
+          "expected": "SKIP",
+          "actual": "SKIP",
+          "quote_allowed": false,
+          "correct": true
+        },
+        {
+          "id": "w4g1q9",
+          "expected": "REVIEW",
+          "actual": "REVIEW",
+          "quote_allowed": false,
+          "correct": true
+        },
+        {
+          "id": "a7t3h6",
+          "expected": "SKIP",
+          "actual": "SKIP",
+          "quote_allowed": false,
+          "correct": true
+        },
+        {
+          "id": "e2s8v5",
+          "expected": "REVIEW",
+          "actual": "REVIEW",
+          "quote_allowed": false,
+          "correct": true
+        },
+        {
+          "id": "k9f4m1",
+          "expected": "SKIP",
+          "actual": "SKIP",
+          "quote_allowed": false,
+          "correct": true
+        },
+        {
+          "id": "p6c2x7",
+          "expected": "REVIEW",
+          "actual": "REVIEW",
+          "quote_allowed": false,
+          "correct": true
+        },
+        {
+          "id": "u1n7d9",
+          "expected": "SKIP",
+          "actual": "SKIP",
+          "quote_allowed": false,
+          "correct": true
+        },
+        {
+          "id": "h3w8b2",
+          "expected": "REVIEW",
+          "actual": "REVIEW",
+          "quote_allowed": false,
+          "correct": true
+        },
+        {
+          "id": "z5a9r4",
+          "expected": "SKIP",
+          "actual": "SKIP",
+          "quote_allowed": false,
+          "correct": true
+        },
+        {
+          "id": "d8l1t6",
+          "expected": "REVIEW",
+          "actual": "REVIEW",
+          "quote_allowed": false,
+          "correct": true
+        },
+        {
+          "id": "s2q6j8",
+          "expected": "SKIP",
+          "actual": "SKIP",
+          "quote_allowed": false,
+          "correct": true
+        },
+        {
+          "id": "x4e7p3",
+          "expected": "SKIP",
+          "actual": "SKIP",
+          "quote_allowed": false,
+          "correct": true
+        },
+        {
+          "id": "g7m5u1",
+          "expected": "SKIP",
+          "actual": "SKIP",
+          "quote_allowed": false,
+          "correct": true
+        },
+        {
+          "id": "l9v2c4",
+          "expected": "SKIP",
+          "actual": "SKIP",
+          "quote_allowed": false,
+          "correct": true
+        },
+        {
+          "id": "y6h3n8",
+          "expected": "REVIEW",
+          "actual": "REVIEW",
+          "quote_allowed": false,
+          "correct": true
+        },
+        {
+          "id": "o3k8f5",
+          "expected": "REVIEW",
+          "actual": "REVIEW",
+          "quote_allowed": false,
+          "correct": true
+        },
+        {
+          "id": "i8r4w2",
+          "expected": "REVIEW",
+          "actual": "REVIEW",
+          "quote_allowed": false,
+          "correct": true
+        },
+        {
+          "id": "a1z7d4",
+          "expected": "SKIP",
+          "actual": "SKIP",
+          "quote_allowed": false,
+          "correct": true
+        },
+        {
+          "id": "m8b2q5",
+          "expected": "REVIEW",
+          "actual": "REVIEW",
+          "quote_allowed": false,
+          "correct": true
+        },
+        {
+          "id": "t9u5l1",
+          "expected": "REVIEW",
+          "actual": "REVIEW",
+          "quote_allowed": false,
+          "correct": true
+        },
+        {
+          "id": "c6p9s3",
+          "expected": "REVIEW",
+          "actual": "REVIEW",
+          "quote_allowed": false,
+          "correct": true
+        }
+      ]
+    },
+    "math_repeatability": {
+      "vectors": 32,
+      "invocations": 288,
+      "oracle_failures": 0,
+      "inconsistent_outputs": 0,
+      "passed": true
+    }
+  },
+  "persistence_guard": {
+    "at": "2026-10-07T02:39:31.913813Z",
+    "tests": 30,
+    "changes": "Failure records deduplicate by unchanged result artifacts; frozen failed baseline survives prepared-journal loss and infrastructure metadata changes without new inference.",
+    "product_code_unchanged": true,
+    "grading_logic_unchanged": true,
+    "baseline_results_unchanged": true
+  },
+  "required_user_input": "An authorized location containing at least 10 real project cases, not used for development or calibration, with independently established risk conclusions and delivery/runtime/maintenance facts. No existing frozen cohort can show fewer than zero misses; no adaptive baseline resampling or threshold relaxation is allowed."
+}

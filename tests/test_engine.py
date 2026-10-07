@@ -105,6 +105,32 @@ class EngineTests(unittest.TestCase):
         self.assertEqual(len(self.store.cp['experiments']),1)
         self.assertEqual(self.store.cp['blocker'],'BENCHMARK_GATE_FAILED_BASELINE')
 
+    def test_repeated_failed_comparison_reuses_and_deduplicates(self):
+        self.worker.validator=lambda *a:{'release_gate_passed':False}
+        self.worker.one();self.worker.one(resume=True);self.worker.one()
+        self.assertEqual(len(self.store.cp['experiments']),1)
+        self.assertEqual(self.model.calls,['first'])
+        self.assertEqual(self.store.cp['completed'],[])
+
+    def test_frozen_failed_baseline_is_not_resampled_after_cache_loss(self):
+        brief={'risks':{'auth':'unknown'}}
+        holdout=json.dumps([{'id':'opaque','brief':brief,'expected_decision':'REVIEW','description':'oracle'}])
+        path='benchmarks/holdout-test.json'
+        self.store.artifacts[path]=holdout
+        self.store.cp['frozen_holdouts']={'holdout-test':{'hashes':{path:digest(holdout)}}}
+        self.worker.plan=[{'id':'baseline-comparison-test','paths':['benchmarks/raw-test.json','specs/protocol.md'],'holdout_path':path}]
+        def execute(step,context,repair=None):
+            self.model.calls.append(step['id'])
+            return {'status':'SUCCESS','gate':'NONE','files':[{'path':'benchmarks/raw-test.json','content':'[]'},{'path':'specs/protocol.md','content':'fixture'}]}
+        self.model.execute=execute
+        self.worker.validator=lambda *a:{'release_gate_passed':False}
+        self.worker.one()
+        self.worker.journal.db.execute('DELETE FROM prepared');self.worker.journal.db.commit()
+        self.worker.one(resume=True);self.worker.one()
+        self.assertEqual(self.model.calls,['baseline-comparison-test'])
+        self.assertEqual(len(self.store.cp['experiments']),1)
+        self.assertEqual(self.store.cp['next_step'],0)
+
     def test_holdout_is_sealed_remotely_before_validator(self):
         self.worker.plan[0]['seal_before_evaluation']=True
         def validate(step,files,cp,head):
