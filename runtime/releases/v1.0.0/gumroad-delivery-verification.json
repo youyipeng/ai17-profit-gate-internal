@@ -1,0 +1,18 @@
+{
+  "pro": {
+    "creator_test_mode": true,
+    "charged": false,
+    "test_excluded_from_sales_and_revenue": true,
+    "receipt_and_file_entry_verified": true,
+    "final_zip_download_verified": false,
+    "pending": "Browser download interaction blocked by user-managed Windows PayPal passkey prompt. Receipt download route requires authenticated browser; no session extraction."
+  },
+  "bundle": {
+    "creator_test_mode": true,
+    "charged": false,
+    "test_excluded_from_sales_and_revenue": true,
+    "receipt_and_file_entry_verified": true,
+    "final_zip_download_verified": false,
+    "pending": "Browser download interaction blocked by user-managed Windows PayPal passkey prompt. Receipt download route requires authenticated browser; no session extraction."
+  }
+}

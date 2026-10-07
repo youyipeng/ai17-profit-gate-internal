@@ -1,5 +1,5 @@
 {
-  "observed_at": "2026-10-07T04:10:30.920055Z",
+  "observed_at": "2026-10-07T06:17:12.300808Z",
   "version": "1.0.0",
   "channels": {
     "version": "1.0.0",
@@ -25,13 +25,39 @@
       "user_action": "A supported lawful creator payout route must be confirmed before submission"
     },
     "gumroad": {
-      "state": "drafts_saved_payout_required",
+      "state": "published",
+      "url": "https://yipengyou.gumroad.com/l/ai17-profit-gate-pro",
+      "products": {
+        "pro": {
+          "url": "https://yipengyou.gumroad.com/l/ai17-profit-gate-pro",
+          "price_usd": 29,
+          "product_id": "irqud",
+          "creator_unpublish_control_verified": true,
+          "public_price_verified": true,
+          "public_http": 200,
+          "purchase_entry_and_checkout_verified": true
+        },
+        "bundle": {
+          "url": "https://yipengyou.gumroad.com/l/ai17-profit-gate-bundle",
+          "price_usd": 49,
+          "product_id": "wpnidi",
+          "creator_unpublish_control_verified": true,
+          "public_price_verified": true,
+          "public_http": 200,
+          "purchase_entry_and_checkout_verified": true
+        }
+      },
       "pro_usd": 29,
       "bundle_usd": 49,
-      "publicly_purchasable": false,
-      "pro_draft_url": "https://gumroad.com/products/irqud/edit",
-      "bundle_draft_url": "https://gumroad.com/products/wpnidi/edit",
-      "user_action": "Creator must truthfully confirm China residence/ID and set an eligible payout method on https://gumroad.com/settings/payments"
+      "publicly_purchasable": true,
+      "published_at": "2026-10-07T06:16:06.317095Z",
+      "creator_test_orders": 2,
+      "tests_excluded_from_sales_and_revenue": true,
+      "real_sales": null,
+      "real_income": null,
+      "payout_received": false,
+      "payout_setup_saved_by_creator": true,
+      "platform_discover_listing": "Not verified; platform requires real sale and account risk review. No paid promotion activated."
     },
     "benchmark_scope": "20 public implementation briefs: 10 diagnostic + 10 final reserve; internal model-assisted labels; no future guarantee"
   },
@@ -45,8 +71,8 @@
       "content_verified": true
     }
   },
-  "paid_checkout": "not_verified: both platforms block publication without payouts",
-  "paid_zip_upload": "Saved and verified in authenticated creator forms; not a completed buyer download",
+  "paid_checkout": "Gumroad Pro and Bundle public entries and creator-test checkout verified; no real card charge or PayPal deposit tested. Agensi not published.",
+  "paid_zip_upload": "Both Gumroad packages attached and delivered as entries on successful creator-test receipts; ZIP download status recorded separately.",
   "privacy": "Public tree created from explicit 19-file Lite allowlist; private repository remains private; no raw holdout/gold/internal prompts or Pro kernels in Lite",
   "public_release_download": {
     "url": "https://github.com/youyipeng/ai17-profit-gate-lite/releases/download/v1.0.0/ai17-lite-v1.0.0.zip",
@@ -90,6 +116,131 @@
     "ai17-pro-v1.0.0.zip": {
       "bytes": 16382,
       "sha256": "aaa2860d16f6ca2f535d8663722375a78466271914f028b16545a0a716da19a9"
+    }
+  },
+  "deployment": {
+    "private_commit": "58aac177afd34e1462c9ff2d6915c2dcf6bac8ac",
+    "generation": 43,
+    "phase": "POST_RELEASE_OBSERVATION",
+    "reporter_snapshot_updated": true,
+    "linear_updated": true,
+    "worker_pid": 45760,
+    "final_checkpoint_generation": 44,
+    "worker_health": {
+      "status": "READY",
+      "generation": 44,
+      "next_step": 10,
+      "blocker": null,
+      "updated_at": "2026-10-07T04:12:59.301722Z",
+      "phase": "POST_RELEASE_OBSERVATION",
+      "last_observation_at": "2026-10-07T04:12:24.685728Z",
+      "observation_transport": "complete"
+    },
+    "public_tree_files": 19,
+    "public_tree_matches_allowlist": true,
+    "internal_repository_private": true,
+    "reporter_generation": 44,
+    "reporter_phase": "POST_RELEASE_OBSERVATION"
+  },
+  "post_release_observation": {
+    "observed_at": "2026-10-07T04:12:24.685728Z",
+    "organic_installs": null,
+    "sales": null,
+    "paid_customer_feedback": null,
+    "github": {
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "feedback": [],
+      "views": {
+        "count": 0,
+        "uniques": 0,
+        "window": "GitHub 14-day traffic; release checks may be included"
+      },
+      "clones": {
+        "count": 0,
+        "uniques": 0,
+        "window": "GitHub 14-day traffic; release checks may be included"
+      }
+    },
+    "public_pages": {
+      "github": {
+        "http": 200,
+        "content_verified": true
+      },
+      "skills_sh": {
+        "http": 200,
+        "content_verified": true
+      }
+    },
+    "manual_analytics_blockers": [
+      "skills.sh authenticated analytics requires an available supported token/API; public display counts include the release smoke install",
+      "Agensi creator analytics has no configured account API credential; browser/dashboard review required",
+      "Gumroad sales analytics has no configured supported account API credential; browser/dashboard review required"
+    ],
+    "calibration": "No real delivered-project outcomes received. No coefficients changed.",
+    "signature": "cc672ed6b78c58d7cf7ef1e388ca85e24ba6270b98f15e06f01aad0cebe9dba6"
+  },
+  "gumroad_public_verification": {
+    "pro": {
+      "url": "https://yipengyou.gumroad.com/l/ai17-profit-gate-pro",
+      "http": 200,
+      "title_verified": true,
+      "version_verified": true,
+      "expected_price_usd": 29,
+      "purchase_cta": [],
+      "unavailable_message": false,
+      "refund_policy_visible": true,
+      "github_link_present": true,
+      "public_price_verified": true,
+      "structured_offers": [
+        {
+          "@type": "Offer",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "url": "https://yipengyou.gumroad.com/l/ai17-profit-gate-pro",
+          "price": 29.0
+        }
+      ]
+    },
+    "bundle": {
+      "url": "https://yipengyou.gumroad.com/l/ai17-profit-gate-bundle",
+      "http": 200,
+      "title_verified": true,
+      "version_verified": true,
+      "expected_price_usd": 49,
+      "purchase_cta": [],
+      "unavailable_message": false,
+      "refund_policy_visible": true,
+      "github_link_present": true,
+      "public_price_verified": true,
+      "structured_offers": [
+        {
+          "@type": "Offer",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "url": "https://yipengyou.gumroad.com/l/ai17-profit-gate-bundle",
+          "price": 49.0
+        }
+      ]
+    }
+  },
+  "gumroad_creator_test_delivery": {
+    "pro": {
+      "creator_test_mode": true,
+      "charged": false,
+      "test_excluded_from_sales_and_revenue": true,
+      "receipt_and_file_entry_verified": true,
+      "final_zip_download_verified": false,
+      "pending": "Browser download interaction blocked by user-managed Windows PayPal passkey prompt. Receipt download route requires authenticated browser; no session extraction."
+    },
+    "bundle": {
+      "creator_test_mode": true,
+      "charged": false,
+      "test_excluded_from_sales_and_revenue": true,
+      "receipt_and_file_entry_verified": true,
+      "final_zip_download_verified": false,
+      "pending": "Browser download interaction blocked by user-managed Windows PayPal passkey prompt. Receipt download route requires authenticated browser; no session extraction."
     }
   }
 }

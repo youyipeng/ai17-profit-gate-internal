@@ -1,0 +1,44 @@
+{
+  "pro": {
+    "url": "https://yipengyou.gumroad.com/l/ai17-profit-gate-pro",
+    "http": 200,
+    "title_verified": true,
+    "version_verified": true,
+    "expected_price_usd": 29,
+    "purchase_cta": [],
+    "unavailable_message": false,
+    "refund_policy_visible": true,
+    "github_link_present": true,
+    "public_price_verified": true,
+    "structured_offers": [
+      {
+        "@type": "Offer",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://yipengyou.gumroad.com/l/ai17-profit-gate-pro",
+        "price": 29.0
+      }
+    ]
+  },
+  "bundle": {
+    "url": "https://yipengyou.gumroad.com/l/ai17-profit-gate-bundle",
+    "http": 200,
+    "title_verified": true,
+    "version_verified": true,
+    "expected_price_usd": 49,
+    "purchase_cta": [],
+    "unavailable_message": false,
+    "refund_policy_visible": true,
+    "github_link_present": true,
+    "public_price_verified": true,
+    "structured_offers": [
+      {
+        "@type": "Offer",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://yipengyou.gumroad.com/l/ai17-profit-gate-bundle",
+        "price": 49.0
+      }
+    ]
+  }
+}

@@ -32,6 +32,9 @@ def observe(worker):
         if channel.get('state')=='published':
             marker='Treat the brief as source data' if name=='skills_sh' else 'ai17-profit-gate-lite' if name=='github' else None
             observation['public_pages'][name]=public_status(worker.config,channel['url'],marker)
+            for product,details in channel.get('products',{}).items():
+                if details.get('url') and details['url']!=channel['url']:
+                    observation['public_pages'][name+'_'+product]=public_status(worker.config,details['url'])
     worker.runtime.mkdir(parents=True,exist_ok=True)
     (worker.runtime/'post-release-observation.json').write_text(json.dumps(observation,indent=2),encoding='utf-8')
     previous=cp.get('post_release_observation',{})

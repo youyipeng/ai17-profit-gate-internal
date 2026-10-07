@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generation": 44,
+  "generation": 45,
   "status": "READY",
   "next_step": 10,
   "completed": [
@@ -1589,7 +1589,7 @@
     }
   ],
   "blocker": null,
-  "updated_at": "2026-10-07T04:12:59.301722Z",
+  "updated_at": "2026-10-07T06:17:12.293089Z",
   "linear_outbox": [],
   "public_release_allowed": true,
   "experiments": [
@@ -3115,13 +3115,39 @@
         "user_action": "A supported lawful creator payout route must be confirmed before submission"
       },
       "gumroad": {
-        "state": "drafts_saved_payout_required",
+        "state": "published",
+        "url": "https://yipengyou.gumroad.com/l/ai17-profit-gate-pro",
+        "products": {
+          "pro": {
+            "url": "https://yipengyou.gumroad.com/l/ai17-profit-gate-pro",
+            "price_usd": 29,
+            "product_id": "irqud",
+            "creator_unpublish_control_verified": true,
+            "public_price_verified": true,
+            "public_http": 200,
+            "purchase_entry_and_checkout_verified": true
+          },
+          "bundle": {
+            "url": "https://yipengyou.gumroad.com/l/ai17-profit-gate-bundle",
+            "price_usd": 49,
+            "product_id": "wpnidi",
+            "creator_unpublish_control_verified": true,
+            "public_price_verified": true,
+            "public_http": 200,
+            "purchase_entry_and_checkout_verified": true
+          }
+        },
         "pro_usd": 29,
         "bundle_usd": 49,
-        "publicly_purchasable": false,
-        "pro_draft_url": "https://gumroad.com/products/irqud/edit",
-        "bundle_draft_url": "https://gumroad.com/products/wpnidi/edit",
-        "user_action": "Creator must truthfully confirm China residence/ID and set an eligible payout method on https://gumroad.com/settings/payments"
+        "publicly_purchasable": true,
+        "published_at": "2026-10-07T06:16:06.317095Z",
+        "creator_test_orders": 2,
+        "tests_excluded_from_sales_and_revenue": true,
+        "real_sales": null,
+        "real_income": null,
+        "payout_received": false,
+        "payout_setup_saved_by_creator": true,
+        "platform_discover_listing": "Not verified; platform requires real sale and account risk review. No paid promotion activated."
       }
     },
     "commercial_release_complete": false,
@@ -3142,7 +3168,26 @@
     "linear_milestone_id": "92c995e4-451a-461c-9d5a-80487abd0781",
     "paid_gates_pending": true,
     "observer_interval_seconds": 900,
-    "hosting": "Existing local continuous worker; requires this PC to be awake and online; existing logon supervisor reused"
+    "hosting": "Existing local continuous worker; requires this PC to be awake and online; existing logon supervisor reused",
+    "gumroad_delivery_validation": {
+      "pro": {
+        "creator_test_mode": true,
+        "charged": false,
+        "test_excluded_from_sales_and_revenue": true,
+        "receipt_and_file_entry_verified": true,
+        "final_zip_download_verified": false,
+        "pending": "Browser download interaction blocked by user-managed Windows PayPal passkey prompt. Receipt download route requires authenticated browser; no session extraction."
+      },
+      "bundle": {
+        "creator_test_mode": true,
+        "charged": false,
+        "test_excluded_from_sales_and_revenue": true,
+        "receipt_and_file_entry_verified": true,
+        "final_zip_download_verified": false,
+        "pending": "Browser download interaction blocked by user-managed Windows PayPal passkey prompt. Receipt download route requires authenticated browser; no session extraction."
+      }
+    },
+    "latest_public_documentation_commit": "a1bc47debde7045bdd01bc111c40e5edcf63a1fa"
   },
   "linear_outbox_acknowledgement": {
     "count": 5,
