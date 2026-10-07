@@ -1,5 +1,5 @@
 {
-  "observed_at": "2026-10-07T06:17:12.300808Z",
+  "observed_at": "2026-10-07T06:24:59.762595Z",
   "version": "1.0.0",
   "channels": {
     "version": "1.0.0",
@@ -72,7 +72,7 @@
     }
   },
   "paid_checkout": "Gumroad Pro and Bundle public entries and creator-test checkout verified; no real card charge or PayPal deposit tested. Agensi not published.",
-  "paid_zip_upload": "Both Gumroad packages attached and delivered as entries on successful creator-test receipts; ZIP download status recorded separately.",
+  "paid_zip_upload": "Pro and Bundle attached to successful creator-test receipts. Actual user-downloaded Bundle ZIP verified against upload hash, all 18 bundled Pro files identical, examples pass; standalone Pro binary retrieval recorded separately.",
   "privacy": "Public tree created from explicit 19-file Lite allowlist; private repository remains private; no raw holdout/gold/internal prompts or Pro kernels in Lite",
   "public_release_download": {
     "url": "https://github.com/youyipeng/ai17-profit-gate-lite/releases/download/v1.0.0/ai17-lite-v1.0.0.zip",
@@ -119,13 +119,13 @@
     }
   },
   "deployment": {
-    "private_commit": "58aac177afd34e1462c9ff2d6915c2dcf6bac8ac",
+    "private_commit": "dde6f134b1bcfcacdbdb87713ff21663d41d7d22",
     "generation": 43,
     "phase": "POST_RELEASE_OBSERVATION",
     "reporter_snapshot_updated": true,
     "linear_updated": true,
-    "worker_pid": 45760,
-    "final_checkpoint_generation": 44,
+    "worker_pid": 41788,
+    "final_checkpoint_generation": 47,
     "worker_health": {
       "status": "READY",
       "generation": 44,
@@ -140,10 +140,11 @@
     "public_tree_matches_allowlist": true,
     "internal_repository_private": true,
     "reporter_generation": 44,
-    "reporter_phase": "POST_RELEASE_OBSERVATION"
+    "reporter_phase": "POST_RELEASE_OBSERVATION",
+    "latest_public_documentation_commit": "a1bc47debde7045bdd01bc111c40e5edcf63a1fa"
   },
   "post_release_observation": {
-    "observed_at": "2026-10-07T04:12:24.685728Z",
+    "observed_at": "2026-10-07T06:18:22.188490Z",
     "organic_installs": null,
     "sales": null,
     "paid_customer_feedback": null,
@@ -171,6 +172,14 @@
       "skills_sh": {
         "http": 200,
         "content_verified": true
+      },
+      "gumroad": {
+        "http": 200,
+        "content_verified": null
+      },
+      "gumroad_bundle": {
+        "http": 200,
+        "content_verified": null
       }
     },
     "manual_analytics_blockers": [
@@ -179,7 +188,7 @@
       "Gumroad sales analytics has no configured supported account API credential; browser/dashboard review required"
     ],
     "calibration": "No real delivered-project outcomes received. No coefficients changed.",
-    "signature": "cc672ed6b78c58d7cf7ef1e388ca85e24ba6270b98f15e06f01aad0cebe9dba6"
+    "signature": "a3dd58bfc68312f97544275a1151410c36617faf5c797190cefd9be01f1f6442"
   },
   "gumroad_public_verification": {
     "pro": {
@@ -232,15 +241,35 @@
       "test_excluded_from_sales_and_revenue": true,
       "receipt_and_file_entry_verified": true,
       "final_zip_download_verified": false,
-      "pending": "Browser download interaction blocked by user-managed Windows PayPal passkey prompt. Receipt download route requires authenticated browser; no session extraction."
+      "standalone_content_verified_via_downloaded_bundle": true,
+      "bundled_pro_files_match_standalone": 18,
+      "pending": "Standalone Pro receipt and authenticated download entry verified; separate standalone ZIP retrieval has not completed. All Pro source files verified byte-for-byte within the downloaded Bundle."
     },
     "bundle": {
+      "edition": "bundle",
       "creator_test_mode": true,
       "charged": false,
       "test_excluded_from_sales_and_revenue": true,
-      "receipt_and_file_entry_verified": true,
-      "final_zip_download_verified": false,
-      "pending": "Browser download interaction blocked by user-managed Windows PayPal passkey prompt. Receipt download route requires authenticated browser; no session extraction."
+      "receipt_and_download_verified": true,
+      "user_downloaded_package": true,
+      "delivered_bytes": 18957,
+      "delivered_sha256": "12490e93c45145cc7f2a8485a94b7dbad942a4a6daff95471f59a75cab749512",
+      "matches_uploaded_package": true,
+      "archive_integrity": true,
+      "files": 23,
+      "bundled_pro_files_match_standalone": 18,
+      "downloaded_package_example_results": {
+        "complete": {
+          "decision": "PASS",
+          "quote_allowed": true,
+          "minimum_safe_quote": "1428.58"
+        },
+        "incomplete": {
+          "decision": "REVIEW",
+          "quote_allowed": false,
+          "minimum_safe_quote": null
+        }
+      }
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generation": 46,
+  "generation": 47,
   "status": "READY",
   "next_step": 10,
   "completed": [
@@ -1589,7 +1589,7 @@
     }
   ],
   "blocker": null,
-  "updated_at": "2026-10-07T06:19:13.392523Z",
+  "updated_at": "2026-10-07T06:24:59.762595Z",
   "linear_outbox": [],
   "public_release_allowed": true,
   "experiments": [
@@ -3176,18 +3176,39 @@
         "test_excluded_from_sales_and_revenue": true,
         "receipt_and_file_entry_verified": true,
         "final_zip_download_verified": false,
-        "pending": "Browser download interaction blocked by user-managed Windows PayPal passkey prompt. Receipt download route requires authenticated browser; no session extraction."
+        "standalone_content_verified_via_downloaded_bundle": true,
+        "bundled_pro_files_match_standalone": 18,
+        "pending": "Standalone Pro receipt and authenticated download entry verified; separate standalone ZIP retrieval has not completed. All Pro source files verified byte-for-byte within the downloaded Bundle."
       },
       "bundle": {
+        "edition": "bundle",
         "creator_test_mode": true,
         "charged": false,
         "test_excluded_from_sales_and_revenue": true,
-        "receipt_and_file_entry_verified": true,
-        "final_zip_download_verified": false,
-        "pending": "Browser download interaction blocked by user-managed Windows PayPal passkey prompt. Receipt download route requires authenticated browser; no session extraction."
+        "receipt_and_download_verified": true,
+        "user_downloaded_package": true,
+        "delivered_bytes": 18957,
+        "delivered_sha256": "12490e93c45145cc7f2a8485a94b7dbad942a4a6daff95471f59a75cab749512",
+        "matches_uploaded_package": true,
+        "archive_integrity": true,
+        "files": 23,
+        "bundled_pro_files_match_standalone": 18,
+        "downloaded_package_example_results": {
+          "complete": {
+            "decision": "PASS",
+            "quote_allowed": true,
+            "minimum_safe_quote": "1428.58"
+          },
+          "incomplete": {
+            "decision": "REVIEW",
+            "quote_allowed": false,
+            "minimum_safe_quote": null
+          }
+        }
       }
     },
-    "latest_public_documentation_commit": "a1bc47debde7045bdd01bc111c40e5edcf63a1fa"
+    "latest_public_documentation_commit": "a1bc47debde7045bdd01bc111c40e5edcf63a1fa",
+    "linear_milestone_updated_at": "2026-10-07T06:24:59.762595Z"
   },
   "linear_outbox_acknowledgement": {
     "count": 5,
