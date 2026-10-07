@@ -1,0 +1,42 @@
+{
+  "at": "2026-10-07T03:30:16.890626Z",
+  "collection_count": 20,
+  "initial_usage_at_freeze": "none used for AI-17 development, tuning or calibration",
+  "primary": {
+    "ids": [
+      "e2c5b183b4",
+      "37e1cbff10",
+      "cf0a763171",
+      "b9232668a0",
+      "d86d4bfbaf",
+      "87e6bbaff9",
+      "aad120d9e7",
+      "55ca464706",
+      "38417b2761",
+      "71e21ae89d"
+    ],
+    "state": "retired diagnostic after one frozen v1 evaluation",
+    "used_for_general_product_repair_after_retirement": true,
+    "labels_unchanged": true
+  },
+  "reserve": {
+    "ids": [
+      "f318b65f07",
+      "a1e857fbc6",
+      "d493269e4f",
+      "28c362b15d",
+      "bf497318e4",
+      "40e5f1d651",
+      "91065deb7b",
+      "a637ad2c79",
+      "6a3f84f043",
+      "f753d4c79e"
+    ],
+    "state": "fresh final v2 holdout",
+    "used_for_tuning_or_calibration_before_final_evaluation": false,
+    "one_shot_only": true,
+    "labels_unchanged": true
+  },
+  "primary_failure_cases_deleted": false,
+  "foundation_model_training_exclusion_unverifiable": true
+}

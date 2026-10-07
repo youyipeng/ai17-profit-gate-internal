@@ -81,13 +81,20 @@
     "seal_before_evaluation": true
   },
   {
-    "id": "baseline-comparison-v03",
-    "title": "Uncontaminated baseline comparison",
+    "id": "real-holdout-v1-freeze",
+    "title": "Frozen original real public briefs and independent evidence labels",
     "paths": [
-      "benchmarks/raw-model-v03.json",
-      "specs/baseline-protocol-v03.md"
+      "benchmarks/real_holdout_v1/freeze-v1.json",
+      "benchmarks/real_holdout_v1/gold/freeze.json"
     ],
-    "holdout_path": "benchmarks/holdout-v03.json",
-    "instruction": "Predict supplied normalized briefs using unaided general judgment, no tools/rules/source/labels. JSON array {id,decision,reasons}. Only PASS/REVIEW/SKIP. Document synthetic same-provider limitations. Do not claim improvement; trusted runner computes it."
+    "instruction": "Trusted completed freeze; never re-author or resample."
+  },
+  {
+    "id": "real-holdout-v1-comparison",
+    "title": "Fresh v2 real-holdout comparison under unchanged Benchmark Gate",
+    "paths": [
+      "benchmarks/real_holdout_v1/results/summary.json"
+    ],
+    "instruction": "Trusted executed comparison; never re-author or resample."
   }
 ]

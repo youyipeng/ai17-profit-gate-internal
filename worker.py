@@ -30,6 +30,8 @@ def main():
     parser.add_argument('--status',action='store_true')
     parser.add_argument('--resume',action='store_true')
     parser.add_argument('--maximum',type=int)
+    parser.add_argument('--no-integrations',action='store_true',
+                        help='Serve the execution checkpoint without flushing outbound integration queues')
     args=parser.parse_args()
     config=json.loads(Path(args.config).read_text(encoding='utf-8-sig'))
     root=Path(__file__).resolve().parent
@@ -48,7 +50,7 @@ def main():
                     try: worker.integrations()
                     except (Gate,Transient): worker.health['reporting_snapshot']='pending'
                     sync_stop.wait(60)
-            if not args.maximum:
+            if not args.maximum and not args.no_integrations:
                 threading.Thread(target=sync,daemon=True).start()
             try:
                 result=worker.run(args.resume,args.maximum)

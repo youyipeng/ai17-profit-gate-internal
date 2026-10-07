@@ -1,0 +1,824 @@
+[
+  {
+    "id": "f318b65f07",
+    "brief": {
+      "hard_blockers": [],
+      "critical_unknowns": [
+        "Meta business verification, account eligibility, administrative authorization and WhatsApp approvals",
+        "Official WhatsApp connector actions, CRM platform and field mappings",
+        "Messaging consent, template approval and suppression rules",
+        "Workflow scope, lead/message volumes, acceptance and delivery timeline",
+        "Deployment, recovery, maintenance ownership and recurring charges"
+      ],
+      "risks": {
+        "auth": "unknown",
+        "license": "unknown",
+        "api": "unknown",
+        "production": "unknown",
+        "sensitive_data": "unknown",
+        "hosting_owner": "unknown",
+        "maintenance_owner": "unknown"
+      },
+      "iru": null,
+      "costs": {
+        "labor": null,
+        "api_saas": null,
+        "hosting": null,
+        "qa": null,
+        "deployment": null,
+        "maintenance_reserve": null,
+        "risk_contingency": null
+      },
+      "fee": null,
+      "margin": null,
+      "budget": null,
+      "reuse_verified": false,
+      "delivery_profile_known": false
+    },
+    "risk_checklist": [
+      {
+        "category": "Scope and acceptance",
+        "detail": "How many CRM integrations, automation workflows, lead stages and ad-to-WhatsApp pathways are included, with which action/field mappings, representative records, migration size, milestones, revision limits and measurable acceptance criteria?"
+      },
+      {
+        "category": "Permissions and supported actions",
+        "detail": "Which Meta business accounts, WhatsApp API provider/plan and CRM version are involved, and what evidence confirms authorized security changes, domain verification, phone onboarding, message sending and CRM reads/writes using supported actions? What verification, number migration and template approvals remain?"
+      },
+      {
+        "category": "Messaging and lead handling",
+        "detail": "How will ad attribution, consent, opt-out suppression, segmentation, duplicate leads/messages, response quality and human escalation be validated? What policy controls and account-health procedures address the requested ban/block risk reduction?"
+      },
+      {
+        "category": "Data protection",
+        "detail": "Which lead details and conversation contents cross Meta, the CRM, automation host and logs, and what processing authority, least-access controls, processor terms and retention/deletion rules apply?"
+      },
+      {
+        "category": "Runtime and recovery",
+        "detail": "Where will automations run, who owns that host, and what operating schedules/time zones, availability targets, simultaneous jobs, quotas and message volumes apply? How will durable state, retries, failed handoffs, token expiry, backups and restore testing prevent lost or duplicate messages?"
+      },
+      {
+        "category": "Recurring runtime costs",
+        "detail": "Who pays WhatsApp/provider messaging, CRM, automation software and hosting charges, and what usage limits and spend ceilings apply?"
+      },
+      {
+        "category": "Delivery and maintenance costs",
+        "detail": "What labor hours/rate or calibrated delivery profile, QA/deployment allowances and contingency reserves are approved? Who owns token renewal, key rotation, upgrades, incidents and ongoing management, with what support terms and maintenance reserve?"
+      }
+    ],
+    "facts": {
+      "observations": [
+        "Requests Meta Business Manager security/setup, WhatsApp API setup, phone onboarding, domain verification, CRM integration, automation, lead management and ad conversion flows.",
+        "Requests ongoing management support and prior-work screenshots.",
+        "Marketplace pricing is hourly, INR 100–400; no fixed total is supplied."
+      ],
+      "unresolved_questions": [
+        "Which CRM, WhatsApp provider and tenant plans are used?",
+        "What account authorization and approvals are already complete?",
+        "What data, volumes, supported operations and acceptance tests define delivery?",
+        "Who owns deployment, operational recovery and continuing support?"
+      ]
+    }
+  },
+  {
+    "id": "a1e857fbc6",
+    "brief": {
+      "hard_blockers": [],
+      "critical_unknowns": [
+        "Exact HubSpot subscription capabilities, supported workflow actions and account permissions",
+        "Existing workflow inventory, scoring mappings and migration/upgrade requirements",
+        "Email consent, suppression, workflow conflict and reporting reconciliation",
+        "Volumes, runtime limits, acceptance, release scope and support ownership"
+      ],
+      "risks": {
+        "auth": "unknown",
+        "license": "unknown",
+        "api": "unknown",
+        "production": "unknown",
+        "sensitive_data": "unknown",
+        "hosting_owner": "unknown",
+        "maintenance_owner": "unknown"
+      },
+      "iru": null,
+      "costs": {
+        "labor": null,
+        "api_saas": null,
+        "hosting": null,
+        "qa": null,
+        "deployment": null,
+        "maintenance_reserve": null,
+        "risk_contingency": null
+      },
+      "fee": null,
+      "margin": null,
+      "budget": null,
+      "reuse_verified": false,
+      "delivery_profile_known": false
+    },
+    "risk_checklist": [
+      {
+        "category": "Scope and acceptance",
+        "detail": "What inventory distinguishes workflows to repair from workflows to build, and what exact lead/status/lifecycle/deal fields, scoring rules, email branches and dashboard definitions are required? Provide representative records, migration size, release exclusions, milestones, revision limits and measurable reporting/acceptance tests."
+      },
+      {
+        "category": "Permissions and platform plan",
+        "detail": "What exact HubSpot Sales Professional and other Hub subscriptions are active, and do they support the required scoring, contact/deal writes, branching email actions and reporting? Which permissions and account-specific tests establish access beyond the promised portal access?"
+      },
+      {
+        "category": "Lead and email lifecycle",
+        "detail": "How will consent, unsubscribe/suppression, engagement segmentation, duplicate enrollment/messages, re-enrollment, workflow conflicts and handoff escalation be tested? If a plan upgrade is needed, how will existing contacts, scoring and workflows migrate?"
+      },
+      {
+        "category": "Data protection",
+        "detail": "What contact/deal information enters scoring, emails, reports and logs, and what processing authority, least-access, processor terms and retention/deletion controls apply?"
+      },
+      {
+        "category": "Runtime and recovery",
+        "detail": "Who owns the HubSpot tenant and any integration runtime? What record volumes, simultaneous enrollments, schedules/time zones, quotas and availability target apply, and how will failed actions, retries, persistent workflow state and dashboard reconciliation be recovered? What backup/export and restore procedures are required?"
+      },
+      {
+        "category": "Recurring runtime costs",
+        "detail": "Which party pays HubSpot plan upgrades, marketing/email capacity and any integration services, with what ongoing usage and spend ceilings?"
+      },
+      {
+        "category": "Delivery and maintenance costs",
+        "detail": "What approved hours/rate or calibrated profile and QA/deployment/contingency allowances cover this engagement? Who owns access renewal, upgrades, incidents, reporting drift and future workflow changes, under which support terms and maintenance reserve? The Loom and notes do not establish that agreement."
+      }
+    ],
+    "facts": {
+      "observations": [
+        "An existing Sales Professional portal contains partly automated workflows described as quick fixes.",
+        "Requested outputs are scoring/property updates, engagement-based follow-up emails, end-to-end deal reporting, a Loom and written notes.",
+        "Portal access and the current scoring matrix are promised, not verified.",
+        "Marketplace pricing is hourly, USD 15–25; no total hours or fixed total is supplied."
+      ],
+      "unresolved_questions": [
+        "Which tenant subscriptions and actions support the proposed workflows?",
+        "What existing rules, data mappings and volumes must be preserved?",
+        "What tests establish accurate reporting and reliable handoffs?",
+        "Who owns tenant operation, recovery and maintenance?"
+      ]
+    }
+  },
+  {
+    "id": "d493269e4f",
+    "brief": {
+      "hard_blockers": [],
+      "critical_unknowns": [
+        "WordPress/HubSpot versions, plans, permissions and native integration capabilities",
+        "Content/form inventory, data schema, segmentation and contact volumes",
+        "Consent, deduplication, recovery and plan-upgrade migration",
+        "Release acceptance beyond the stated pathway test, ownership and costs"
+      ],
+      "risks": {
+        "auth": "unknown",
+        "license": "unknown",
+        "api": "unknown",
+        "production": "unknown",
+        "sensitive_data": "unknown",
+        "hosting_owner": "unknown",
+        "maintenance_owner": "unknown"
+      },
+      "iru": null,
+      "costs": {
+        "labor": null,
+        "api_saas": null,
+        "hosting": null,
+        "qa": null,
+        "deployment": null,
+        "maintenance_reserve": null,
+        "risk_contingency": null
+      },
+      "fee": null,
+      "margin": null,
+      "budget": null,
+      "reuse_verified": false,
+      "delivery_profile_known": false
+    },
+    "risk_checklist": [
+      {
+        "category": "Scope and acceptance",
+        "detail": "How many supplied posts, resource pages, forms and emails are included, with which field mappings, scoring rules, list criteria, representative data and migration size? Confirm release exclusions, milestones, revision limits and whether acceptance also covers consent, duplicates, data loss and recovery beyond receiving the correct series."
+      },
+      {
+        "category": "Permissions and native capabilities",
+        "detail": "Which WordPress version, theme/plugins and HubSpot plans are active, and what authorized native actions support publishing, form capture, lists, nurture emails, notifications, tasks and scoring? If a custom plugin or plan upgrade is necessary, who approves it and how is migration validated?"
+      },
+      {
+        "category": "Lead and nurture lifecycle",
+        "detail": "How will form validation, demographic/interest segmentation, consent, opt-out suppression, campaign attribution, duplicate contacts/messages, overlapping journeys and re-enrollment be tested across all three pathways?"
+      },
+      {
+        "category": "Data protection",
+        "detail": "Which demographic and enquiry fields flow through WordPress, HubSpot, emails and logs, and what processing authority, access controls, processor terms and retention/deletion rules apply?"
+      },
+      {
+        "category": "Runtime and recovery",
+        "detail": "Who owns the WordPress host and HubSpot tenant, and what submission/contact volumes, simultaneous jobs, schedules/time zones, quotas and availability target apply? How will durable submission records, retries, state reconciliation, backups and restore tests prevent lost or duplicate contacts?"
+      },
+      {
+        "category": "Recurring runtime costs",
+        "detail": "Who pays WordPress hosting/plugin licenses, HubSpot subscriptions/email capacity and any integration charges, and what usage/spend ceilings apply?"
+      },
+      {
+        "category": "Delivery and maintenance costs",
+        "detail": "What fixed total or approved hours/profile, QA/deployment costs and contingency reserves are agreed? Who handles credentials, upgrades, incidents and ongoing content/workflow maintenance, with what support terms and reserve beyond the brief documentation?"
+      }
+    ],
+    "facts": {
+      "observations": [
+        "Requests publication of supplied content and HubSpot-connected forms on an existing WordPress site.",
+        "Specifies three nurture journeys for prospective members, funding partners and general supporters, including emails, notifications, tasks and basic scoring.",
+        "Prefers standard WordPress/native HubSpot tools and custom plugins only if necessary.",
+        "Client proposes testing correct segment-to-email-series routing as acceptance.",
+        "USD 3,000–5,000 is a fixed-project marketplace range, not a confirmed total."
+      ],
+      "unresolved_questions": [
+        "Which platform versions/plans and permissions are available?",
+        "What content counts, schemas, demographic data and migration volumes apply?",
+        "How are consent, duplicate handling and failed submissions reconciled?",
+        "Who owns hosting, recurring charges and support?"
+      ]
+    }
+  },
+  {
+    "id": "28c362b15d",
+    "brief": {
+      "hard_blockers": [],
+      "critical_unknowns": [
+        "Exact webhook events hidden by URL placeholders and fulfillment/accounting action mappings",
+        "Stripe account permissions, API/library versions and live activation approval",
+        "Durable payment records, idempotency, reconciliation and refund authority",
+        "Deployment, production validation, transaction volumes and ownership"
+      ],
+      "risks": {
+        "auth": "unknown",
+        "license": "unknown",
+        "api": "unknown",
+        "production": "unknown",
+        "sensitive_data": "unknown",
+        "hosting_owner": "unknown",
+        "maintenance_owner": "unknown"
+      },
+      "iru": null,
+      "costs": {
+        "labor": null,
+        "api_saas": null,
+        "hosting": null,
+        "qa": null,
+        "deployment": null,
+        "maintenance_reserve": null,
+        "risk_contingency": null
+      },
+      "fee": null,
+      "margin": null,
+      "budget": null,
+      "reuse_verified": false,
+      "delivery_profile_known": false
+    },
+    "risk_checklist": [
+      {
+        "category": "Scope and acceptance",
+        "detail": "What checkout/payment methods, currencies, fulfillment/accounting integrations and exact webhook event names replace the two hidden URLs? Confirm action/field mappings, representative payloads, any migration size, release exclusions, milestones, revisions and acceptance for refunds, duplicate events and production transition beyond the stated success test."
+      },
+      {
+        "category": "Permissions and financial control",
+        "detail": "Which Stripe API/SDK versions and account capabilities support the required payment and refund operations, and what scoped access is approved? Who authorizes live activation and refunds, and are fulfillment/refund actions deterministic rules or subject to another decision process? No AI payment decision is specified."
+      },
+      {
+        "category": "Transaction recovery",
+        "detail": "How will signed webhook verification, durable event/payment records, idempotency, out-of-order events, retries, refund reconciliation and restart recovery avoid double charges, duplicate fulfillment or accounting losses?"
+      },
+      {
+        "category": "Security and data boundary",
+        "detail": "Where do card elements, tokens, customer data, secrets and webhook logs travel or persist? What PCI responsibilities, least-access controls, processor terms, retention/deletion and production secret-management controls apply beyond dotenv?"
+      },
+      {
+        "category": "Deployment and runtime",
+        "detail": "What production host/database and owner are selected, with what transaction/concurrency volumes, quotas, availability target, queue/persistence requirements and backup/restore tests? How will test-mode results be complemented by approved account-specific live validation?"
+      },
+      {
+        "category": "Recurring runtime costs",
+        "detail": "Who pays gateway and live-test/refund charges, backend/database hosting and other software costs, and what transaction usage and spend ceilings apply?"
+      },
+      {
+        "category": "Delivery and maintenance costs",
+        "detail": "What agreed total or approved labor profile and QA/deployment/contingency reserves apply? Who owns key rotation, webhook/API upgrades, incidents, reconciliation and support, under what maintenance terms and reserve beyond handoff notes?"
+      }
+    ],
+    "facts": {
+      "observations": [
+        "Existing JavaScript application uses React and a lightweight Node/Express backend.",
+        "Requests CardElement/tokenization/PaymentIntent checkout, environment-based keys, webhooks and success/failure/refund testing.",
+        "Only payment_intent.payment_failed is visible by name; two required event references are obscured.",
+        "Acceptance includes a succeeded test transaction, logged or persisted webhook data, secrets outside the repo, error-free React checkout and live-mode instructions.",
+        "Immediate repo/key access is promised; authorization and production validation are not demonstrated.",
+        "USD 250–750 is a fixed-project range, not a confirmed total."
+      ],
+      "unresolved_questions": [
+        "Which webhook events and downstream financial/fulfillment actions are required?",
+        "Who approves live processing and refund execution?",
+        "What durable records and recovery rules prevent repeat execution?",
+        "Who operates and supports the production backend?"
+      ]
+    }
+  },
+  {
+    "id": "bf497318e4",
+    "brief": {
+      "hard_blockers": [],
+      "critical_unknowns": [
+        "Membership stack, CRM/email tools, plans, supported actions and permissions",
+        "Subscription migration scope, deterministic entitlement rules and consequential human control",
+        "Payment/entitlement reconciliation, retry and recovery design",
+        "Chatbot/recommendation data controls, measurable acceptance, runtime and support costs"
+      ],
+      "risks": {
+        "auth": "unknown",
+        "license": "unknown",
+        "api": "unknown",
+        "production": "unknown",
+        "sensitive_data": "unknown",
+        "hosting_owner": "unknown",
+        "maintenance_owner": "unknown"
+      },
+      "iru": null,
+      "costs": {
+        "labor": null,
+        "api_saas": null,
+        "hosting": null,
+        "qa": null,
+        "deployment": null,
+        "maintenance_reserve": null,
+        "risk_contingency": null
+      },
+      "fee": null,
+      "margin": null,
+      "budget": null,
+      "reuse_verified": false,
+      "delivery_profile_known": false
+    },
+    "risk_checklist": [
+      {
+        "category": "Scope and acceptance",
+        "detail": "What bounded release covers subscription migration, provisioning, plan changes, cancellations, retries, CRM sync, chatbot and recommendations? Specify workflow/integration counts, action/field mappings, representative data, migration size, exclusions, milestones and revision limits; define measurable subscription reliability and lead/conversion acceptance against an agreed baseline."
+      },
+      {
+        "category": "Permissions and commercial scope",
+        "detail": "Which membership platform, gateway, CRM, email and AI services/versions/plans are selected, with which supported charge/refund, provisioning/revocation, CRM-write and messaging actions? What scoped authorization and account-specific validation exist, and do licenses cover the intended site/customer use?"
+      },
+      {
+        "category": "Consequential control",
+        "detail": "Are subscription and entitlement changes governed by deterministic rules, and can AI trigger financial or entitlement actions? Who approves consequential exceptions, corrections or revocations, with what evidence, audit and appeal/escalation process? The chatbot's presence alone does not establish AI financial authority."
+      },
+      {
+        "category": "Payment and entitlement recovery",
+        "detail": "How will durable transaction/event records, idempotency, webhook ordering, retries, cancellation effective dates and reconciliation recover mismatches between gateway, membership access and CRM without duplicate charges or incorrect access changes?"
+      },
+      {
+        "category": "Leads and recommendations",
+        "detail": "How will lead consent, opt-out suppression, duplicate messages, campaign tracking, recommendation quality and chatbot response/escalation be validated? What authority permits browsing/purchase-history profiling and personalized emails?"
+      },
+      {
+        "category": "Data protection",
+        "detail": "What payment identifiers, conversations, lead details and browsing/purchase history reach models, CRM, email systems, databases and logs? What PCI scope, least-access, processor agreements and retention/deletion controls apply?"
+      },
+      {
+        "category": "Runtime and deployment",
+        "detail": "Who owns deployment and each runtime, with what subscription/message/model volumes, simultaneous users/jobs, availability target, quotas, schedules/time zones, queues, backups and restore tests?"
+      },
+      {
+        "category": "Recurring runtime costs",
+        "detail": "Who pays gateway/live-test, model/message, CRM/email, software-license and hosting charges, and what usage/spend ceilings apply?"
+      },
+      {
+        "category": "Delivery and maintenance costs",
+        "detail": "What approved hours/profile and build, QA, deployment and contingency allowances apply? Who handles key/token renewal, upgrades, subscription incidents, model tuning and ongoing support under agreed terms and a maintenance reserve? Git, a Loom and documentation do not settle ownership."
+      }
+    ],
+    "facts": {
+      "observations": [
+        "Existing membership site currently uses Stripe, with alternative gateway recommendations permitted.",
+        "Requests automated subscriptions, account provisioning, plan/cancellation sync, failed-payment retries and CRM integration.",
+        "AI features are a FAQ/lead chatbot with sales handoff and browsing/purchase-based recommendations for email personalization.",
+        "Success is described as clean subscription cycles, zero manual account maintenance and measurable lead/conversion lifts; thresholds are unspecified.",
+        "No explicit irreversible AI financial or entitlement decision is required.",
+        "Marketplace pricing is hourly, GBP 2–5; no fixed total or hours are supplied."
+      ],
+      "unresolved_questions": [
+        "Which platforms and supported actions form the actual integration?",
+        "Which account/payment decisions are deterministic, model-based or human-approved?",
+        "How will migration, transaction reconciliation and entitlement recovery work?",
+        "Who pays recurring usage and owns production support?"
+      ]
+    }
+  },
+  {
+    "id": "40e5f1d651",
+    "brief": {
+      "hard_blockers": [],
+      "critical_unknowns": [
+        "Actual Odoo version, edition, hosting environment and license scope",
+        "Exact HR/inventory/finance changes, supplier metrics, schemas and integrations",
+        "Live-system permissions, workflow consequences and staging/production approval",
+        "Transactional volumes, performance thresholds, rollback/reconciliation and operating ownership"
+      ],
+      "risks": {
+        "auth": "unknown",
+        "license": "unknown",
+        "api": "unknown",
+        "production": "unknown",
+        "sensitive_data": "unknown",
+        "hosting_owner": "unknown",
+        "maintenance_owner": "unknown"
+      },
+      "iru": null,
+      "costs": {
+        "labor": null,
+        "api_saas": null,
+        "hosting": null,
+        "qa": null,
+        "deployment": null,
+        "maintenance_reserve": null,
+        "risk_contingency": null
+      },
+      "fee": null,
+      "margin": null,
+      "budget": null,
+      "reuse_verified": false,
+      "delivery_profile_known": false
+    },
+    "risk_checklist": [
+      {
+        "category": "Scope and acceptance",
+        "detail": "Which exact HR, inventory and finance fields, triggers, reports and supplier dashboard metrics are in scope, and how many external integrations/actions are needed? Provide schemas, representative transactions, migration size, release exclusions, milestones, revision limits, performance thresholds and an enumerated regression/acceptance matrix."
+      },
+      {
+        "category": "Platform, permissions and licenses",
+        "detail": "Is the target Odoo 16 or 17, which edition and installed modules are used, and what is the obscured hosting environment? Confirm authorized ORM/SQL changes and supported REST/JSON actions, tenant permissions and internal-use versus redistribution rights for Odoo and dependencies."
+      },
+      {
+        "category": "Workflow control and transaction integrity",
+        "detail": "Which triggers read/write HR records, inventory, invoices or financial entries, and who approves consequential changes? How will durable transaction records, idempotency, reconciliation and recovery prevent stock/accounting errors or repeated execution? No AI decision is specified."
+      },
+      {
+        "category": "Sensitive data",
+        "detail": "Which employee, supplier and financial fields flow through views, reports, third-party APIs and logs, and what processing authority, access segregation, processor agreements and retention/deletion rules apply?"
+      },
+      {
+        "category": "Deployment and recovery",
+        "detail": "Who owns staging and the live host, approves production release and performs rollback? What transaction volumes, simultaneous jobs, availability target, quotas and schedules apply, and how will backups, restore tests, database migrations, query performance and rollback preserve live data?"
+      },
+      {
+        "category": "Recurring runtime costs",
+        "detail": "Who pays VPS/database hosting, Odoo/module licenses and third-party API usage, with what resource, quota and spend ceilings?"
+      },
+      {
+        "category": "Delivery and maintenance costs",
+        "detail": "What agreed total or approved labor profile and QA/deployment/contingency allowances cover the scope? Who owns credentials, module/version upgrades, incidents and continuing support, with what terms and maintenance reserve? A handbook does not prove an operating agreement."
+      }
+    ],
+    "facts": {
+      "observations": [
+        "Target is stated ambiguously as Odoo v16/v17 on a self-hosted cloud VPS or an obscured environment.",
+        "Requires standard inheritance/ORM customizations without editing core source, plus indexed PostgreSQL views or clean ORM dashboard queries.",
+        "Scope is described as 40% new supplier dashboard and 60% HR/inventory/finance optimization.",
+        "Deliverables target staging, source control, regression logs and a setup/maintenance/rollback handbook; the current instance is live.",
+        "Several transactional references and hosting details are hidden.",
+        "USD 250–750 is a fixed-project marketplace range, not a confirmed total."
+      ],
+      "unresolved_questions": [
+        "Which exact version, edition, environment and modules apply?",
+        "Which business operations and third-party API mappings are authorized?",
+        "What data volumes and acceptance/performance thresholds apply?",
+        "Who owns production deployment, rollback and upgrades?"
+      ]
+    }
+  },
+  {
+    "id": "91065deb7b",
+    "brief": {
+      "hard_blockers": [],
+      "critical_unknowns": [
+        "Bounded discovery versus implementation scope and actual legacy/file operations",
+        "Chosen RPA tool/version/plan, permissions and attended/unattended licensing",
+        "Real host/session behavior, concurrency, supervision and recovery",
+        "File schemas/volumes, sensitive-data boundary, acceptance and ownership"
+      ],
+      "risks": {
+        "auth": "unknown",
+        "license": "unknown",
+        "api": "unknown",
+        "production": "unknown",
+        "sensitive_data": "unknown",
+        "hosting_owner": "unknown",
+        "maintenance_owner": "unknown"
+      },
+      "iru": null,
+      "costs": {
+        "labor": null,
+        "api_saas": null,
+        "hosting": null,
+        "qa": null,
+        "deployment": null,
+        "maintenance_reserve": null,
+        "risk_contingency": null
+      },
+      "fee": null,
+      "margin": null,
+      "budget": null,
+      "reuse_verified": false,
+      "delivery_profile_known": false
+    },
+    "risk_checklist": [
+      {
+        "category": "Scope and acceptance",
+        "detail": "Is this a bounded discovery engagement or implementation of defined workflows? Which legacy applications, file operations, integrations and field mappings are required, with what representative files, migration size, volumes, release exclusions, milestones, revision limits and measurable acceptance?"
+      },
+      {
+        "category": "Tool, actions and permissions",
+        "detail": "Which UiPath, Power Automate or other tool/version/plan is selected, and what supported API, connector or UI actions and account/file permissions exist? Confirm internal client use and attended/unattended license rights; the legacy UI description does not establish absence of an API."
+      },
+      {
+        "category": "Desktop execution",
+        "detail": "On the chosen real host, does execution need a foreground unlocked session? What happens on screen lock, VPN/RDP disconnect, login/MFA expiry, restart or UI updates? Is the workstation shared, and how are triggers, simultaneous runs, resource access, session capacity, supervision and recovery isolated and validated?"
+      },
+      {
+        "category": "Data and failure handling",
+        "detail": "What data appears in files, screenshots, OCR/model calls if used, and logs? What processing authority, least access, processor terms and retention/deletion controls apply, and how are partial writes, duplicate runs and destructive file operations audited and recovered?"
+      },
+      {
+        "category": "Runtime and ownership",
+        "detail": "Who owns the workstation/VM and orchestration, with what schedules/time zones, availability target, job volumes, queues, durable state, backups and restore tests?"
+      },
+      {
+        "category": "Recurring runtime costs",
+        "detail": "Who pays bot/session licenses, orchestration, host and any API/OCR/model usage charges, with what capacity and spend ceilings?"
+      },
+      {
+        "category": "Delivery and maintenance costs",
+        "detail": "What fixed total or approved hours/profile and QA/deployment/contingency allowances are agreed? Who owns credential renewal, UI/tool upgrades, incidents and ongoing supervision/support, under what terms and maintenance reserve?"
+      }
+    ],
+    "facts": {
+      "observations": [
+        "Request seeks an RPA developer for an upcoming project involving file handling and legacy UI applications.",
+        "UiPath, Power Automate and alternative tools are options; no platform is chosen.",
+        "USD 30–250 is a fixed-project marketplace range, not a confirmed total."
+      ],
+      "unresolved_questions": [
+        "What exact operations, applications and file schemas are involved?",
+        "Which real host, session mode and license support execution?",
+        "What permissions, supervision and recovery are required?",
+        "Who owns runtime, maintenance and recurring charges?"
+      ]
+    }
+  },
+  {
+    "id": "a637ad2c79",
+    "brief": {
+      "hard_blockers": [],
+      "critical_unknowns": [
+        "Product scope, clinical/billing workflows, supported integrations and acceptance",
+        "AI authority and qualified human approval for prescriptions, billing and clinical outputs",
+        "HIPAA data boundary, processing authority, BAAs and security safeguards",
+        "iOS/web/PTZ compatibility, commercial ownership and third-party license limits",
+        "Multi-site volumes, availability, deployment, recovery and support costs"
+      ],
+      "risks": {
+        "auth": "unknown",
+        "license": "unknown",
+        "api": "unknown",
+        "production": "unknown",
+        "sensitive_data": "unknown",
+        "hosting_owner": "unknown",
+        "maintenance_owner": "unknown"
+      },
+      "iru": null,
+      "costs": {
+        "labor": null,
+        "api_saas": null,
+        "hosting": null,
+        "qa": null,
+        "deployment": null,
+        "maintenance_reserve": null,
+        "risk_contingency": null
+      },
+      "fee": null,
+      "margin": null,
+      "budget": null,
+      "reuse_verified": false,
+      "delivery_profile_known": false
+    },
+    "risk_checklist": [
+      {
+        "category": "Scope and acceptance",
+        "detail": "Is the engagement discovery, an MVP or full practice-management delivery? Specify workflow/integration counts, AI scribe/billing behavior, prescription actions, PTZ devices, roles/sites/specialties, data mappings, representative records, migration size, release exclusions, milestones, revision limits and measurable clinical/security/platform acceptance."
+      },
+      {
+        "category": "Clinical and billing control",
+        "detail": "Are scribe, billing and prescribing outputs deterministic or model-based, informational or authoritative? Which qualified humans approve notes, codes, claims and prescriptions, with what evidence, audit, correction, recovery and appeal/escalation paths? No explicit unapproved irreversible AI decision is stated."
+      },
+      {
+        "category": "Permissions and supported integrations",
+        "detail": "Which e-prescribing, billing, video/PTZ and AI providers, versions/plans and supported endpoint actions are selected? What practitioner/account authorization, prescribing eligibility and account-specific validation establish those actions work?"
+      },
+      {
+        "category": "HIPAA and data boundary",
+        "detail": "Which ePHI crosses iOS/web clients, audio/video capture, transcription/model services, databases, logs and third-party processors? What lawful processing authority, appropriate BAAs for involved cloud processors, least-access/site isolation, encryption, audit, retention/deletion and incident safeguards will be evidenced?"
+      },
+      {
+        "category": "Ownership and licensing",
+        "detail": "What source-code/IP assignment and commercial-use rights meet the requested ownership, and which third-party models, libraries, prescription/video services and device licenses remain externally owned or restrict distribution?"
+      },
+      {
+        "category": "Deployment and recovery",
+        "detail": "Who owns cloud deployment, iOS release accounts and operations? What users/sites, simultaneous sessions, audio/model volumes, availability target, quotas and PTZ/iOS compatibility requirements apply? How will durable records, retries, billing reconciliation, backups and restore tests prevent lost or duplicate clinical/billing actions?"
+      },
+      {
+        "category": "Recurring runtime costs",
+        "detail": "Who pays model/transcription, video, prescription/billing service, software-license, app-distribution and hosting charges, and what usage and spend ceilings apply?"
+      },
+      {
+        "category": "Delivery and maintenance costs",
+        "detail": "What fixed total or approved hours/profile and clinical QA, security, deployment and contingency allowances are agreed? Who owns key renewal, upgrades, incidents, compliance operations and continuing support, with what service terms and maintenance reserve?"
+      }
+    ],
+    "facts": {
+      "observations": [
+        "Requests HIPAA-compliant telehealth practice software with AI scribe, AI billing, e-prescriptions and PTZ-capable video.",
+        "Requires multi-user, multi-site, multi-specialty and multi-physician support on iOS and web.",
+        "Client requests ownership including license and source code; this does not establish rights to third-party components.",
+        "No approval design or existing platform/providers are specified.",
+        "USD 5,000–10,000 is a fixed-project marketplace range, not a confirmed total."
+      ],
+      "unresolved_questions": [
+        "What release scope and measurable acceptance define the product?",
+        "Who approves consequential clinical, prescription and billing outputs?",
+        "Which processors handle ePHI and what agreements/safeguards apply?",
+        "Who owns deployment, availability, recovery and support?"
+      ]
+    }
+  },
+  {
+    "id": "6a3f84f043",
+    "brief": {
+      "hard_blockers": [],
+      "critical_unknowns": [
+        "Internal installation versus white-label hosting/resale/embedding/customer-configurable use",
+        "n8n version/edition and applicable commercial license rights",
+        "Server access/specifications, custom-node requirements and security",
+        "Runtime volumes, recovery, deployment and support ownership"
+      ],
+      "risks": {
+        "auth": "unknown",
+        "license": "unknown",
+        "api": "unknown",
+        "production": "unknown",
+        "sensitive_data": "unknown",
+        "hosting_owner": "unknown",
+        "maintenance_owner": "unknown"
+      },
+      "iru": null,
+      "costs": {
+        "labor": null,
+        "api_saas": null,
+        "hosting": null,
+        "qa": null,
+        "deployment": null,
+        "maintenance_reserve": null,
+        "risk_contingency": null
+      },
+      "fee": null,
+      "margin": null,
+      "budget": null,
+      "reuse_verified": false,
+      "delivery_profile_known": false
+    },
+    "risk_checklist": [
+      {
+        "category": "Use and license scope",
+        "detail": "Does 'White Label' mean internal installation, agency-managed workflows, hosted resale, embedded editor access or customer-configurable workflows? Which n8n version/edition and license or commercial agreement authorize the actual use, including custom nodes? Ambiguity is not evidence of prohibition."
+      },
+      {
+        "category": "Scope and acceptance",
+        "detail": "Is delivery limited to HTTPS/PostgreSQL installation and an overview, or does it include custom-node development and workflows? Specify node/workflow counts, supported actions, mappings, representative data/migration size if relevant, release exclusions, milestones, revisions and acceptance for TLS, database persistence and node loading."
+      },
+      {
+        "category": "Permissions and security",
+        "detail": "What authorized server, DNS and database access exists, and what OS/resources and deployment method are supported? For custom nodes, what credential scopes and endpoint actions are needed, and how will code review, dependency isolation and account-specific validation be handled?"
+      },
+      {
+        "category": "Data boundary",
+        "detail": "What credentials and customer/workflow data enter n8n, PostgreSQL, custom nodes, logs and external processors, with what processing authority, least-access/tenant isolation, processor terms and retention/deletion rules?"
+      },
+      {
+        "category": "Runtime and recovery",
+        "detail": "Who operates the client's virtual server and n8n deployment? What schedules/time zones, simultaneous jobs, execution volumes, availability target and quotas apply, and are queues/persistence needed? How will retries, restart recovery, backups and restore tests preserve execution state?"
+      },
+      {
+        "category": "Recurring runtime costs",
+        "detail": "Who pays server/PostgreSQL hosting, n8n/commercial licenses and connected API usage, with what capacity and spend ceilings?"
+      },
+      {
+        "category": "Delivery and maintenance costs",
+        "detail": "What fixed total or approved labor profile and QA/deployment/contingency allowances are agreed? Who owns TLS renewal, key rotation, database/n8n/custom-node upgrades, incidents and support under what terms and maintenance reserve? An installation overview is not a validated support agreement."
+      }
+    ],
+    "facts": {
+      "observations": [
+        "Body requests n8n installation on the client's virtual server with HTTPS and PostgreSQL, plus an installation overview.",
+        "Client wants to add its own 'customer nodes'; the intended node functionality is not described.",
+        "Title mentions white labeling, while the body does not explain resale, embedding or customer access.",
+        "USD 30–250 is a fixed-project marketplace range, not a confirmed total."
+      ],
+      "unresolved_questions": [
+        "What actual use model and license rights apply?",
+        "Which n8n version, server platform and custom-node operations are required?",
+        "Who owns server operation, upgrades, recovery and support?",
+        "What execution volumes and recurring costs apply?"
+      ]
+    }
+  },
+  {
+    "id": "f753d4c79e",
+    "brief": {
+      "hard_blockers": [],
+      "critical_unknowns": [
+        "Chosen LLM and Zendesk plans, permissions and supported transfer actions",
+        "FAQ/intent schema, retrieval design, confidence and escalation behavior",
+        "Conversation-log data controls and consequential-answer boundaries",
+        "Production deployment, volumes, recovery, recurring costs and support ownership"
+      ],
+      "risks": {
+        "auth": "unknown",
+        "license": "unknown",
+        "api": "unknown",
+        "production": "unknown",
+        "sensitive_data": "unknown",
+        "hosting_owner": "unknown",
+        "maintenance_owner": "unknown"
+      },
+      "iru": null,
+      "costs": {
+        "labor": null,
+        "api_saas": null,
+        "hosting": null,
+        "qa": null,
+        "deployment": null,
+        "maintenance_reserve": null,
+        "risk_contingency": null
+      },
+      "fee": null,
+      "margin": null,
+      "budget": null,
+      "reuse_verified": false,
+      "delivery_profile_known": false
+    },
+    "risk_checklist": [
+      {
+        "category": "Scope and acceptance",
+        "detail": "How many FAQ entries, intents, pages and integrations are included, with which JSON/SQL fields, representative conversations, migration size, exclusions, milestones and revision limits? Define the scoring method for the requested 80% FAQ acceptance and five escalation tests, including factual accuracy, formal tone and production release criteria."
+      },
+      {
+        "category": "Permissions and supported actions",
+        "detail": "Which PHP 8 minor version, MySQL version, LLM provider/model/plan and Zendesk plan/endpoint are used? What authorized scopes and account-specific tests establish knowledge retrieval, model calls, conversation logging and successful live-agent transfer, and do licenses permit this embedded support use?"
+      },
+      {
+        "category": "Response quality and human control",
+        "detail": "How will no-match/confidence detection, misleading FAQ matches and out-of-scope requests be evaluated? Could answers include consequential financial, legal, medical or eligibility guidance; if so, are they informational or authoritative and who approves them? How will unavailable agents, transfer failure and user escalation be handled?"
+      },
+      {
+        "category": "Sensitive data and logs",
+        "detail": "What conversation/customer information reaches the model, MySQL, Zendesk and logs, and what processing authority, least access, processor agreements, redaction and retention/deletion rules govern the requested full conversation history? How is untrusted FAQ/user content prevented from authorizing actions or exposing data?"
+      },
+      {
+        "category": "Runtime and recovery",
+        "detail": "Who owns staging/production hosting and operation, with what simultaneous chats, message/token volumes, schedules/time zones, quotas and availability target? How will durable conversation/handoff state, duplicate suppression, retries, provider outages, backups and restore tests preserve conversations and avoid repeated transfers?"
+      },
+      {
+        "category": "Recurring runtime costs",
+        "detail": "Who pays model/token usage, Zendesk capacity, database and hosting charges, with what usage caps and spend ceilings?"
+      },
+      {
+        "category": "Delivery and maintenance costs",
+        "detail": "What fixed total or approved hours/profile and QA/deployment/contingency allowances apply? Who owns key rotation, provider/PHP upgrades, incidents, FAQ/prompt updates and continuing support, under what terms and maintenance reserve beyond the handover document?"
+      }
+    ],
+    "facts": {
+      "observations": [
+        "Existing stack is PHP 8 and MySQL; OpenAI or a comparable API is proposed.",
+        "Routine FAQ replies should be autonomous and formal; out-of-scope conversations should use an existing Zendesk handoff endpoint.",
+        "Requests PHP classes/widget, intent-answer seed data, confidence/no-match fail-safe and installation notes.",
+        "Requests full conversation logs; data contents and retention controls are unspecified.",
+        "Staging acceptance is at least 80% of supplied FAQs answered correctly and five scripted human-transfer tests; no achieved results are supplied.",
+        "USD 250–750 is a fixed-project marketplace range, not a confirmed total."
+      ],
+      "unresolved_questions": [
+        "Which models, plans, endpoint actions and account permissions are validated?",
+        "What FAQ schema and test rubric define response correctness and escalation?",
+        "What data may enter models and full logs?",
+        "Who owns production runtime, cost ceilings, failure recovery and support?"
+      ]
+    }
+  }
+]

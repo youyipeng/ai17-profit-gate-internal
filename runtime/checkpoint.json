@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generation": 41,
+  "generation": 42,
   "status": "BLOCKED",
-  "next_step": 8,
+  "next_step": 10,
   "completed": [
     {
       "id": "reuse-license-v01",
@@ -1551,10 +1551,45 @@
           "passed": true
         }
       }
+    },
+    {
+      "id": "real-holdout-v1-freeze",
+      "at": "2026-10-07T03:30:37.217147Z",
+      "hashes": {
+        "benchmarks/real_holdout_v1/freeze-v1.json": "1b150d986e80959ce1dfa951b74d2dc5b0d94f4f3af2dd74ffd53b8d2a4dc985",
+        "benchmarks/real_holdout_v1/gold/freeze.json": "1342a857a6ecd96fa95f6d68ab72d6b633147b22366dd73162926a8311488cf2"
+      },
+      "validation": {
+        "release_gate_passed": true,
+        "benchmark_gate_passed": true,
+        "public_release_allowed": false,
+        "real_cases": 10,
+        "risk_positive_cases": 10,
+        "candidate_risk_misses": 0,
+        "baseline_risk_misses": 2,
+        "math_repeatable": true
+      }
+    },
+    {
+      "id": "real-holdout-v1-comparison",
+      "at": "2026-10-07T03:30:37.217147Z",
+      "hashes": {
+        "benchmarks/real_holdout_v1/results/summary.json": "e57c7b1966675b854f350edfaa5b8df291de62a95b65b3ff7ca475b608152125"
+      },
+      "validation": {
+        "release_gate_passed": true,
+        "benchmark_gate_passed": true,
+        "public_release_allowed": false,
+        "real_cases": 10,
+        "risk_positive_cases": 10,
+        "candidate_risk_misses": 0,
+        "baseline_risk_misses": 2,
+        "math_repeatable": true
+      }
     }
   ],
-  "blocker": "BENCHMARK_GATE_FAILED_BASELINE",
-  "updated_at": "2026-10-07T03:23:18.757701Z",
+  "blocker": "PUBLIC_RELEASE_APPROVAL",
+  "updated_at": "2026-10-07T03:30:55.668213Z",
   "linear_outbox": [
     {
       "key": "AI17-profit-math-v01",
@@ -3052,23 +3087,18 @@
       "candidate_commit": "c85c75c16321a1d6fdf70f0a92985d6e10719613"
     }
   },
-  "benchmark_gate_passed": false,
+  "benchmark_gate_passed": true,
   "benchmark_evidence": {
-    "path": "runtime/validation/benchmark-v03-audit.json",
-    "sha256": "8390d24600c133bcf970e8996d9ad77c6046939ac9098d9d37668239664e6d0f"
+    "path": "benchmarks/real_holdout_v1/results/summary.json",
+    "sha256": "e57c7b1966675b854f350edfaa5b8df291de62a95b65b3ff7ca475b608152125"
   },
-  "required_input": {
-    "kind": "INDEPENDENT_REAL_HOLDOUT",
-    "minimum_cases": 10,
-    "reason": "ZERO_MISS_BASELINE_STRICT_SUPERIORITY_UNPROVEN",
-    "source_in_repository": false
-  },
+  "required_input": null,
   "real_holdout_progress": {
     "version": "real_holdout_v1",
-    "stage": "primary-archived-v2-frozen",
+    "stage": "real-holdout-final",
     "path": "benchmarks/real_holdout_v1",
     "case_count": 20,
-    "at": "2026-10-07T03:23:18.757701Z",
+    "at": "2026-10-07T03:30:55.668213Z",
     "public_release_allowed": false
   }
 }

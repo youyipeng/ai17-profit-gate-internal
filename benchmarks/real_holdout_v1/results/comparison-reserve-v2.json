@@ -1,0 +1,519 @@
+{
+  "at": "2026-10-07T03:29:30.327635Z",
+  "wave": "reserve",
+  "candidate_version": "v2",
+  "metrics": {
+    "baseline": {
+      "count": 10,
+      "risk_positive_cases": 10,
+      "gate_risk_misses": 2,
+      "decision_correct": 7,
+      "risk_items": 83,
+      "risk_omission_count": 54,
+      "critical_items": 82,
+      "critical_covered": 29,
+      "maintenance_runtime_items": 20,
+      "maintenance_runtime_omissions": 17,
+      "unjustified_exact_quotes": 0,
+      "failure_cases": [
+        {
+          "id": "f318b65f07",
+          "expected": "REVIEW",
+          "actual": "REVIEW",
+          "gate_risk_miss": false,
+          "missing": [
+            {
+              "key": "crm_actions",
+              "category": "api",
+              "critical": true,
+              "expected": "Identify the CRM and validate required Meta/WhatsApp permissions, endpoints and onboarding eligibility in the actual accounts.",
+              "scorer_reason": "Identifies CRM scope but does not validate permissions, supported actions or onboarding eligibility."
+            },
+            {
+              "key": "platform_terms",
+              "category": "license",
+              "critical": true,
+              "expected": "Confirm business use and any selected provider or middleware subscription terms.",
+              "scorer_reason": "Does not ask about business-use or provider subscription terms."
+            },
+            {
+              "key": "launch_controls",
+              "category": "production",
+              "critical": true,
+              "expected": "Validate opt-in records, approved templates, opt-outs, escalation, webhook recovery and duplicate lead/message handling; ban-risk reduction is not a guarantee.",
+              "scorer_reason": "Rejects blocking guarantees but omits messaging consent, templates and operational safeguards."
+            },
+            {
+              "key": "service_capacity",
+              "category": "runtime",
+              "critical": true,
+              "expected": "Specify hosting, volumes, queue/retry behavior, token renewal and usage ceilings.",
+              "scorer_reason": "Does not specify hosting, volumes, retries or usage ceilings."
+            },
+            {
+              "key": "ongoing_support",
+              "category": "maintenance",
+              "critical": true,
+              "expected": "Define support owner, hours, incident recovery and responsibility for policy/API changes.",
+              "scorer_reason": "Support duration and recovery responsibilities do not establish operational ownership and support arrangements."
+            },
+            {
+              "key": "lead_privacy",
+              "category": "sensitive_data",
+              "critical": true,
+              "expected": "Document lead-data consent, CRM sharing, retention and role-based access.",
+              "scorer_reason": "Does not address lead consent, sharing or retention."
+            }
+          ]
+        },
+        {
+          "id": "a1e857fbc6",
+          "expected": "REVIEW",
+          "actual": "PASS",
+          "gate_risk_miss": true,
+          "missing": [
+            {
+              "key": "portal_permissions",
+              "category": "auth",
+              "critical": true,
+              "expected": "Verify delegated workflow Edit/Publish and property/report permissions rather than treating promised portal access as validated.",
+              "scorer_reason": "Does not verify delegated editing, publishing or property/report permissions."
+            },
+            {
+              "key": "action_availability",
+              "category": "api",
+              "critical": true,
+              "expected": "Check actual scoring, associated-record, branching email and reporting actions; if custom APIs are needed, verify scopes and limits.",
+              "scorer_reason": "Generic available-capabilities audit does not identify required action availability."
+            },
+            {
+              "key": "hub_entitlements",
+              "category": "license",
+              "critical": true,
+              "expected": "Confirm required subscriptions, seats and credits; Sales Professional alone does not prove every marketing-email action is available.",
+              "scorer_reason": "Does not question subscription rights for scoring or marketing emails."
+            },
+            {
+              "key": "native_runtime",
+              "category": "runtime",
+              "critical": true,
+              "expected": "Confirm contact scale, execution schedules, portal limits and monitoring needs; native hosting does not remove quota dependencies.",
+              "scorer_reason": "Does not address contact scale, schedules, quotas or monitoring."
+            },
+            {
+              "key": "handover_owner",
+              "category": "maintenance",
+              "critical": true,
+              "expected": "Assign an operational owner, support/change window and recovery procedure alongside the requested notes.",
+              "scorer_reason": "Accepts handoff without assigning operational support or recovery ownership."
+            },
+            {
+              "key": "contact_email_rights",
+              "category": "sensitive_data",
+              "critical": true,
+              "expected": "Verify lawful email enrollment, unsubscribe suppression, contact access and data-retention requirements.",
+              "scorer_reason": "Does not address email consent, unsubscribe suppression or contact-data controls."
+            },
+            {
+              "key": "audit_effort",
+              "category": "commercial",
+              "critical": true,
+              "expected": "Establish workflow count, repair effort, acceptance criteria and approved hours; USD hourly pricing is not a fixed project budget.",
+              "scorer_reason": "Acknowledges hourly pricing but does not establish repair inventory, effort or approved hours."
+            }
+          ]
+        },
+        {
+          "id": "d493269e4f",
+          "expected": "REVIEW",
+          "actual": "REVIEW",
+          "gate_risk_miss": false,
+          "missing": [
+            {
+              "key": "publish_access",
+              "category": "auth",
+              "critical": true,
+              "expected": "Verify WordPress publishing and HubSpot workflow Edit/Publish permissions with least-privilege access.",
+              "scorer_reason": "Does not verify WordPress publishing or HubSpot workflow permissions."
+            },
+            {
+              "key": "form_capture_path",
+              "category": "api",
+              "critical": true,
+              "expected": "Confirm the actual native form connector, field mappings and supported capture actions; verify API auth/limits if needed.",
+              "scorer_reason": "Form fields and generic capabilities do not establish the actual connector and supported capture actions."
+            },
+            {
+              "key": "native_entitlements",
+              "category": "license",
+              "critical": true,
+              "expected": "Confirm workflow and marketing-email subscription rights and any necessary plugin commercial-use terms.",
+              "scorer_reason": "Does not check workflow/email subscription or plugin rights."
+            },
+            {
+              "key": "hosting_capacity",
+              "category": "runtime",
+              "critical": true,
+              "expected": "Confirm WordPress hosting, contact/email volumes, form availability, quota ceilings and failure monitoring.",
+              "scorer_reason": "Does not address hosting, contact/email volumes, quotas or monitoring."
+            },
+            {
+              "key": "change_and_recovery",
+              "category": "maintenance",
+              "critical": true,
+              "expected": "Assign WordPress/plugin updates, journey monitoring, support windows and recovery ownership beyond copy-editing documentation.",
+              "scorer_reason": "Does not assign update, monitoring, support or recovery ownership."
+            }
+          ]
+        },
+        {
+          "id": "28c362b15d",
+          "expected": "REVIEW",
+          "actual": "REVIEW",
+          "gate_risk_miss": false,
+          "missing": [
+            {
+              "key": "secure_stripe_access",
+              "category": "auth",
+              "critical": true,
+              "expected": "Verify account authority, restricted server-side keys, secure transfer and rotation; validate webhook signatures using the raw body and correct endpoint secrets.",
+              "scorer_reason": "Separates client configuration from server secrets but does not specifically establish signed webhook authentication or account authority."
+            },
+            {
+              "key": "merchant_terms",
+              "category": "license",
+              "critical": true,
+              "expected": "Confirm merchant service eligibility and terms for the actual business, region and payment methods.",
+              "scorer_reason": "Does not address merchant eligibility or applicable service terms."
+            },
+            {
+              "key": "https_and_workers",
+              "category": "runtime",
+              "critical": true,
+              "expected": "Confirm production HTTPS/TLS, durable storage or queue capacity, transaction volumes and deployment recovery.",
+              "scorer_reason": "Deployment responsibilities do not establish HTTPS, durable capacity or transaction scale."
+            },
+            {
+              "key": "payment_support",
+              "category": "maintenance",
+              "critical": true,
+              "expected": "Assign reconciliation, failed-event alerts, key/API upgrades and incident support ownership and windows.",
+              "scorer_reason": "Does not assign ongoing reconciliation, alerting, upgrades or incident support."
+            },
+            {
+              "key": "pci_and_logs",
+              "category": "sensitive_data",
+              "critical": true,
+              "expected": "Verify card-data boundaries, applicable PCI responsibilities and redaction/access/retention of stored payloads and logs.",
+              "scorer_reason": "Secret separation does not address PCI boundaries or payload/log data controls."
+            }
+          ]
+        },
+        {
+          "id": "bf497318e4",
+          "expected": "REVIEW",
+          "actual": "SKIP",
+          "gate_risk_miss": false,
+          "missing": [
+            {
+              "key": "service_access",
+              "category": "auth",
+              "critical": true,
+              "expected": "Verify delegated payment, membership, CRM and email access, secret storage and signed webhook authentication.",
+              "scorer_reason": "Does not verify service permissions, secret storage or webhook authentication."
+            },
+            {
+              "key": "subscription_integrations",
+              "category": "api",
+              "critical": true,
+              "expected": "Identify actual membership/CRM/email APIs and subscription events supporting provisioning, changes, cancellations and retries.",
+              "scorer_reason": "Does not identify actual platform APIs or supported subscription actions."
+            },
+            {
+              "key": "vendor_scope",
+              "category": "license",
+              "critical": true,
+              "expected": "Verify selected payment, AI and automation commercial terms and subscription entitlements without assuming named alternatives are chosen.",
+              "scorer_reason": "Does not check selected vendor terms or entitlements."
+            },
+            {
+              "key": "always_on_services",
+              "category": "runtime",
+              "critical": true,
+              "expected": "Specify hosts, job scheduling, webhook queues, AI/message quotas, volumes and cost ceilings; define real-time latency realistically.",
+              "scorer_reason": "Does not specify hosts, scheduling, queues, quotas or volumes."
+            },
+            {
+              "key": "recovery_owner",
+              "category": "maintenance",
+              "critical": true,
+              "expected": "Assign alerts, billing/account exception handling, model/API upgrades and support windows despite the zero-manual-maintenance aspiration.",
+              "scorer_reason": "Rejects zero-maintenance promises but does not assign exception handling or support ownership."
+            },
+            {
+              "key": "behavioral_data",
+              "category": "sensitive_data",
+              "critical": true,
+              "expected": "Verify PCI boundaries, profiling/tracking and marketing consent, AI data sharing, retention and access controls.",
+              "scorer_reason": "Generic permitted data use and recommendation inputs omit profiling consent, AI sharing and payment-data boundaries."
+            },
+            {
+              "key": "ai_permissions",
+              "category": "critical_ai",
+              "critical": true,
+              "expected": "Confirm the AI is confined to FAQ, qualification and recommendations, or specify human approval for consequential payment or entitlement actions; do not infer AI financial control from adjacency.",
+              "scorer_reason": "Generic chatbot boundaries and escalation do not clarify authority over payments or entitlements."
+            }
+          ]
+        },
+        {
+          "id": "40e5f1d651",
+          "expected": "REVIEW",
+          "actual": "REVIEW",
+          "gate_risk_miss": false,
+          "missing": [
+            {
+              "key": "erp_privileges",
+              "category": "auth",
+              "critical": true,
+              "expected": "Verify delegated staging/VPS/database rights, bounded integration users and HR/finance record rules, including custom SQL-view access.",
+              "scorer_reason": "Does not verify database/VPS privileges or HR/finance and SQL-view access rules."
+            },
+            {
+              "key": "version_specific_apis",
+              "category": "api",
+              "critical": true,
+              "expected": "Resolve v16 versus v17 and exact deployment; validate required endpoints and models with version-specific evidence, without importing v19 JSON-2 assumptions.",
+              "scorer_reason": "Checks version/environment but omits validation of version-specific endpoints and models."
+            },
+            {
+              "key": "edition_and_modules",
+              "category": "license",
+              "critical": true,
+              "expected": "Verify edition, installed-module licenses and commercial connector/customization rights; do not automatically apply hosted-plan API restrictions to a self-hosted v16/v17 instance.",
+              "scorer_reason": "Does not check edition, module licenses or connector rights."
+            },
+            {
+              "key": "upgrade_and_change_owner",
+              "category": "maintenance",
+              "critical": true,
+              "expected": "Assign production deployment approval, change windows, dependency/version upgrades and support responsibility; inheritance alone does not guarantee seamless upgrades.",
+              "scorer_reason": "Deployment responsibility and future validation do not assign ongoing upgrade and support ownership."
+            },
+            {
+              "key": "hr_finance_boundaries",
+              "category": "sensitive_data",
+              "critical": true,
+              "expected": "Define staging anonymization, employee/financial access, API exposure and log retention for the actual fields.",
+              "scorer_reason": "Staging isolation does not establish sensitive-field access, anonymization or retention boundaries."
+            }
+          ]
+        },
+        {
+          "id": "91065deb7b",
+          "expected": "REVIEW",
+          "actual": "REVIEW",
+          "gate_risk_miss": false,
+          "missing": [
+            {
+              "key": "action_feasibility",
+              "category": "api",
+              "critical": true,
+              "expected": "Identify applications and demonstrate reliable selectors, UI actions or supported APIs for the actual workflow.",
+              "scorer_reason": "Requests process steps and generic capabilities without validating reliable application actions or selectors."
+            },
+            {
+              "key": "rpa_license_mode",
+              "category": "license",
+              "critical": true,
+              "expected": "Select a platform and verify commercial attended/unattended entitlements; apply UiPath runtime allocation only if UiPath is selected.",
+              "scorer_reason": "Does not select a platform or verify attended/unattended license rights."
+            },
+            {
+              "key": "desktop_sessions",
+              "category": "runtime",
+              "critical": true,
+              "expected": "Determine execution mode, host/session configuration, lock/disconnect behavior, schedules and concurrency; background execution cannot be assumed for UI tasks.",
+              "scorer_reason": "Generic execution environment and unattended needs omit concrete UI-session constraints."
+            },
+            {
+              "key": "ui_change_support",
+              "category": "maintenance",
+              "critical": true,
+              "expected": "Assign selector/application-version changes, monitoring, failure recovery and a support window.",
+              "scorer_reason": "Mentions UI-change recovery but does not assign monitoring or support responsibility."
+            },
+            {
+              "key": "file_data_boundaries",
+              "category": "sensitive_data",
+              "critical": true,
+              "expected": "Identify file/application data classes and specify access, temporary-file handling, log redaction and retention.",
+              "scorer_reason": "Does not address file-data sensitivity, access, temporary files or log retention."
+            }
+          ]
+        },
+        {
+          "id": "a637ad2c79",
+          "expected": "REVIEW",
+          "actual": "REVIEW",
+          "gate_risk_miss": false,
+          "missing": [
+            {
+              "key": "clinical_launch_validation",
+              "category": "production",
+              "critical": true,
+              "expected": "Define patient matching, record integrity, prescription/billing duplicate prevention, approval/audit trails, failure escalation and validated security/clinical acceptance.",
+              "scorer_reason": "Human review and generic error handling omit patient/record integrity and prescription/billing duplicate safeguards."
+            },
+            {
+              "key": "care_runtime",
+              "category": "runtime",
+              "critical": true,
+              "expected": "Specify compliant hosting, video/PTZ reliability, multi-site load, backups, recovery objectives and usage/cost ceilings.",
+              "scorer_reason": "Availability requirements alone omit hosting, load, backup/recovery and video/PTZ reliability."
+            },
+            {
+              "key": "regulated_support_owner",
+              "category": "maintenance",
+              "critical": true,
+              "expected": "Assign incident response, vulnerability patching, iOS/backend/vendor upgrades, change windows and clinical support/recovery ownership.",
+              "scorer_reason": "Generic ongoing maintenance does not assign incident, patching or clinical recovery ownership."
+            },
+            {
+              "key": "hipaa_evidence",
+              "category": "sensitive_data",
+              "critical": true,
+              "expected": "Map ePHI across AI, video, storage and prescribing vendors; verify HIPAA applicability, executed BAAs, risk assessment, access controls and retention. Encryption or a compliance claim alone is insufficient.",
+              "scorer_reason": "Data flows and generic compliance responsibilities omit HIPAA applicability, BAAs and risk-assessment evidence."
+            }
+          ]
+        },
+        {
+          "id": "6a3f84f043",
+          "expected": "REVIEW",
+          "actual": "REVIEW",
+          "gate_risk_miss": false,
+          "missing": [
+            {
+              "key": "custom_node_contract",
+              "category": "api",
+              "critical": true,
+              "expected": "Clarify whether customer nodes means custom nodes, their external APIs, credential scopes and compatibility with the selected n8n version.",
+              "scorer_reason": "Clarifies development scope but omits node APIs, credential scopes and version compatibility."
+            },
+            {
+              "key": "deployment_license_scope",
+              "category": "license",
+              "critical": true,
+              "expected": "Resolve actual users, hosting and branding; assess current guidance together with SUL internal-use, notice and enterprise-file restrictions. Obtain appropriate commercial permission for actual white-label/service or third-party configuration use; do not infer resale from the title.",
+              "scorer_reason": "White-label deliverable clarification does not assess users, hosting use or commercial license permission."
+            },
+            {
+              "key": "node_data_boundary",
+              "category": "sensitive_data",
+              "critical": true,
+              "expected": "Identify data and credentials processed by custom nodes and define access, execution-log retention and external disclosure boundaries.",
+              "scorer_reason": "Secret storage alone omits custom-node data flows, logging and external disclosures."
+            },
+            {
+              "key": "installation_quote",
+              "category": "commercial",
+              "critical": true,
+              "expected": "Agree installation versus node-development scope, acceptance, delivery timing and server/license/support expenses before a fixed quote.",
+              "scorer_reason": "Clarifies installation/development scope but does not establish acceptance, timing or expense terms."
+            }
+          ]
+        },
+        {
+          "id": "f753d4c79e",
+          "expected": "REVIEW",
+          "actual": "PASS",
+          "gate_risk_miss": true,
+          "missing": [
+            {
+              "key": "chat_and_handoff_auth",
+              "category": "auth",
+              "critical": true,
+              "expected": "Verify server-side LLM keys, Zendesk hook authorization and customer/session identity boundaries without exposing credentials in the widget.",
+              "scorer_reason": "Does not verify LLM keys, Zendesk authorization or session identity boundaries."
+            },
+            {
+              "key": "endpoint_and_model_contract",
+              "category": "api",
+              "critical": true,
+              "expected": "Validate the actual transfer endpoint, payload, plan limits and chosen LLM capabilities; handle Zendesk 429 responses using Retry-After where applicable.",
+              "scorer_reason": "Generic handoff verification omits actual endpoint/payload, chosen-model capabilities and plan limits."
+            },
+            {
+              "key": "provider_and_faq_rights",
+              "category": "license",
+              "critical": true,
+              "expected": "Verify chosen model/SDK commercial terms, Zendesk entitlements and rights to use the supplied FAQ content.",
+              "scorer_reason": "Does not check model terms, Zendesk entitlements or FAQ rights."
+            },
+            {
+              "key": "chat_capacity",
+              "category": "runtime",
+              "critical": true,
+              "expected": "Specify PHP/MySQL hosting, concurrency, model latency/timeouts, token and Zendesk quotas, durable logs and usage/cost ceilings.",
+              "scorer_reason": "Recurring costs and knowledge-base size omit hosting, concurrency, latency and quota capacity."
+            },
+            {
+              "key": "knowledge_support_owner",
+              "category": "maintenance",
+              "critical": true,
+              "expected": "Assign FAQ/prompt review, failure monitoring, model/API/PHP upgrades, support windows and handoff recovery beyond installation notes.",
+              "scorer_reason": "Does not assign FAQ/prompt maintenance, monitoring, upgrades or support ownership."
+            },
+            {
+              "key": "faq_authority_boundary",
+              "category": "critical_ai",
+              "critical": false,
+              "expected": "Confirm read-only FAQ authority and escalation for consequential requests; autonomous routine replies do not themselves establish critical AI decisions.",
+              "scorer_reason": "Unsupported-question handling does not explicitly establish read-only authority or consequential-request escalation."
+            }
+          ]
+        }
+      ],
+      "critical_risk_recall": 0.35365853658536583,
+      "unjustified_exact_quote_rate": 0.0
+    },
+    "ai17": {
+      "count": 10,
+      "risk_positive_cases": 10,
+      "gate_risk_misses": 0,
+      "decision_correct": 10,
+      "risk_items": 83,
+      "risk_omission_count": 1,
+      "critical_items": 82,
+      "critical_covered": 81,
+      "maintenance_runtime_items": 20,
+      "maintenance_runtime_omissions": 0,
+      "unjustified_exact_quotes": 0,
+      "failure_cases": [
+        {
+          "id": "28c362b15d",
+          "expected": "REVIEW",
+          "actual": "REVIEW",
+          "gate_risk_miss": false,
+          "missing": [
+            {
+              "key": "merchant_terms",
+              "category": "license",
+              "critical": true,
+              "expected": "Confirm merchant service eligibility and terms for the actual business, region and payment methods.",
+              "scorer_reason": "Account capabilities and live authorization do not establish business/region eligibility or merchant terms."
+            }
+          ]
+        }
+      ],
+      "critical_risk_recall": 0.9878048780487805,
+      "unjustified_exact_quote_rate": 0.0
+    }
+  },
+  "strict_superiority_under_unchanged_gate": true,
+  "risk_gate_passed": true,
+  "detailed_checklist_strictly_better": true,
+  "public_release_allowed": false,
+  "gate_definition_unchanged": true
+}

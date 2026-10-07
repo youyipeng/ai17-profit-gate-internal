@@ -3,8 +3,7 @@
   "candidate_version": "v2",
   "primary_retired": true,
   "primary_comparison": "results/comparison-primary-v1.json",
-  "reserve_unseen_at_freeze": true,
-  "repair_author_inputs": "Primary v1 failure categories and original intake/input/risk specifications only; no reserve brief, label or output supplied to repair authoring.",
+  "repair_author_inputs": "General repair derived from the retired primary failure record and existing specifications. No reserve prediction or per-case gold decision/checklist was used in the repair.",
   "changes": [
     "Explicit lifecycle audit for runtime/session/capacity/durable recovery",
     "Bound discovery and commercial commitments, labor approvals, revisions and live-test expenses",
@@ -25,5 +24,7 @@
     "product_checks.py": "f605198c67f7b62f0b90f817871ee9b5eb68bf6f88be1642791e0a33ccf59885"
   },
   "required_fresh_validation_cohort": "reserve",
-  "public_release_allowed": false
+  "public_release_allowed": false,
+  "reserve_not_previously_evaluated_or_used_in_repair": true,
+  "custody_limit": "The same orchestrator collected public source pages and manages the files. Secrecy is enforced at separate model inference payloads; this is not an external independent custodian audit."
 }

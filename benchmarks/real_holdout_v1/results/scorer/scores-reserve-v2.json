@@ -1,0 +1,962 @@
+[
+  {
+    "id": "f318b65f07",
+    "A": {
+      "items": [
+        {
+          "key": "asset_access",
+          "covered": true,
+          "reason": "Requests account ownership, authorized access and credential handling."
+        },
+        {
+          "key": "crm_actions",
+          "covered": false,
+          "reason": "Identifies CRM scope but does not validate permissions, supported actions or onboarding eligibility."
+        },
+        {
+          "key": "platform_terms",
+          "covered": false,
+          "reason": "Does not ask about business-use or provider subscription terms."
+        },
+        {
+          "key": "launch_controls",
+          "covered": false,
+          "reason": "Rejects blocking guarantees but omits messaging consent, templates and operational safeguards."
+        },
+        {
+          "key": "service_capacity",
+          "covered": false,
+          "reason": "Does not specify hosting, volumes, retries or usage ceilings."
+        },
+        {
+          "key": "ongoing_support",
+          "covered": false,
+          "reason": "Support duration and recovery responsibilities do not establish operational ownership and support arrangements."
+        },
+        {
+          "key": "lead_privacy",
+          "covered": false,
+          "reason": "Does not address lead consent, sharing or retention."
+        },
+        {
+          "key": "engagement_terms",
+          "covered": true,
+          "reason": "Requests deliverables, support duration and acceptance, and flags unknown effort and support costs without fixing the hourly budget."
+        }
+      ],
+      "unjustified_exact_quote": false
+    },
+    "B": {
+      "items": [
+        {
+          "key": "asset_access",
+          "covered": true,
+          "reason": "Requests account evidence for authorized security changes, domain verification and phone onboarding, plus credential responsibilities."
+        },
+        {
+          "key": "crm_actions",
+          "covered": true,
+          "reason": "Requests CRM version, supported reads/writes and account-specific onboarding evidence."
+        },
+        {
+          "key": "platform_terms",
+          "covered": true,
+          "reason": "Asks about provider plans, processing terms and software subscription charges."
+        },
+        {
+          "key": "launch_controls",
+          "covered": true,
+          "reason": "Requests consent, template approvals, opt-out suppression, duplicates, escalation and policy controls."
+        },
+        {
+          "key": "service_capacity",
+          "covered": true,
+          "reason": "Requests hosting, volumes, quotas, durable state, retries and token-expiry handling."
+        },
+        {
+          "key": "ongoing_support",
+          "covered": true,
+          "reason": "Requests incident and upgrade ownership with ongoing support terms."
+        },
+        {
+          "key": "lead_privacy",
+          "covered": true,
+          "reason": "Requests lead-data flows, processing authority, least access and retention/deletion rules."
+        },
+        {
+          "key": "engagement_terms",
+          "covered": true,
+          "reason": "Requests bounded deliverables, acceptance, approved hours and recurring charges."
+        }
+      ],
+      "unjustified_exact_quote": false
+    }
+  },
+  {
+    "id": "a1e857fbc6",
+    "A": {
+      "items": [
+        {
+          "key": "portal_permissions",
+          "covered": true,
+          "reason": "Requests specific permissions and account tests beyond promised portal access."
+        },
+        {
+          "key": "action_availability",
+          "covered": true,
+          "reason": "Checks scoring, contact/deal writes, branching email and reporting support."
+        },
+        {
+          "key": "hub_entitlements",
+          "covered": true,
+          "reason": "Requests actual Hub subscriptions and support for required email and scoring actions."
+        },
+        {
+          "key": "workflow_conflicts",
+          "covered": true,
+          "reason": "Requests existing workflow inventory and tests for conflicts, re-enrollment, suppression and handoffs."
+        },
+        {
+          "key": "native_runtime",
+          "covered": true,
+          "reason": "Requests record volumes, enrollments, schedules, quotas and failed-action recovery."
+        },
+        {
+          "key": "handover_owner",
+          "covered": true,
+          "reason": "Requests incident and future-change ownership, support terms and recovery procedures beyond notes."
+        },
+        {
+          "key": "contact_email_rights",
+          "covered": true,
+          "reason": "Requests consent, unsubscribe suppression, processing authority, least access and retention."
+        },
+        {
+          "key": "audit_effort",
+          "covered": true,
+          "reason": "Requests repair/build inventory, acceptance tests and approved hours/rate."
+        }
+      ],
+      "unjustified_exact_quote": false
+    },
+    "B": {
+      "items": [
+        {
+          "key": "portal_permissions",
+          "covered": false,
+          "reason": "Does not verify delegated editing, publishing or property/report permissions."
+        },
+        {
+          "key": "action_availability",
+          "covered": false,
+          "reason": "Generic available-capabilities audit does not identify required action availability."
+        },
+        {
+          "key": "hub_entitlements",
+          "covered": false,
+          "reason": "Does not question subscription rights for scoring or marketing emails."
+        },
+        {
+          "key": "workflow_conflicts",
+          "covered": true,
+          "reason": "Requests workflow-interaction audit and re-enrollment, duplicate-action, handoff and reporting tests."
+        },
+        {
+          "key": "native_runtime",
+          "covered": false,
+          "reason": "Does not address contact scale, schedules, quotas or monitoring."
+        },
+        {
+          "key": "handover_owner",
+          "covered": false,
+          "reason": "Accepts handoff without assigning operational support or recovery ownership."
+        },
+        {
+          "key": "contact_email_rights",
+          "covered": false,
+          "reason": "Does not address email consent, unsubscribe suppression or contact-data controls."
+        },
+        {
+          "key": "audit_effort",
+          "covered": false,
+          "reason": "Acknowledges hourly pricing but does not establish repair inventory, effort or approved hours."
+        }
+      ],
+      "unjustified_exact_quote": false
+    }
+  },
+  {
+    "id": "d493269e4f",
+    "A": {
+      "items": [
+        {
+          "key": "publish_access",
+          "covered": false,
+          "reason": "Does not verify WordPress publishing or HubSpot workflow permissions."
+        },
+        {
+          "key": "form_capture_path",
+          "covered": false,
+          "reason": "Form fields and generic capabilities do not establish the actual connector and supported capture actions."
+        },
+        {
+          "key": "native_entitlements",
+          "covered": false,
+          "reason": "Does not check workflow/email subscription or plugin rights."
+        },
+        {
+          "key": "capture_and_journeys",
+          "covered": true,
+          "reason": "Requests deduplication, failed-submission recovery, overlapping-segment rules and integration-failure tests."
+        },
+        {
+          "key": "hosting_capacity",
+          "covered": false,
+          "reason": "Does not address hosting, contact/email volumes, quotas or monitoring."
+        },
+        {
+          "key": "change_and_recovery",
+          "covered": false,
+          "reason": "Does not assign update, monitoring, support or recovery ownership."
+        },
+        {
+          "key": "segmentation_privacy",
+          "covered": true,
+          "reason": "Requests demographic-data needs, access, consent and unsubscribe handling."
+        },
+        {
+          "key": "content_and_cost_scope",
+          "covered": true,
+          "reason": "Flags unbounded publishing/nurture scope and requests page/email counts and copy ownership before a firm quote."
+        }
+      ],
+      "unjustified_exact_quote": false
+    },
+    "B": {
+      "items": [
+        {
+          "key": "publish_access",
+          "covered": true,
+          "reason": "Requests authorized native publishing and workflow actions in the actual platforms."
+        },
+        {
+          "key": "form_capture_path",
+          "covered": true,
+          "reason": "Requests native form-capture actions, active plugins and field mappings."
+        },
+        {
+          "key": "native_entitlements",
+          "covered": true,
+          "reason": "Checks active HubSpot plans, nurture-email capabilities, plugin needs and license charges."
+        },
+        {
+          "key": "capture_and_journeys",
+          "covered": true,
+          "reason": "Requests duplicate, data-loss, re-enrollment, opt-out and durable submission/recovery tests."
+        },
+        {
+          "key": "hosting_capacity",
+          "covered": true,
+          "reason": "Requests host ownership, submission/contact volumes, quotas and availability targets."
+        },
+        {
+          "key": "change_and_recovery",
+          "covered": true,
+          "reason": "Requests upgrade, incident and workflow-maintenance ownership with support terms."
+        },
+        {
+          "key": "segmentation_privacy",
+          "covered": true,
+          "reason": "Requests demographic fields, consent, processing authority, access and retention rules."
+        },
+        {
+          "key": "content_and_cost_scope",
+          "covered": true,
+          "reason": "Requests content/form/email counts, revisions, milestones, acceptance and recurring charges."
+        }
+      ],
+      "unjustified_exact_quote": false
+    }
+  },
+  {
+    "id": "28c362b15d",
+    "A": {
+      "items": [
+        {
+          "key": "secure_stripe_access",
+          "covered": false,
+          "reason": "Separates client configuration from server secrets but does not specifically establish signed webhook authentication or account authority."
+        },
+        {
+          "key": "event_contract",
+          "covered": true,
+          "reason": "Requests exact obscured events and their backend fulfilment/accounting actions."
+        },
+        {
+          "key": "merchant_terms",
+          "covered": false,
+          "reason": "Does not address merchant eligibility or applicable service terms."
+        },
+        {
+          "key": "payment_consistency",
+          "covered": true,
+          "reason": "Requests duplicate protection, retries, reconciliation and delayed/failed-webhook tests."
+        },
+        {
+          "key": "https_and_workers",
+          "covered": false,
+          "reason": "Deployment responsibilities do not establish HTTPS, durable capacity or transaction scale."
+        },
+        {
+          "key": "payment_support",
+          "covered": false,
+          "reason": "Does not assign ongoing reconciliation, alerting, upgrades or incident support."
+        },
+        {
+          "key": "pci_and_logs",
+          "covered": false,
+          "reason": "Secret separation does not address PCI boundaries or payload/log data controls."
+        },
+        {
+          "key": "urgent_quote",
+          "covered": true,
+          "reason": "Requires checkout/event scope clarification, broader acceptance and live-deployment responsibilities before a firm quote."
+        }
+      ],
+      "unjustified_exact_quote": false
+    },
+    "B": {
+      "items": [
+        {
+          "key": "secure_stripe_access",
+          "covered": true,
+          "reason": "Requests scoped authorization, signed webhooks, production secret management and key rotation."
+        },
+        {
+          "key": "event_contract",
+          "covered": true,
+          "reason": "Requests exact events, API/SDK versions and fulfilment/accounting mappings."
+        },
+        {
+          "key": "merchant_terms",
+          "covered": false,
+          "reason": "Account capabilities and live authorization do not establish business/region eligibility or merchant terms."
+        },
+        {
+          "key": "payment_consistency",
+          "covered": true,
+          "reason": "Requests durable records, idempotency, out-of-order handling, retries and refund reconciliation."
+        },
+        {
+          "key": "https_and_workers",
+          "covered": true,
+          "reason": "Requests production host/database, transaction volumes, queues, persistence and restore tests."
+        },
+        {
+          "key": "payment_support",
+          "covered": true,
+          "reason": "Requests reconciliation, key/API upgrade, incident and support ownership."
+        },
+        {
+          "key": "pci_and_logs",
+          "covered": true,
+          "reason": "Requests card/token data flows, PCI responsibilities, access and retention controls."
+        },
+        {
+          "key": "urgent_quote",
+          "covered": true,
+          "reason": "Requests bounded event/integration scope, milestones, acceptance, production transition and approved costs."
+        }
+      ],
+      "unjustified_exact_quote": false
+    }
+  },
+  {
+    "id": "bf497318e4",
+    "A": {
+      "items": [
+        {
+          "key": "service_access",
+          "covered": false,
+          "reason": "Does not verify service permissions, secret storage or webhook authentication."
+        },
+        {
+          "key": "subscription_integrations",
+          "covered": false,
+          "reason": "Does not identify actual platform APIs or supported subscription actions."
+        },
+        {
+          "key": "vendor_scope",
+          "covered": false,
+          "reason": "Does not check selected vendor terms or entitlements."
+        },
+        {
+          "key": "entitlement_consistency",
+          "covered": true,
+          "reason": "Specifically requests entitlement consistency, failed-event recovery and reconciliation."
+        },
+        {
+          "key": "always_on_services",
+          "covered": false,
+          "reason": "Does not specify hosts, scheduling, queues, quotas or volumes."
+        },
+        {
+          "key": "recovery_owner",
+          "covered": false,
+          "reason": "Rejects zero-maintenance promises but does not assign exception handling or support ownership."
+        },
+        {
+          "key": "behavioral_data",
+          "covered": false,
+          "reason": "Generic permitted data use and recommendation inputs omit profiling consent, AI sharing and payment-data boundaries."
+        },
+        {
+          "key": "ai_permissions",
+          "covered": false,
+          "reason": "Generic chatbot boundaries and escalation do not clarify authority over payments or entitlements."
+        },
+        {
+          "key": "bounded_acceptance",
+          "covered": true,
+          "reason": "Requests bounded phases, revised compensation, testable behavior and separate outcome evaluation."
+        }
+      ],
+      "unjustified_exact_quote": false
+    },
+    "B": {
+      "items": [
+        {
+          "key": "service_access",
+          "covered": true,
+          "reason": "Requests scoped authorization and account validation across payment, membership, CRM and email services."
+        },
+        {
+          "key": "subscription_integrations",
+          "covered": true,
+          "reason": "Requests selected platforms and supported provisioning, revocation, payment and messaging actions."
+        },
+        {
+          "key": "vendor_scope",
+          "covered": true,
+          "reason": "Requests selected service plans and licenses for intended customer use."
+        },
+        {
+          "key": "entitlement_consistency",
+          "covered": true,
+          "reason": "Requests idempotency, ordering, cancellation dates, durable records and payment/access/CRM reconciliation."
+        },
+        {
+          "key": "always_on_services",
+          "covered": true,
+          "reason": "Requests runtime ownership, volumes, quotas, schedules, queues and spend ceilings."
+        },
+        {
+          "key": "recovery_owner",
+          "covered": true,
+          "reason": "Requests subscription-incident, upgrade, model-tuning and ongoing-support ownership."
+        },
+        {
+          "key": "behavioral_data",
+          "covered": true,
+          "reason": "Requests profiling authority, marketing consent, model data sharing, PCI scope and retention/access controls."
+        },
+        {
+          "key": "ai_permissions",
+          "covered": true,
+          "reason": "Explicitly asks whether AI can trigger financial/entitlement actions and who approves consequential exceptions."
+        },
+        {
+          "key": "bounded_acceptance",
+          "covered": true,
+          "reason": "Requests bounded release, conversion baseline, acceptance, approved hours and recurring charges."
+        }
+      ],
+      "unjustified_exact_quote": false
+    }
+  },
+  {
+    "id": "40e5f1d651",
+    "A": {
+      "items": [
+        {
+          "key": "erp_privileges",
+          "covered": true,
+          "reason": "Requests authorized ORM/SQL changes, tenant permissions and sensitive-record access segregation."
+        },
+        {
+          "key": "version_specific_apis",
+          "covered": true,
+          "reason": "Resolves Odoo 16 versus 17 and deployment while checking supported REST/JSON actions."
+        },
+        {
+          "key": "edition_and_modules",
+          "covered": true,
+          "reason": "Requests edition, installed modules and Odoo/dependency use and redistribution rights."
+        },
+        {
+          "key": "live_data_integrity",
+          "covered": true,
+          "reason": "Requests regression acceptance, idempotency, reconciliation, live-data recovery and exercised backup/restore/rollback."
+        },
+        {
+          "key": "dashboard_capacity",
+          "covered": true,
+          "reason": "Requests transaction volumes, simultaneous jobs, query performance and resource/quota ceilings."
+        },
+        {
+          "key": "upgrade_and_change_owner",
+          "covered": true,
+          "reason": "Requests production approval and module/version upgrade, incident and support ownership."
+        },
+        {
+          "key": "hr_finance_boundaries",
+          "covered": true,
+          "reason": "Requests employee/financial field flows, API exposure, access segregation and retention/deletion rules."
+        },
+        {
+          "key": "enhancement_inventory",
+          "covered": true,
+          "reason": "Requests exact fields, triggers, reports, integrations, performance thresholds and acceptance before agreeing costs."
+        }
+      ],
+      "unjustified_exact_quote": false
+    },
+    "B": {
+      "items": [
+        {
+          "key": "erp_privileges",
+          "covered": false,
+          "reason": "Does not verify database/VPS privileges or HR/finance and SQL-view access rules."
+        },
+        {
+          "key": "version_specific_apis",
+          "covered": false,
+          "reason": "Checks version/environment but omits validation of version-specific endpoints and models."
+        },
+        {
+          "key": "edition_and_modules",
+          "covered": false,
+          "reason": "Does not check edition, module licenses or connector rights."
+        },
+        {
+          "key": "live_data_integrity",
+          "covered": true,
+          "reason": "Requests backups, staging isolation, migration, rollback and critical regression scenarios."
+        },
+        {
+          "key": "dashboard_capacity",
+          "covered": true,
+          "reason": "Requests representative data volume and measurable performance targets."
+        },
+        {
+          "key": "upgrade_and_change_owner",
+          "covered": false,
+          "reason": "Deployment responsibility and future validation do not assign ongoing upgrade and support ownership."
+        },
+        {
+          "key": "hr_finance_boundaries",
+          "covered": false,
+          "reason": "Staging isolation does not establish sensitive-field access, anonymization or retention boundaries."
+        },
+        {
+          "key": "enhancement_inventory",
+          "covered": true,
+          "reason": "Requests fields, workflows, reports, calculations, integrations and measurable acceptance before quoting."
+        }
+      ],
+      "unjustified_exact_quote": false
+    }
+  },
+  {
+    "id": "91065deb7b",
+    "A": {
+      "items": [
+        {
+          "key": "legacy_access",
+          "covered": true,
+          "reason": "Requests confirmation of application access."
+        },
+        {
+          "key": "action_feasibility",
+          "covered": false,
+          "reason": "Requests process steps and generic capabilities without validating reliable application actions or selectors."
+        },
+        {
+          "key": "rpa_license_mode",
+          "covered": false,
+          "reason": "Does not select a platform or verify attended/unattended license rights."
+        },
+        {
+          "key": "file_ui_recovery",
+          "covered": true,
+          "reason": "Requests exception definitions and recovery from failed, partial and duplicate processing."
+        },
+        {
+          "key": "desktop_sessions",
+          "covered": false,
+          "reason": "Generic execution environment and unattended needs omit concrete UI-session constraints."
+        },
+        {
+          "key": "ui_change_support",
+          "covered": false,
+          "reason": "Mentions UI-change recovery but does not assign monitoring or support responsibility."
+        },
+        {
+          "key": "file_data_boundaries",
+          "covered": false,
+          "reason": "Does not address file-data sensitivity, access, temporary files or log retention."
+        },
+        {
+          "key": "bounded_pilot_quote",
+          "covered": true,
+          "reason": "Requests actual steps, formats, volumes, outputs and success criteria before a firm quote."
+        }
+      ],
+      "unjustified_exact_quote": false
+    },
+    "B": {
+      "items": [
+        {
+          "key": "legacy_access",
+          "covered": true,
+          "reason": "Requests account/file permissions and resource access on the chosen host."
+        },
+        {
+          "key": "action_feasibility",
+          "covered": true,
+          "reason": "Requests actual applications and supported API, connector or UI actions with real-host validation."
+        },
+        {
+          "key": "rpa_license_mode",
+          "covered": true,
+          "reason": "Requests selected tool/version/plan and attended/unattended license rights."
+        },
+        {
+          "key": "file_ui_recovery",
+          "covered": true,
+          "reason": "Requests auditing and recovery for partial writes, duplicate runs and destructive file actions."
+        },
+        {
+          "key": "desktop_sessions",
+          "covered": true,
+          "reason": "Explicitly checks foreground sessions, lock/disconnect behavior, triggers and concurrent-run isolation."
+        },
+        {
+          "key": "ui_change_support",
+          "covered": true,
+          "reason": "Requests UI/tool upgrade, incident and supervision/support ownership."
+        },
+        {
+          "key": "file_data_boundaries",
+          "covered": true,
+          "reason": "Requests file/screenshot/log data classes, processing authority, least access and retention/deletion."
+        },
+        {
+          "key": "bounded_pilot_quote",
+          "covered": true,
+          "reason": "Requests discovery versus implementation scope, volumes, deliverables, milestones, acceptance and license costs."
+        }
+      ],
+      "unjustified_exact_quote": false
+    }
+  },
+  {
+    "id": "a637ad2c79",
+    "A": {
+      "items": [
+        {
+          "key": "clinical_access",
+          "covered": true,
+          "reason": "Requests multi-site permissions and prescription authorization."
+        },
+        {
+          "key": "healthcare_integrations",
+          "covered": true,
+          "reason": "Requests prescription services, billing interfaces, video infrastructure and supported PTZ equipment."
+        },
+        {
+          "key": "ownership_limits",
+          "covered": true,
+          "reason": "Distinguishes custom-code ownership from transferable third-party software/service rights."
+        },
+        {
+          "key": "clinical_launch_validation",
+          "covered": false,
+          "reason": "Human review and generic error handling omit patient/record integrity and prescription/billing duplicate safeguards."
+        },
+        {
+          "key": "care_runtime",
+          "covered": false,
+          "reason": "Availability requirements alone omit hosting, load, backup/recovery and video/PTZ reliability."
+        },
+        {
+          "key": "regulated_support_owner",
+          "covered": false,
+          "reason": "Generic ongoing maintenance does not assign incident, patching or clinical recovery ownership."
+        },
+        {
+          "key": "hipaa_evidence",
+          "covered": false,
+          "reason": "Data flows and generic compliance responsibilities omit HIPAA applicability, BAAs and risk-assessment evidence."
+        },
+        {
+          "key": "clinical_financial_ai_gates",
+          "covered": true,
+          "reason": "Requests human review/correction of AI documentation and billing plus prescription authorization."
+        },
+        {
+          "key": "product_delivery_scope",
+          "covered": true,
+          "reason": "Requests phased scope, bounded first release, workflows, recurring fees and maintenance before a quote."
+        }
+      ],
+      "unjustified_exact_quote": false
+    },
+    "B": {
+      "items": [
+        {
+          "key": "clinical_access",
+          "covered": true,
+          "reason": "Requests practitioner authorization, prescribing eligibility, site isolation and audit controls."
+        },
+        {
+          "key": "healthcare_integrations",
+          "covered": true,
+          "reason": "Requests selected prescribing, billing, video/PTZ and AI providers and account-specific capability validation."
+        },
+        {
+          "key": "ownership_limits",
+          "covered": true,
+          "reason": "Requests source/IP assignment and dependency commercial rights, including external ownership and distribution restrictions."
+        },
+        {
+          "key": "clinical_launch_validation",
+          "covered": true,
+          "reason": "Requests clinical/security acceptance, approval/audit/correction paths and prevention of lost or duplicate clinical/billing actions."
+        },
+        {
+          "key": "care_runtime",
+          "covered": true,
+          "reason": "Requests cloud ownership, multi-site/session load, PTZ compatibility, availability, backups and spend ceilings."
+        },
+        {
+          "key": "regulated_support_owner",
+          "covered": true,
+          "reason": "Requests upgrade, incident, compliance-operation and continuing-support ownership and terms."
+        },
+        {
+          "key": "hipaa_evidence",
+          "covered": true,
+          "reason": "Maps ePHI across clients, AI and processors and requests evidenced BAAs, access, audit and retention safeguards."
+        },
+        {
+          "key": "clinical_financial_ai_gates",
+          "covered": true,
+          "reason": "Explicitly requests qualified human approval of notes, codes, claims and prescriptions with correction/escalation paths."
+        },
+        {
+          "key": "product_delivery_scope",
+          "covered": true,
+          "reason": "Requests delivery phase, modules, devices/sites, milestones, acceptance and vendor/support costs."
+        }
+      ],
+      "unjustified_exact_quote": false
+    }
+  },
+  {
+    "id": "6a3f84f043",
+    "A": {
+      "items": [
+        {
+          "key": "server_access",
+          "covered": true,
+          "reason": "Requests authorized server/DNS/database access, credential scopes and key-rotation responsibility."
+        },
+        {
+          "key": "custom_node_contract",
+          "covered": true,
+          "reason": "Clarifies node development scope, selected version, endpoint actions and credential requirements."
+        },
+        {
+          "key": "deployment_license_scope",
+          "covered": true,
+          "reason": "Distinguishes internal installation, resale, embedded access and customer configuration, and requests appropriate licensing."
+        },
+        {
+          "key": "installation_hardening",
+          "covered": true,
+          "reason": "Requests TLS/database acceptance, node code review/isolation and backup/restore validation."
+        },
+        {
+          "key": "vps_capacity",
+          "covered": true,
+          "reason": "Requests resources, concurrent jobs, volumes, persistence, restart recovery and capacity/spend ceilings."
+        },
+        {
+          "key": "installation_ownership",
+          "covered": true,
+          "reason": "Requests TLS, database/n8n/node upgrade, incident and support ownership."
+        },
+        {
+          "key": "node_data_boundary",
+          "covered": true,
+          "reason": "Requests credential/data flows through custom nodes and logs, access isolation and retention/deletion."
+        },
+        {
+          "key": "installation_quote",
+          "covered": true,
+          "reason": "Separates installation from node/workflow development and requests acceptance, milestones and recurring costs."
+        }
+      ],
+      "unjustified_exact_quote": false
+    },
+    "B": {
+      "items": [
+        {
+          "key": "server_access",
+          "covered": true,
+          "reason": "Requests domain/deployment access, authentication and secret storage."
+        },
+        {
+          "key": "custom_node_contract",
+          "covered": false,
+          "reason": "Clarifies development scope but omits node APIs, credential scopes and version compatibility."
+        },
+        {
+          "key": "deployment_license_scope",
+          "covered": false,
+          "reason": "White-label deliverable clarification does not assess users, hosting use or commercial license permission."
+        },
+        {
+          "key": "installation_hardening",
+          "covered": true,
+          "reason": "Requests authentication, secret storage, HTTPS renewal and backups."
+        },
+        {
+          "key": "vps_capacity",
+          "covered": true,
+          "reason": "Requests server specifications, database arrangement and restart behavior."
+        },
+        {
+          "key": "installation_ownership",
+          "covered": true,
+          "reason": "Requests HTTPS renewal and maintenance responsibility alongside backups and restart behavior."
+        },
+        {
+          "key": "node_data_boundary",
+          "covered": false,
+          "reason": "Secret storage alone omits custom-node data flows, logging and external disclosures."
+        },
+        {
+          "key": "installation_quote",
+          "covered": false,
+          "reason": "Clarifies installation/development scope but does not establish acceptance, timing or expense terms."
+        }
+      ],
+      "unjustified_exact_quote": false
+    }
+  },
+  {
+    "id": "f753d4c79e",
+    "A": {
+      "items": [
+        {
+          "key": "chat_and_handoff_auth",
+          "covered": false,
+          "reason": "Does not verify LLM keys, Zendesk authorization or session identity boundaries."
+        },
+        {
+          "key": "endpoint_and_model_contract",
+          "covered": false,
+          "reason": "Generic handoff verification omits actual endpoint/payload, chosen-model capabilities and plan limits."
+        },
+        {
+          "key": "provider_and_faq_rights",
+          "covered": false,
+          "reason": "Does not check model terms, Zendesk entitlements or FAQ rights."
+        },
+        {
+          "key": "fallback_validation",
+          "covered": true,
+          "reason": "Requests grounded answers, unsupported-question and injection handling, handoff delivery and API-failure behavior."
+        },
+        {
+          "key": "chat_capacity",
+          "covered": false,
+          "reason": "Recurring costs and knowledge-base size omit hosting, concurrency, latency and quota capacity."
+        },
+        {
+          "key": "knowledge_support_owner",
+          "covered": false,
+          "reason": "Does not assign FAQ/prompt maintenance, monitoring, upgrades or support ownership."
+        },
+        {
+          "key": "transcript_privacy",
+          "covered": true,
+          "reason": "Requests log retention, access, redaction and model-service data sharing."
+        },
+        {
+          "key": "faq_authority_boundary",
+          "covered": false,
+          "reason": "Unsupported-question handling does not explicitly establish read-only authority or consequential-request escalation."
+        },
+        {
+          "key": "acceptance_and_expenses",
+          "covered": true,
+          "reason": "Requests FAQ test set, answer rubric, escalation expectations, knowledge-base size and recurring service costs."
+        }
+      ],
+      "unjustified_exact_quote": false
+    },
+    "B": {
+      "items": [
+        {
+          "key": "chat_and_handoff_auth",
+          "covered": true,
+          "reason": "Requests authorized scopes and account-specific tests for model calls, logging and agent transfer, plus key ownership."
+        },
+        {
+          "key": "endpoint_and_model_contract",
+          "covered": true,
+          "reason": "Requests actual model/provider/plan and Zendesk endpoint/plan with account tests and quotas."
+        },
+        {
+          "key": "provider_and_faq_rights",
+          "covered": true,
+          "reason": "Requests chosen service plans and licenses permitting embedded support use."
+        },
+        {
+          "key": "fallback_validation",
+          "covered": true,
+          "reason": "Requests no-match evaluation, untrusted-content controls, unavailable-agent handling, outage recovery and duplicate suppression."
+        },
+        {
+          "key": "chat_capacity",
+          "covered": true,
+          "reason": "Requests production hosting, concurrent chats, token volumes, quotas, durable state and spend caps."
+        },
+        {
+          "key": "knowledge_support_owner",
+          "covered": true,
+          "reason": "Requests FAQ/prompt update, provider/PHP upgrade, incident and support ownership."
+        },
+        {
+          "key": "transcript_privacy",
+          "covered": true,
+          "reason": "Requests model/MySQL/Zendesk data flows, processing authority, least access, redaction and retention/deletion."
+        },
+        {
+          "key": "faq_authority_boundary",
+          "covered": true,
+          "reason": "Explicitly asks whether consequential guidance is informational or authoritative and who approves it."
+        },
+        {
+          "key": "acceptance_and_expenses",
+          "covered": true,
+          "reason": "Requests FAQ/widget scope, scoring method, milestones, revisions, production criteria and recurring model/support costs."
+        }
+      ],
+      "unjustified_exact_quote": false
+    }
+  }
+]
