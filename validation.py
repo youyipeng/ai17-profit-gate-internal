@@ -40,8 +40,9 @@ def validator(root,store):
             merged['benchmarks/development.json']=merged['benchmarks/development-v02.json']
             # Exposed v01 holdout is historical diagnostics, never fresh evidence.
             merged.pop('benchmarks/holdout.json',None)
-            if 'benchmarks/holdout-v02.json' in merged:
-                merged['benchmarks/holdout.json']=merged['benchmarks/holdout-v02.json']
+            for version in ('v02','v03'):
+                if 'benchmarks/holdout-'+version+'.json' in merged:
+                    merged['benchmarks/holdout.json']=merged['benchmarks/holdout-'+version+'.json']
         if 'benchmarks/development.json' in merged:
             fixture_shape(json.loads(merged['benchmarks/development.json']),30)
         if 'benchmarks/holdout.json' in merged:

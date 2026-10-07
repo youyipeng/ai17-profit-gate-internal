@@ -68,26 +68,26 @@
     "instruction": "Trusted repair, already validated; never re-author."
   },
   {
-    "id": "holdout-v02",
+    "id": "holdout-v03",
     "title": "Frozen replacement synthetic blind holdout",
     "paths": [
-      "benchmarks/holdout-v02.json",
-      "specs/holdout-protocol-v02.md"
+      "benchmarks/holdout-v03.json",
+      "specs/holdout-protocol-v03.md"
     ],
     "context_paths": [
-      "specs/decision-contract-v02.md"
+      "specs/decision-contract-v03.md"
     ],
-    "instruction": "Create 30 fresh distinct SYNTHETIC normalized cases, opaque IDs, brief, expected_decision and description. Receive only frozen contract; no product/source/development/previous holdout/results. Cover each auth/license/api/production/sensitive_data/hosting_owner/maintenance_owner unknown or forbidden; low/high IRU, irreversible AI, incomplete inputs, runtime/maintenance costs, reuse/custom work, exact-cent quote affordability, 5+ truly profitable PASS, below-cost SKIP, covers-cost-but-below-adjusted-quote REVIEW. Label independently from frozen contract, use ordinary realistic decimal amounts and diverse scopes. Top-level JSON array. No retrospective/calibration actuals, no external empirical claims. No descriptions passed to baseline.",
+    "instruction": "Create 30 fresh distinct SYNTHETIC normalized cases, opaque IDs, brief, expected_decision and description. Receive only frozen contract; no product/source/development/previous holdout/results. Cover each auth/license/api/production/sensitive_data/hosting_owner/maintenance_owner unknown or forbidden; low/high IRU, irreversible AI, incomplete inputs, runtime/maintenance costs, reuse/custom work, exact-cent quote affordability, 5+ truly profitable PASS, below-cost SKIP, covers-cost-but-below-adjusted-quote REVIEW. Label independently from frozen contract, use ordinary realistic decimal amounts and diverse scopes. Top-level JSON array. No retrospective/calibration actuals, no external empirical claims. No descriptions passed to baseline. Brief has ONLY normalized fields. Risk values EXACTLY known/unknown/forbidden, never allowed. Confirmed positive risk checks MUST use known. Put scope/currency/horizon/narrative outside brief in description. Use fresh amounts and opaque IDs. At least 5 profitable PASS with every risk known. No sampling based on model performance.",
     "seal_before_evaluation": true
   },
   {
-    "id": "baseline-comparison-v02",
+    "id": "baseline-comparison-v03",
     "title": "Uncontaminated baseline comparison",
     "paths": [
-      "benchmarks/raw-model-v02.json",
-      "specs/baseline-protocol-v02.md"
+      "benchmarks/raw-model-v03.json",
+      "specs/baseline-protocol-v03.md"
     ],
-    "holdout_path": "benchmarks/holdout-v02.json",
+    "holdout_path": "benchmarks/holdout-v03.json",
     "instruction": "Predict supplied normalized briefs using unaided general judgment, no tools/rules/source/labels. JSON array {id,decision,reasons}. Only PASS/REVIEW/SKIP. Document synthetic same-provider limitations. Do not claim improvement; trusted runner computes it."
   }
 ]

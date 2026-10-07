@@ -1,0 +1,20 @@
+{
+  "frozen_at": "2026-10-07T02:28:13.946208Z",
+  "parent_commit": "96372c5bb0552b46dab8f906b7e98b5c67bf5786",
+  "candidate_and_runner_hashes": {
+    "product/decision.py": "492dead8b68d3d7491926acb5d3a2e1c5ab9f9cd45af50157cc40bd49b831523",
+    "product/profit.py": "724ed85cee15242b290fa2a0fd31d15926badc86cdfba44341b3b9a1b720346f",
+    "product/estimator.py": "54a55f642e3a89133cc29e723c5fdabffe8c0e75d59a088b92abbc1b0d586fac",
+    "engine.py": "e41eed7ebe8b3be635b303d794078ccfaaba33a5331b263fdfbf632a20f44b3d",
+    "validation.py": "baab5709beb96b7c4ebcbd1d74746ed83083aad418c07a9cce7c489261a8e1ea",
+    "product_checks.py": "f605198c67f7b62f0b90f817871ee9b5eb68bf6f88be1642791e0a33ccf59885",
+    "config/plan.json": "dd4492398b78e9c7ecf66111e98c14e8c873b63cd11a5fef6d4b6ced22e6d2dd",
+    "specs/decision-contract-v03.md": "c0b92811c33f63e85cfcb7110b1a4795756f1c155252d5b7a1109850fad24ba0"
+  },
+  "product_code_unchanged_since_initial_v02_freeze": true,
+  "holdout_not_yet_authored": true,
+  "reason_for_replacement": "Invalid authoring enum, exposed diagnostic set retired. No baseline scores observed.",
+  "threshold_unchanged": true,
+  "no_baseline_feedback_sampling": true,
+  "external_actual_calibration": false
+}
