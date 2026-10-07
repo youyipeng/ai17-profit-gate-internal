@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generation": 38,
+  "generation": 39,
   "status": "BLOCKED",
   "next_step": 8,
   "completed": [
@@ -1554,7 +1554,7 @@
     }
   ],
   "blocker": "BENCHMARK_GATE_FAILED_BASELINE",
-  "updated_at": "2026-10-07T03:08:34.179974Z",
+  "updated_at": "2026-10-07T03:14:19.044002Z",
   "linear_outbox": [
     {
       "key": "AI17-profit-math-v01",
@@ -3065,10 +3065,10 @@
   },
   "real_holdout_progress": {
     "version": "real_holdout_v1",
-    "stage": "canonical-byte-freeze",
+    "stage": "gold-freeze",
     "path": "benchmarks/real_holdout_v1",
     "case_count": 20,
-    "at": "2026-10-07T03:08:34.179974Z",
+    "at": "2026-10-07T03:14:19.044002Z",
     "public_release_allowed": false
   }
 }

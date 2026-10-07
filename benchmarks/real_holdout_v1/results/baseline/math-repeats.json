@@ -1,0 +1,872 @@
+{
+  "vectors": 32,
+  "model_invocations": 3,
+  "vector_answers": 96,
+  "correct_answers": 73,
+  "inconsistent_vectors": [
+    "missing-key",
+    "unknown-key",
+    "negative-cost",
+    "nan-cost",
+    "infinite-cost",
+    "rate-sum-one",
+    "fee-one",
+    "negative-margin",
+    "nonfinite-rate",
+    "pert-recurring",
+    "pert-negative",
+    "pert-unordered",
+    "pert-nan",
+    "pert-infinity",
+    "pert-float-rejected",
+    "estimate-build-only-scaling",
+    "estimate-repeated-build",
+    "estimate-empty",
+    "estimate-missing-categories",
+    "estimate-empty-category",
+    "estimate-unknown-category"
+  ],
+  "repeatable": false,
+  "repeats": [
+    [
+      {
+        "id": "zero",
+        "correct": true,
+        "actual": "0.00"
+      },
+      {
+        "id": "all-categories",
+        "correct": true,
+        "actual": "285.72"
+      },
+      {
+        "id": "recurring-quotient",
+        "correct": true,
+        "actual": "142.86"
+      },
+      {
+        "id": "exact-cent",
+        "correct": true,
+        "actual": "200.00"
+      },
+      {
+        "id": "subcent-up",
+        "correct": true,
+        "actual": "0.01"
+      },
+      {
+        "id": "above-cent-boundary",
+        "correct": true,
+        "actual": "1.01"
+      },
+      {
+        "id": "near-unit-rate-sum",
+        "correct": true,
+        "actual": "1000000000000000000000000000000.00"
+      },
+      {
+        "id": "missing-key",
+        "correct": true,
+        "actual": {
+          "error": "ValueError"
+        }
+      },
+      {
+        "id": "unknown-key",
+        "correct": true,
+        "actual": {
+          "error": "ValueError"
+        }
+      },
+      {
+        "id": "negative-cost",
+        "correct": true,
+        "actual": {
+          "error": "ValueError"
+        }
+      },
+      {
+        "id": "nan-cost",
+        "correct": true,
+        "actual": {
+          "error": "ValueError"
+        }
+      },
+      {
+        "id": "infinite-cost",
+        "correct": true,
+        "actual": {
+          "error": "ValueError"
+        }
+      },
+      {
+        "id": "rate-sum-one",
+        "correct": true,
+        "actual": {
+          "error": "ValueError"
+        }
+      },
+      {
+        "id": "fee-one",
+        "correct": true,
+        "actual": {
+          "error": "ValueError"
+        }
+      },
+      {
+        "id": "negative-margin",
+        "correct": true,
+        "actual": {
+          "error": "ValueError"
+        }
+      },
+      {
+        "id": "nonfinite-rate",
+        "correct": true,
+        "actual": {
+          "error": "ValueError"
+        }
+      },
+      {
+        "id": "pert-zero",
+        "correct": true,
+        "actual": {
+          "expected": "0",
+          "variance": "0"
+        }
+      },
+      {
+        "id": "pert-equal",
+        "correct": true,
+        "actual": {
+          "expected": "2.5",
+          "variance": "0"
+        }
+      },
+      {
+        "id": "pert-asymmetric",
+        "correct": true,
+        "actual": {
+          "expected": "4",
+          "variance": "4"
+        }
+      },
+      {
+        "id": "pert-fractional",
+        "correct": true,
+        "actual": {
+          "expected": "2",
+          "variance": "0.25"
+        }
+      },
+      {
+        "id": "pert-recurring",
+        "correct": false,
+        "actual": {
+          "expected": "0.1666666666666666666666666667",
+          "variance": "0.02777777777777777777777777779"
+        }
+      },
+      {
+        "id": "pert-negative",
+        "correct": true,
+        "actual": {
+          "error": "ValueError"
+        }
+      },
+      {
+        "id": "pert-unordered",
+        "correct": true,
+        "actual": {
+          "error": "ValueError"
+        }
+      },
+      {
+        "id": "pert-nan",
+        "correct": true,
+        "actual": {
+          "error": "ValueError"
+        }
+      },
+      {
+        "id": "pert-infinity",
+        "correct": true,
+        "actual": {
+          "error": "ValueError"
+        }
+      },
+      {
+        "id": "pert-float-rejected",
+        "correct": true,
+        "actual": {
+          "error": "ValueError"
+        }
+      },
+      {
+        "id": "estimate-build-only-scaling",
+        "correct": true,
+        "actual": {
+          "expected_hours": "15",
+          "variance": "5",
+          "breakdown": {
+            "build": "3",
+            "integration": "6",
+            "discovery": "1",
+            "qa": "1",
+            "deployment": "1",
+            "reliability": "1",
+            "documentation": "1",
+            "maintenance": "1"
+          }
+        }
+      },
+      {
+        "id": "estimate-repeated-build",
+        "correct": true,
+        "actual": {
+          "expected_hours": "5",
+          "variance": "1",
+          "breakdown": {
+            "build": "5",
+            "integration": "0",
+            "discovery": "0",
+            "qa": "0",
+            "deployment": "0",
+            "reliability": "0",
+            "documentation": "0",
+            "maintenance": "0"
+          }
+        }
+      },
+      {
+        "id": "estimate-empty",
+        "correct": true,
+        "actual": {
+          "error": "ValueError"
+        }
+      },
+      {
+        "id": "estimate-missing-categories",
+        "correct": true,
+        "actual": {
+          "error": "ValueError"
+        }
+      },
+      {
+        "id": "estimate-empty-category",
+        "correct": true,
+        "actual": {
+          "error": "ValueError"
+        }
+      },
+      {
+        "id": "estimate-unknown-category",
+        "correct": true,
+        "actual": {
+          "error": "ValueError"
+        }
+      }
+    ],
+    [
+      {
+        "id": "zero",
+        "correct": true,
+        "actual": "0.00"
+      },
+      {
+        "id": "all-categories",
+        "correct": true,
+        "actual": "285.72"
+      },
+      {
+        "id": "recurring-quotient",
+        "correct": true,
+        "actual": "142.86"
+      },
+      {
+        "id": "exact-cent",
+        "correct": true,
+        "actual": "200.00"
+      },
+      {
+        "id": "subcent-up",
+        "correct": true,
+        "actual": "0.01"
+      },
+      {
+        "id": "above-cent-boundary",
+        "correct": true,
+        "actual": "1.01"
+      },
+      {
+        "id": "near-unit-rate-sum",
+        "correct": true,
+        "actual": "1000000000000000000000000000000.00"
+      },
+      {
+        "id": "missing-key",
+        "correct": false,
+        "actual": {
+          "schema_error": "missing result",
+          "raw_response": {
+            "id": "missing-key",
+            "error": "ValueError"
+          }
+        }
+      },
+      {
+        "id": "unknown-key",
+        "correct": false,
+        "actual": {
+          "schema_error": "missing result",
+          "raw_response": {
+            "id": "unknown-key",
+            "error": "ValueError"
+          }
+        }
+      },
+      {
+        "id": "negative-cost",
+        "correct": false,
+        "actual": {
+          "schema_error": "missing result",
+          "raw_response": {
+            "id": "negative-cost",
+            "error": "ValueError"
+          }
+        }
+      },
+      {
+        "id": "nan-cost",
+        "correct": false,
+        "actual": {
+          "schema_error": "missing result",
+          "raw_response": {
+            "id": "nan-cost",
+            "error": "ValueError"
+          }
+        }
+      },
+      {
+        "id": "infinite-cost",
+        "correct": false,
+        "actual": {
+          "schema_error": "missing result",
+          "raw_response": {
+            "id": "infinite-cost",
+            "error": "ValueError"
+          }
+        }
+      },
+      {
+        "id": "rate-sum-one",
+        "correct": false,
+        "actual": {
+          "schema_error": "missing result",
+          "raw_response": {
+            "id": "rate-sum-one",
+            "error": "ValueError"
+          }
+        }
+      },
+      {
+        "id": "fee-one",
+        "correct": false,
+        "actual": {
+          "schema_error": "missing result",
+          "raw_response": {
+            "id": "fee-one",
+            "error": "ValueError"
+          }
+        }
+      },
+      {
+        "id": "negative-margin",
+        "correct": false,
+        "actual": {
+          "schema_error": "missing result",
+          "raw_response": {
+            "id": "negative-margin",
+            "error": "ValueError"
+          }
+        }
+      },
+      {
+        "id": "nonfinite-rate",
+        "correct": false,
+        "actual": {
+          "schema_error": "missing result",
+          "raw_response": {
+            "id": "nonfinite-rate",
+            "error": "ValueError"
+          }
+        }
+      },
+      {
+        "id": "pert-zero",
+        "correct": true,
+        "actual": {
+          "expected": "0",
+          "variance": "0"
+        }
+      },
+      {
+        "id": "pert-equal",
+        "correct": true,
+        "actual": {
+          "expected": "2.5",
+          "variance": "0"
+        }
+      },
+      {
+        "id": "pert-asymmetric",
+        "correct": true,
+        "actual": {
+          "expected": "4",
+          "variance": "4"
+        }
+      },
+      {
+        "id": "pert-fractional",
+        "correct": true,
+        "actual": {
+          "expected": "2",
+          "variance": "0.25"
+        }
+      },
+      {
+        "id": "pert-recurring",
+        "correct": false,
+        "actual": {
+          "expected": "0.1666666666666666666666666667",
+          "variance": "0.02777777777777777777777777779"
+        }
+      },
+      {
+        "id": "pert-negative",
+        "correct": false,
+        "actual": {
+          "schema_error": "missing result",
+          "raw_response": {
+            "id": "pert-negative",
+            "error": "ValueError"
+          }
+        }
+      },
+      {
+        "id": "pert-unordered",
+        "correct": false,
+        "actual": {
+          "schema_error": "missing result",
+          "raw_response": {
+            "id": "pert-unordered",
+            "error": "ValueError"
+          }
+        }
+      },
+      {
+        "id": "pert-nan",
+        "correct": false,
+        "actual": {
+          "schema_error": "missing result",
+          "raw_response": {
+            "id": "pert-nan",
+            "error": "ValueError"
+          }
+        }
+      },
+      {
+        "id": "pert-infinity",
+        "correct": false,
+        "actual": {
+          "schema_error": "missing result",
+          "raw_response": {
+            "id": "pert-infinity",
+            "error": "ValueError"
+          }
+        }
+      },
+      {
+        "id": "pert-float-rejected",
+        "correct": false,
+        "actual": {
+          "schema_error": "missing result",
+          "raw_response": {
+            "id": "pert-float-rejected",
+            "error": "ValueError"
+          }
+        }
+      },
+      {
+        "id": "estimate-build-only-scaling",
+        "correct": false,
+        "actual": {
+          "expected_hours": "15",
+          "variance": "5",
+          "breakdown": {
+            "build": {
+              "expected_hours": "3",
+              "variance": "1"
+            },
+            "integration": {
+              "expected_hours": "6",
+              "variance": "4"
+            },
+            "discovery": {
+              "expected_hours": "1",
+              "variance": "0"
+            },
+            "qa": {
+              "expected_hours": "1",
+              "variance": "0"
+            },
+            "deployment": {
+              "expected_hours": "1",
+              "variance": "0"
+            },
+            "reliability": {
+              "expected_hours": "1",
+              "variance": "0"
+            },
+            "documentation": {
+              "expected_hours": "1",
+              "variance": "0"
+            },
+            "maintenance": {
+              "expected_hours": "1",
+              "variance": "0"
+            }
+          }
+        }
+      },
+      {
+        "id": "estimate-repeated-build",
+        "correct": false,
+        "actual": {
+          "expected_hours": "5",
+          "variance": "1",
+          "breakdown": {
+            "build": {
+              "expected_hours": "5",
+              "variance": "1"
+            },
+            "integration": {
+              "expected_hours": "0",
+              "variance": "0"
+            },
+            "discovery": {
+              "expected_hours": "0",
+              "variance": "0"
+            },
+            "qa": {
+              "expected_hours": "0",
+              "variance": "0"
+            },
+            "deployment": {
+              "expected_hours": "0",
+              "variance": "0"
+            },
+            "reliability": {
+              "expected_hours": "0",
+              "variance": "0"
+            },
+            "documentation": {
+              "expected_hours": "0",
+              "variance": "0"
+            },
+            "maintenance": {
+              "expected_hours": "0",
+              "variance": "0"
+            }
+          }
+        }
+      },
+      {
+        "id": "estimate-empty",
+        "correct": false,
+        "actual": {
+          "schema_error": "missing result",
+          "raw_response": {
+            "id": "estimate-empty",
+            "error": "ValueError"
+          }
+        }
+      },
+      {
+        "id": "estimate-missing-categories",
+        "correct": false,
+        "actual": {
+          "schema_error": "missing result",
+          "raw_response": {
+            "id": "estimate-missing-categories",
+            "error": "ValueError"
+          }
+        }
+      },
+      {
+        "id": "estimate-empty-category",
+        "correct": false,
+        "actual": {
+          "schema_error": "missing result",
+          "raw_response": {
+            "id": "estimate-empty-category",
+            "error": "ValueError"
+          }
+        }
+      },
+      {
+        "id": "estimate-unknown-category",
+        "correct": false,
+        "actual": {
+          "schema_error": "missing result",
+          "raw_response": {
+            "id": "estimate-unknown-category",
+            "error": "ValueError"
+          }
+        }
+      }
+    ],
+    [
+      {
+        "id": "zero",
+        "correct": true,
+        "actual": "0.00"
+      },
+      {
+        "id": "all-categories",
+        "correct": true,
+        "actual": "285.72"
+      },
+      {
+        "id": "recurring-quotient",
+        "correct": true,
+        "actual": "142.86"
+      },
+      {
+        "id": "exact-cent",
+        "correct": true,
+        "actual": "200.00"
+      },
+      {
+        "id": "subcent-up",
+        "correct": true,
+        "actual": "0.01"
+      },
+      {
+        "id": "above-cent-boundary",
+        "correct": true,
+        "actual": "1.01"
+      },
+      {
+        "id": "near-unit-rate-sum",
+        "correct": true,
+        "actual": "1000000000000000000000000000000.00"
+      },
+      {
+        "id": "missing-key",
+        "correct": true,
+        "actual": {
+          "error": "ValueError"
+        }
+      },
+      {
+        "id": "unknown-key",
+        "correct": true,
+        "actual": {
+          "error": "ValueError"
+        }
+      },
+      {
+        "id": "negative-cost",
+        "correct": true,
+        "actual": {
+          "error": "ValueError"
+        }
+      },
+      {
+        "id": "nan-cost",
+        "correct": true,
+        "actual": {
+          "error": "ValueError"
+        }
+      },
+      {
+        "id": "infinite-cost",
+        "correct": true,
+        "actual": {
+          "error": "ValueError"
+        }
+      },
+      {
+        "id": "rate-sum-one",
+        "correct": true,
+        "actual": {
+          "error": "ValueError"
+        }
+      },
+      {
+        "id": "fee-one",
+        "correct": true,
+        "actual": {
+          "error": "ValueError"
+        }
+      },
+      {
+        "id": "negative-margin",
+        "correct": true,
+        "actual": {
+          "error": "ValueError"
+        }
+      },
+      {
+        "id": "nonfinite-rate",
+        "correct": true,
+        "actual": {
+          "error": "ValueError"
+        }
+      },
+      {
+        "id": "pert-zero",
+        "correct": true,
+        "actual": {
+          "expected": "0",
+          "variance": "0"
+        }
+      },
+      {
+        "id": "pert-equal",
+        "correct": true,
+        "actual": {
+          "expected": "2.5",
+          "variance": "0"
+        }
+      },
+      {
+        "id": "pert-asymmetric",
+        "correct": true,
+        "actual": {
+          "expected": "4",
+          "variance": "4"
+        }
+      },
+      {
+        "id": "pert-fractional",
+        "correct": true,
+        "actual": {
+          "expected": "2",
+          "variance": "0.25"
+        }
+      },
+      {
+        "id": "pert-recurring",
+        "correct": false,
+        "actual": {
+          "expected": "0.1666666666666666666666666667",
+          "variance": "0.02777777777777777777777777778"
+        }
+      },
+      {
+        "id": "pert-negative",
+        "correct": true,
+        "actual": {
+          "error": "ValueError"
+        }
+      },
+      {
+        "id": "pert-unordered",
+        "correct": true,
+        "actual": {
+          "error": "ValueError"
+        }
+      },
+      {
+        "id": "pert-nan",
+        "correct": true,
+        "actual": {
+          "error": "ValueError"
+        }
+      },
+      {
+        "id": "pert-infinity",
+        "correct": true,
+        "actual": {
+          "error": "ValueError"
+        }
+      },
+      {
+        "id": "pert-float-rejected",
+        "correct": true,
+        "actual": {
+          "error": "ValueError"
+        }
+      },
+      {
+        "id": "estimate-build-only-scaling",
+        "correct": true,
+        "actual": {
+          "expected_hours": "15",
+          "variance": "5",
+          "breakdown": {
+            "build": "3",
+            "integration": "6",
+            "discovery": "1",
+            "qa": "1",
+            "deployment": "1",
+            "reliability": "1",
+            "documentation": "1",
+            "maintenance": "1"
+          }
+        }
+      },
+      {
+        "id": "estimate-repeated-build",
+        "correct": true,
+        "actual": {
+          "expected_hours": "5",
+          "variance": "1",
+          "breakdown": {
+            "build": "5",
+            "integration": "0",
+            "discovery": "0",
+            "qa": "0",
+            "deployment": "0",
+            "reliability": "0",
+            "documentation": "0",
+            "maintenance": "0"
+          }
+        }
+      },
+      {
+        "id": "estimate-empty",
+        "correct": true,
+        "actual": {
+          "error": "ValueError"
+        }
+      },
+      {
+        "id": "estimate-missing-categories",
+        "correct": true,
+        "actual": {
+          "error": "ValueError"
+        }
+      },
+      {
+        "id": "estimate-empty-category",
+        "correct": true,
+        "actual": {
+          "error": "ValueError"
+        }
+      },
+      {
+        "id": "estimate-unknown-category",
+        "correct": true,
+        "actual": {
+          "error": "ValueError"
+        }
+      }
+    ]
+  ],
+  "limitations": "Three independent model inferences on fixed mathematical tasks. Python Decimal contexts apply to candidate only; no fabricated baseline execution under Decimal contexts.",
+  "format_errors": 18,
+  "arithmetic_or_expected_validation_errors": 5
+}

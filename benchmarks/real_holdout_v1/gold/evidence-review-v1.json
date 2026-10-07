@@ -1,0 +1,9 @@
+{
+  "approved": true,
+  "errors": [],
+  "limitations": [
+    "Verification is limited to the supplied briefs, official evidence extracts and provisional labels; no external verification was performed.",
+    "Redacted source passages and unspecified client configurations prevent confirmation of exact endpoints, permissions, deployment scope and operational readiness.",
+    "Official capability and policy documentation does not establish client-specific compliance, licensing permission or successful production validation; the labels appropriately retain these as evidence requests."
+  ]
+}
