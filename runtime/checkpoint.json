@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generation": 32,
+  "generation": 33,
   "status": "READY",
   "next_step": 7,
   "completed": [
@@ -1040,7 +1040,7 @@
     }
   ],
   "blocker": null,
-  "updated_at": "2026-10-07T02:28:13.947210Z",
+  "updated_at": "2026-10-07T02:31:45.625477Z",
   "linear_outbox": [
     {
       "key": "AI17-profit-math-v01",
@@ -1985,6 +1985,14 @@
         "specs/holdout-protocol-v02.md": "c9c29da9f8061a664c9568fe9f584e228f896142c92328061c67e374632e296c"
       },
       "candidate_commit": "c8d53053c99b4ae03bb86044635f87bd01c1d75b"
+    },
+    "holdout-v03": {
+      "at": "2026-10-07T02:31:45.625477Z",
+      "hashes": {
+        "benchmarks/holdout-v03.json": "bc36fcc43cf6f018e850e7efbe66d41dc20eee8ea3f46f7aac98fd5e51820587",
+        "specs/holdout-protocol-v03.md": "6e864fb328a25352d8b7e0cba0d3dba50708a08a40b5a02583b9af9b44496c9b"
+      },
+      "candidate_commit": "c85c75c16321a1d6fdf70f0a92985d6e10719613"
     }
   }
 }
