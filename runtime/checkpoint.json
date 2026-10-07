@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generation": 43,
+  "generation": 44,
   "status": "READY",
   "next_step": 10,
   "completed": [
@@ -1589,7 +1589,7 @@
     }
   ],
   "blocker": null,
-  "updated_at": "2026-10-07T04:11:18.181153Z",
+  "updated_at": "2026-10-07T04:12:59.301722Z",
   "linear_outbox": [],
   "public_release_allowed": true,
   "experiments": [
@@ -3150,5 +3150,44 @@
     "issue": "AI-17",
     "milestone": "92c995e4-451a-461c-9d5a-80487abd0781",
     "acknowledged_at": "2026-10-07T04:11:18.181153Z"
+  },
+  "post_release_observation": {
+    "observed_at": "2026-10-07T04:12:24.685728Z",
+    "organic_installs": null,
+    "sales": null,
+    "paid_customer_feedback": null,
+    "github": {
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "feedback": [],
+      "views": {
+        "count": 0,
+        "uniques": 0,
+        "window": "GitHub 14-day traffic; release checks may be included"
+      },
+      "clones": {
+        "count": 0,
+        "uniques": 0,
+        "window": "GitHub 14-day traffic; release checks may be included"
+      }
+    },
+    "public_pages": {
+      "github": {
+        "http": 200,
+        "content_verified": true
+      },
+      "skills_sh": {
+        "http": 200,
+        "content_verified": true
+      }
+    },
+    "manual_analytics_blockers": [
+      "skills.sh authenticated analytics requires an available supported token/API; public display counts include the release smoke install",
+      "Agensi creator analytics has no configured account API credential; browser/dashboard review required",
+      "Gumroad sales analytics has no configured supported account API credential; browser/dashboard review required"
+    ],
+    "calibration": "No real delivered-project outcomes received. No coefficients changed.",
+    "signature": "cc672ed6b78c58d7cf7ef1e388ca85e24ba6270b98f15e06f01aad0cebe9dba6"
   }
 }

@@ -1,0 +1,38 @@
+{
+  "observed_at": "2026-10-07T04:12:24.685728Z",
+  "organic_installs": null,
+  "sales": null,
+  "paid_customer_feedback": null,
+  "github": {
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "feedback": [],
+    "views": {
+      "count": 0,
+      "uniques": 0,
+      "window": "GitHub 14-day traffic; release checks may be included"
+    },
+    "clones": {
+      "count": 0,
+      "uniques": 0,
+      "window": "GitHub 14-day traffic; release checks may be included"
+    }
+  },
+  "public_pages": {
+    "github": {
+      "http": 200,
+      "content_verified": true
+    },
+    "skills_sh": {
+      "http": 200,
+      "content_verified": true
+    }
+  },
+  "manual_analytics_blockers": [
+    "skills.sh authenticated analytics requires an available supported token/API; public display counts include the release smoke install",
+    "Agensi creator analytics has no configured account API credential; browser/dashboard review required",
+    "Gumroad sales analytics has no configured supported account API credential; browser/dashboard review required"
+  ],
+  "calibration": "No real delivered-project outcomes received. No coefficients changed."
+}
