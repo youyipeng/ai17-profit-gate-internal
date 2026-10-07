@@ -1,0 +1,19 @@
+{
+  "url": "https://www.freelancer.com/projects/crm/hubspot-setup-automation-expert",
+  "final_url": "https://www.freelancer.com/projects/crm/hubspot-setup-automation-expert",
+  "retrieved_at": "2026-10-07T02:57:48.862115Z",
+  "status": 200,
+  "sha256": "ef4a1b1d26b95d401c69c6fb1c68d544514c5ea67ff719708185631f4e59e73e",
+  "id": "cf0a763171",
+  "order": 4,
+  "project_id": "39955657",
+  "title": "HubSpot Setup & Automation Expert",
+  "source_type": "public_client_job_brief",
+  "original_excerpt": "I’m looking for a seasoned HubSpot specialist to get my brand-new portal running smoothly from day one. The immediate focus is threefold: • Configure the",
+  "brief_sha256": "43e8b89784dc95aef8bd0f3ec831a3078b4751609297a79c71a244c0f31976c8",
+  "artifact": "sources/cf0a763171/brief.txt",
+  "page_artifact": "sources/cf0a763171/page.html",
+  "extraction_artifact": "sources/cf0a763171/client-source.json",
+  "client_text_only": true,
+  "used_for_tuning_or_calibration": false
+}

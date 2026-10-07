@@ -1,0 +1,19 @@
+{
+  "url": "https://www.freelancer.com/projects/ai-chatbot-development/advanced-automation-bot-for-instagram",
+  "final_url": "https://www.freelancer.com/projects/ai-chatbot-development/advanced-automation-bot-for-instagram",
+  "retrieved_at": "2026-10-07T02:57:43.750503Z",
+  "status": 200,
+  "sha256": "df05bd708ec1f700eca1a754cadbd7c15bc9d6fa45cf23215962a7057702cccd",
+  "id": "37e1cbff10",
+  "order": 2,
+  "project_id": "40421463",
+  "title": "Advanced AI Automation Bot for Instagram + WhatsApp + Pro Meta Ads + Sales System",
+  "source_type": "public_client_job_brief",
+  "original_excerpt": "I need an experienced developer to build a complete AI automation system for my business. The system should handle messaging, lead generation, sales, and marketing.",
+  "brief_sha256": "0c2a333cfbac24a5c1c60fcc933132b9c0d033770af84384b34802451e8ca9fc",
+  "artifact": "sources/37e1cbff10/brief.txt",
+  "page_artifact": "sources/37e1cbff10/page.html",
+  "extraction_artifact": "sources/37e1cbff10/client-source.json",
+  "client_text_only": true,
+  "used_for_tuning_or_calibration": false
+}

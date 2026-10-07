@@ -1,0 +1,248 @@
+{
+  "audited_at": "2026-10-07T03:01:22.833649Z",
+  "repository_head": "085ac14916263210f1a65b3ee73de1e164469156",
+  "historical_inventory": [
+    {
+      "blob": "47f88ec57656cfe3fc7a391e4cfffa2f873366f7",
+      "path": "benchmarks/development-v02.json"
+    },
+    {
+      "blob": "301d6fe134508329f5328a0b947d44d402df3408",
+      "path": "benchmarks/development.json"
+    },
+    {
+      "blob": "84b2dae2e8994a41923422e7ef5aeff5aa0d0344",
+      "path": "benchmarks/holdout-v03.json"
+    },
+    {
+      "blob": "2aa752959c15b55565bba4fa176a0577226964f4",
+      "path": "benchmarks/holdout.json"
+    },
+    {
+      "blob": "40dcb1b546a5f3f95972dae2cde06f8f073e2d8e",
+      "path": "benchmarks/manifest.json"
+    },
+    {
+      "blob": "d176655eaf5a74bda51ace4223fec0e3c52214a1",
+      "path": "benchmarks/oracle-migration-v02.json"
+    },
+    {
+      "blob": "7255ff6e55415352b032abf788f572fa4649702a",
+      "path": "benchmarks/pert-vectors.json"
+    },
+    {
+      "blob": "69ffb0c6233a6a100625fa964890d93af2be875d",
+      "path": "benchmarks/profit-vectors.json"
+    },
+    {
+      "blob": "3394bac78dcd80a1708c712921da4fa93ecb1453",
+      "path": "benchmarks/raw-model-v03.json"
+    },
+    {
+      "blob": "a4c498fd0e600609d81c16c732296b163c1ec0f9",
+      "path": "benchmarks/raw-model.json"
+    },
+    {
+      "blob": "169ca0f59133dd9b75722398886e7dedb769e378",
+      "path": "benchmarks/results-v03.json"
+    },
+    {
+      "blob": "c61eaca7c39fa4cd0f7c64975db3067a5272173d",
+      "path": "runtime/diagnosis/benchmark-repair-v02.json"
+    },
+    {
+      "blob": "023c96b91ba17f22cbbe7aa797fbe298b5bebc0c",
+      "path": "runtime/experiments/holdout-v02-failed.json"
+    },
+    {
+      "blob": "292ca9b6e7914ee294813740eafef7de87a69892",
+      "path": "runtime/receipts/benchmark-cases-v01.json"
+    },
+    {
+      "blob": "91ad9da8c0946e7040db6c70308faa548e0dafc2",
+      "path": "runtime/receipts/benchmark-harness-v01.json"
+    },
+    {
+      "blob": "aed3843f208f5e51366e2e24771801ec7ddff7ac",
+      "path": "runtime/receipts/holdout-v01.json"
+    },
+    {
+      "blob": "f33ca65a47b9fd4f15deee43103857c22362f45d",
+      "path": "runtime/receipts/holdout-v03.json"
+    },
+    {
+      "blob": "1b3cd0817c491ca5644749117cafc14a6f2034a3",
+      "path": "runtime/sealed/holdout-v02.json"
+    },
+    {
+      "blob": "8370556fc625c0b83d2688c7b0f7515afbc1493f",
+      "path": "runtime/sealed/holdout-v03.json"
+    },
+    {
+      "blob": "84ac6e2c011e165119a0063bf49b65798543d4e6",
+      "path": "runtime/validation/benchmark-v03-audit.json"
+    },
+    {
+      "blob": "9b2c15d25939165318924472e5bfbac882f10252",
+      "path": "specs/benchmark-case-provenance.md"
+    },
+    {
+      "blob": "4b4d3ddf360e88947a11a269db0cec9a09b987b8",
+      "path": "specs/benchmark-harness.md"
+    },
+    {
+      "blob": "2fc0c1be8261d5ab93fc9de6a87b9464060d799a",
+      "path": "specs/holdout-protocol-v03.md"
+    },
+    {
+      "blob": "50f82901330793d7b3887a12570ee2d178ab7170",
+      "path": "specs/holdout-protocol.md"
+    }
+  ],
+  "objects_scanned": 37,
+  "method": "All reachable Git refs and historical benchmark/holdout/training/calibration/dataset/fixture blobs; local persisted prepared proposals when accessible; exact URLs/project IDs/normalized text and majority 8-gram overlap.",
+  "scope_limit": "AI-17 repository and available local persistence. Foundation-model pretraining and undisclosed external datasets cannot be audited. No external training/calibration store is configured in this repository.",
+  "used_for_tuning_or_calibration": false,
+  "checks": [
+    {
+      "id": "e2c5b183b4",
+      "source_project_id": "40155736",
+      "exact_url_id_text_or_majority_8gram_matches": [],
+      "max_8gram_overlap": 0,
+      "novel_in_audited_ai17_corpus": true
+    },
+    {
+      "id": "f318b65f07",
+      "source_project_id": "40477838",
+      "exact_url_id_text_or_majority_8gram_matches": [],
+      "max_8gram_overlap": 0,
+      "novel_in_audited_ai17_corpus": true
+    },
+    {
+      "id": "37e1cbff10",
+      "source_project_id": "40421463",
+      "exact_url_id_text_or_majority_8gram_matches": [],
+      "max_8gram_overlap": 0,
+      "novel_in_audited_ai17_corpus": true
+    },
+    {
+      "id": "a1e857fbc6",
+      "source_project_id": "40131114",
+      "exact_url_id_text_or_majority_8gram_matches": [],
+      "max_8gram_overlap": 0,
+      "novel_in_audited_ai17_corpus": true
+    },
+    {
+      "id": "cf0a763171",
+      "source_project_id": "39955657",
+      "exact_url_id_text_or_majority_8gram_matches": [],
+      "max_8gram_overlap": 0,
+      "novel_in_audited_ai17_corpus": true
+    },
+    {
+      "id": "d493269e4f",
+      "source_project_id": "40280737",
+      "exact_url_id_text_or_majority_8gram_matches": [],
+      "max_8gram_overlap": 0,
+      "novel_in_audited_ai17_corpus": true
+    },
+    {
+      "id": "b9232668a0",
+      "source_project_id": "39663677",
+      "exact_url_id_text_or_majority_8gram_matches": [],
+      "max_8gram_overlap": 0,
+      "novel_in_audited_ai17_corpus": true
+    },
+    {
+      "id": "28c362b15d",
+      "source_project_id": "40733859",
+      "exact_url_id_text_or_majority_8gram_matches": [],
+      "max_8gram_overlap": 0,
+      "novel_in_audited_ai17_corpus": true
+    },
+    {
+      "id": "d86d4bfbaf",
+      "source_project_id": "40742817",
+      "exact_url_id_text_or_majority_8gram_matches": [],
+      "max_8gram_overlap": 0,
+      "novel_in_audited_ai17_corpus": true
+    },
+    {
+      "id": "bf497318e4",
+      "source_project_id": "40491619",
+      "exact_url_id_text_or_majority_8gram_matches": [],
+      "max_8gram_overlap": 0,
+      "novel_in_audited_ai17_corpus": true
+    },
+    {
+      "id": "87e6bbaff9",
+      "source_project_id": "40464013",
+      "exact_url_id_text_or_majority_8gram_matches": [],
+      "max_8gram_overlap": 0,
+      "novel_in_audited_ai17_corpus": true
+    },
+    {
+      "id": "40e5f1d651",
+      "source_project_id": "40640125",
+      "exact_url_id_text_or_majority_8gram_matches": [],
+      "max_8gram_overlap": 0,
+      "novel_in_audited_ai17_corpus": true
+    },
+    {
+      "id": "aad120d9e7",
+      "source_project_id": "40124954",
+      "exact_url_id_text_or_majority_8gram_matches": [],
+      "max_8gram_overlap": 0,
+      "novel_in_audited_ai17_corpus": true
+    },
+    {
+      "id": "91065deb7b",
+      "source_project_id": "27787523",
+      "exact_url_id_text_or_majority_8gram_matches": [],
+      "max_8gram_overlap": 0,
+      "novel_in_audited_ai17_corpus": true
+    },
+    {
+      "id": "55ca464706",
+      "source_project_id": "40130968",
+      "exact_url_id_text_or_majority_8gram_matches": [],
+      "max_8gram_overlap": 0,
+      "novel_in_audited_ai17_corpus": true
+    },
+    {
+      "id": "a637ad2c79",
+      "source_project_id": "39571943",
+      "exact_url_id_text_or_majority_8gram_matches": [],
+      "max_8gram_overlap": 0,
+      "novel_in_audited_ai17_corpus": true
+    },
+    {
+      "id": "38417b2761",
+      "source_project_id": "40298272",
+      "exact_url_id_text_or_majority_8gram_matches": [],
+      "max_8gram_overlap": 0,
+      "novel_in_audited_ai17_corpus": true
+    },
+    {
+      "id": "6a3f84f043",
+      "source_project_id": "36909769",
+      "exact_url_id_text_or_majority_8gram_matches": [],
+      "max_8gram_overlap": 0,
+      "novel_in_audited_ai17_corpus": true
+    },
+    {
+      "id": "71e21ae89d",
+      "source_project_id": "40591730",
+      "exact_url_id_text_or_majority_8gram_matches": [],
+      "max_8gram_overlap": 0,
+      "novel_in_audited_ai17_corpus": true
+    },
+    {
+      "id": "f753d4c79e",
+      "source_project_id": "40665959",
+      "exact_url_id_text_or_majority_8gram_matches": [],
+      "max_8gram_overlap": 0,
+      "novel_in_audited_ai17_corpus": true
+    }
+  ]
+}

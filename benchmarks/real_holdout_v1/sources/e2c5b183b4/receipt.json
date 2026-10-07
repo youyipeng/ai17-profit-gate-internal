@@ -1,0 +1,19 @@
+{
+  "url": "https://www.freelancer.com/projects/automation/whatsapp-automation-specialist",
+  "final_url": "https://www.freelancer.com/projects/automation/whatsapp-automation-specialist",
+  "retrieved_at": "2026-10-07T02:57:43.365248Z",
+  "status": 200,
+  "sha256": "ab4fec7728c380c0b75bd84d13a2386d1a4fcd051950757911622c1f0cfe2bb8",
+  "id": "e2c5b183b4",
+  "order": 0,
+  "project_id": "40155736",
+  "title": "WhatsApp Automation Specialist",
+  "source_type": "public_client_job_brief",
+  "original_excerpt": "I'm seeking an expert to automate tasks on WhatsApp via a desktop application. The automation should be fully functional with no user interaction required. Key",
+  "brief_sha256": "d0a6dd7a962b9aa58702b305f06d1800e79ee60609fc2f6c69ab61b425cfd3e0",
+  "artifact": "sources/e2c5b183b4/brief.txt",
+  "page_artifact": "sources/e2c5b183b4/page.html",
+  "extraction_artifact": "sources/e2c5b183b4/client-source.json",
+  "client_text_only": true,
+  "used_for_tuning_or_calibration": false
+}

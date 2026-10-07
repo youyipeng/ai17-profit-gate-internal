@@ -1,0 +1,19 @@
+{
+  "url": "https://www.freelancer.com/projects/ai-chatbot-development/automated-support-for-php-site",
+  "final_url": "https://www.freelancer.com/projects/ai-chatbot-development/automated-support-for-php-site",
+  "retrieved_at": "2026-10-07T02:58:09.221145Z",
+  "status": 200,
+  "sha256": "2bbf2f6b144d3f1f34b2afe06704eb08245ea515a69957597fe0d74357e6f077",
+  "id": "f753d4c79e",
+  "order": 19,
+  "project_id": "40665959",
+  "title": "Automated AI Support for PHP Site",
+  "source_type": "public_client_job_brief",
+  "original_excerpt": "My PHP-based site needs an AI layer that can step in as the first line of customer support. The goal is for the chatbot to",
+  "brief_sha256": "cc9684805e8b7a02b20ec7b6222101ebc4ce89a2326a30a6e8d460b38a3c3281",
+  "artifact": "sources/f753d4c79e/brief.txt",
+  "page_artifact": "sources/f753d4c79e/page.html",
+  "extraction_artifact": "sources/f753d4c79e/client-source.json",
+  "client_text_only": true,
+  "used_for_tuning_or_calibration": false
+}

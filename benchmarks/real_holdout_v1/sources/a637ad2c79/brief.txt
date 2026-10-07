@@ -1,0 +1,20 @@
+I need a robust practice management software for our telehealth services. This platform must ensure HIPAA compliance and incorporate the following critical features:
+
+- AI Scribe and AI Billing
+- E-Prescriptions Capability
+- Video Communication with PTZ (Pan-Tilt-Zoom) Capability
+
+Essential Requirements:
+- Multi-user access
+- Ability to handle multiple practice sites, specialties, and physicians
+- Available on both iOS and web-based platforms
+
+Ideal Skills and Experience:
+- Proven experience in developing HIPAA-compliant healthcare software
+- Strong background in AI integration for billing and transcription services
+- Expertise in telehealth video technology with PTZ functionality
+- Ability to manage complex multi-user and multi-site environments
+
+This product should be owned by me, including the license and source code. 
+
+Please include examples of similar projects completed in your bid. Thank you!

@@ -1,0 +1,19 @@
+{
+  "url": "https://www.freelancer.com/projects/api-developmet/meta-whatsapp-api-expert-needed",
+  "final_url": "https://www.freelancer.com/projects/api-developmet/meta-whatsapp-api-expert-needed",
+  "retrieved_at": "2026-10-07T02:57:43.635169Z",
+  "status": 200,
+  "sha256": "16730fdcfdca0b84adccb440d019025cd84e0101d381f7286d561ef02a07463f",
+  "id": "f318b65f07",
+  "order": 1,
+  "project_id": "40477838",
+  "title": "Meta & WhatsApp API Expert Needed",
+  "source_type": "public_client_job_brief",
+  "original_excerpt": "Work includes: Meta Business Manager setup & security WhatsApp Business API setup Phone number onboarding Domain verification CRM integration WhatsApp automation Lead management system Ad",
+  "brief_sha256": "4e0f341a343f3a2bb61d68601a78d5e5520093519748eb0bac8efb9f598a027c",
+  "artifact": "sources/f318b65f07/brief.txt",
+  "page_artifact": "sources/f318b65f07/page.html",
+  "extraction_artifact": "sources/f318b65f07/client-source.json",
+  "client_text_only": true,
+  "used_for_tuning_or_calibration": false
+}

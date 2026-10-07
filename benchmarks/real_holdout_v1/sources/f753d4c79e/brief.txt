@@ -1,0 +1,11 @@
+My PHP-based site needs an AI layer that can step in as the first line of customer support. The goal is for the chatbot to recognise routine questions, search our existing FAQ/knowledge base, and deliver a clear, formally-worded reply without any human involvement. Whenever the issue goes beyond its scope, it must hand the conversation to a live agent through the hand-off endpoint we already use for Zendesk.
+
+Key points you will tackle include flowing the OpenAI (or comparable) API into our current PHP 8 and MySQL stack, mapping intents to the FAQ entries I will supply, and keeping full conversation logs so my team can refine prompts later. The bot’s tone must stay formal at all times, with templated greetings and closings I will provide.
+
+Deliverables  
+• PHP classes and front-end snippet that embed the chat widget and connect to the chosen LLM API  
+• JSON or SQL seed file linking intents to answers, ready for rapid re-training  
+• Fail-safe that detects a confidence drop or a “no match” state and triggers the existing Zendesk transfer hook  
+• Brief hand-over document covering install steps, environment variables, and how to add new FAQ pairs
+
+Acceptance criteria: in staging, the bot correctly answers at least 80 % of the supplied FAQ set and passes five scripted “escalation” tests by routing them to a human agent.

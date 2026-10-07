@@ -1,0 +1,19 @@
+{
+  "url": "https://www.freelancer.com/projects/openai/senior-automation-engineer-make-com",
+  "final_url": "https://www.freelancer.com/projects/openai/senior-automation-engineer-make-com",
+  "retrieved_at": "2026-10-07T02:58:09.474165Z",
+  "status": 200,
+  "sha256": "15c2ea76aa50ad3e39f43a4844e588b588a6684a49978eb7a1940f2618111bff",
+  "id": "71e21ae89d",
+  "order": 18,
+  "project_id": "40591730",
+  "title": "Senior AI Automation Engineer (Make.com / n8n / OpenAI) | Ongoing White-Label Work",
+  "source_type": "public_client_job_brief",
+  "original_excerpt": "We're looking for a Senior AI Automation Engineer to join our white-label agency on an ongoing basis. We build AI lead response systems for service",
+  "brief_sha256": "bc31254b35ae49d3f9d81486d63da204008c737b6da616cf70b35204f8696cf6",
+  "artifact": "sources/71e21ae89d/brief.txt",
+  "page_artifact": "sources/71e21ae89d/page.html",
+  "extraction_artifact": "sources/71e21ae89d/client-source.json",
+  "client_text_only": true,
+  "used_for_tuning_or_calibration": false
+}

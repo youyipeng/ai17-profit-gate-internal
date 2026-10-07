@@ -1,0 +1,107 @@
+Webhook エンドポイントで Stripe イベントを受信する | Stripe ドキュメント 
+ コンテンツにスキップ Send events directly to your application アカウント作成 / サインイン Stripe ドキュメントのロゴ 検索 / AI に質問 アカウントを作成 サインイン 導入方法 決済管理 売上管理 リスク データ 資金管理 ステーブルコイン 埋込型金融 開発者向けリソース More API & SDK ヘルプ 概要 バージョン管理 変更ログ 構築済みのシステムをアップグレード API バージョン管理の仕組み Essentials SDK API イベント 概要 How events work Set up events Send events directly to your application Manage webhook endpoints Webhook のバージョン管理 シンイベントに移行する テスト Stripe CLI ツール Stripe ダッシュボード Stripe プロジェクト プロビジョニング ワークベンチ 開発者ダッシュボード Visual Studio Code をご利用の場合 Terraform Stripe Discord サーバー 機能 ワークフロー バッチジョブ Stripe 稼働状況のお知らせ ファイルのアップロード AI ツール エージェントプラグイン モデルコンテキストプロトコル エージェントスキル Stripe Directory Stripe を拡張する 概要 Stripe Appsを構築する Stripe アプリを使用する 拡張機能を構築 カスタムオブジェクト セキュリティとプライバシー セキュリティ アクティビティログ Stripebot ウェブクローラー プライバシー パートナー Partner Ecosystem パートナー認定 日本 日本語 ホーム / 開発者向けリソース / イベント メモ このページはまだ日本語ではご利用いただけません。より多くの言語で文書が閲覧できるように現在取り組んでいます。準備が整い次第、翻訳版を提供いたしますので、もう少しお待ちください。 Webhook エンドポイントで Stripe イベントを受信する Webhook エンドポイントで Stripe からのイベントをリッスンすることで、導入で自動的にリアクションをトリガーできます。 ページについて質問 LLM 用にコピー マークダウンで表示 ツールをインストール You can create an HTTPS webhook endpoint to receive events. After you register a webhook endpoint, Stripe pushes real-time data to it when events happen in your Stripe account. Stripe uses HTTPS to send webhook events to your app as a JSON payload that includes event information. Webhook イベントを受信すると、顧客の銀行が決済を確認したとき、顧客が不審請求の申し立てを行ったとき、または継続支払いが成功したときなど、非同期イベントに応答できます。 イベントを Amazon EventBridge または Azure Event Grid に直接送信することにより、AWS または Azure のインフラストラクチャで Stripe イベントを使用することもできます。 以下の手順に従い、アプリで Webhook イベントの受信を始めます。1 つのエンドポイントを登録して作成し、同時に複数の異なるイベントタイプを処理することも、特定のイベント用に個々のエンドポイントを設定することもできます。 エンドポイントの設定 Use EventDestinations or the Webhooks tab in Workbench to create and register your webhook endpoint with an accessible URL so Stripe knows where to deliver events. You can register up to 16 event destinations with Stripe. Registered webhook endpoints must be publicly accessible HTTPS URLs. ローカルホストサーバーがあり、一般公開されている HTTPS URL がない場合は、 ngrok などのトンネリングツールを使用して、テスト用の一時的な公開 HTTPS URL を生成できます。 あるいは、一般公開されているアクセス可能な HTTPS URL を登録する前に、 Stripe CLI を使用してローカル環境でテストする ことができます。 Webhook の URL 形式 Webhook エンドポイントを登録するための URL 形式は、次のとおりです。 https://<your-website>/<your-webhook-endpoint>
+ For example, if your domain is https://example . com and the route to your webhook endpoint is /webhook-handler , specify https://example . com/webhook-handler as the endpoint URL. Webhook エンドポイントのイベント送信先を作成する ダッシュボード API ダッシュボードで新しい Webhook エンドポイントを作成するには、以下のようにします。 ワークベンチの Webhook タブを開きます。 イベント送信先を作成 をクリックします。 アカウント を選択して、自社のアカウントからのイベントを受信します。 Choose the payload format: Thin (recommended) or Snapshot . For snapshot destinations, also select the API version. Select the event types you want to receive. See the thin event catalog or the snapshot event catalog for available types. 続行 を選択して、送信先のタイプとして Webhook エンドポイント を選択します。 続行 をクリックして、Webhook の エンドポイント URL とオプションの説明を指定します。 Webhook の設定ページに、 whsec _ で始まる署名シークレットが表示されます。 シークレットを表示 をクリックし、その値をコピーして、 ハンドラーを作成する 際に使用します。 メモ ワークベンチ により、既存の 開発者ダッシュボード が置き換えられます。引き続き開発者ダッシュボードで 新しい Webhook エンドポイントを作成する ことも可能ですが、ワークベンチの使用をお勧めします。 登録済み URL を使用しないローカルテスト 登録済みで一般公開されている HTTPS URL がない場合は、Stripe CLI を使用して ローカルの Webhook エンドポイントにイベントを転送する ことで、Webhook をローカルでテストできます。 Stripe CLI をまだインストールしていない場合は、マシンに インストール します。 Stripe アカウントにログインし、コマンドラインで stripe login を実行して CLI を設定します。 イベントのスコープとタイプに応じて、 stripe listen を実行し、ローカルホストがシミュレートされたイベントを受信できるようにします。 スナップショットイベントの転送 シンイベントの転送 Use the following command to forward snapshot events from your account to your local listener. Command Line stripe listen --forward-to localhost:4242/webhook このコマンドは、ポート 4242 にローカルホストのウェブサイトと POST /webhook エンドポイントがあることを前提としています。これは ハンドラーを作成する 際に設定できます。 stripe listen コマンドは {{WEBHOOK _ SIGNING _ SECRET}} を出力します。この値をコピーして、 ハンドラーを作成する 際に使用します。 Ready! Your webhook signing secret is '{{WEBHOOK_SIGNING_SECRET}}' (^C to quit)
+ メモ --forward-to 引数を stripe listen で使用するには、ターミナルで Stripe CLI を使用してコマンドを実行する必要があります。 ワークベンチのシェル は --forward-to 引数をサポートしていないため、このコマンドをシェルで実行することはできません。 ハンドラを作成する POST メソッドを使用して、Webhook リクエストの受け付けが可能な HTTP または HTTPS エンドポイント関数を設定します。ローカルマシンでエンドポイント関数を開発中の場合、HTTP を使用できます。公開アクセスが可能になったら、Webhook エンドポイント関数は HTTPS を使用する必要があります。 Stripe API リファレンスを使用して、Webhook ハンドラーで処理する必要のある シンイベントオブジェクト または スナップショットイベントオブジェクト を特定します。 エンドポイント関数を設定し、以下を行うようにします。 イベント情報が含まれる JSON ペイロードを使用した POST リクエストを処理します。 JSON ペイロード、 Stripe-Signature ヘッダー、前のステップの whsec _ Webhook 署名シークレットを使用して、Webhook リクエストが Stripe によって生成されたことを確認します。確認に失敗すると、エラーが表示されます。 タイムアウトを引き起こす可能性のある複雑なロジックが実行される前に、成功のステータスコード ( 2xx ) を素早く返します。たとえば、会計システムで顧客の請求書を支払い済みとして更新する前に、 200 のレスポンスを返してください。 生のリクエストボディは操作しないでください Stripe で署名の検証を実行するには、未加工のリクエスト本文が必要です。フレームワークを使用している場合は、元の本文に手が加えられないようにする必要があります。 未加工のリクエスト本文に何らかの変更が行われた場合、検証は失敗します。 Learn how to troubleshoot signature verification errors . エンドポイントの例 This code snippet is a webhook function configured to receive events through a webhook event destination, handle the specified events, and return a successful 2xx response. For most integrations, use the thin event handler for new integrations. Use the snapshot event handler if a third-party tool requires the complete Event object payload or you need previous _ attributes without an additional API call. スナップショットイベントハンドラ Thin イベントハンドラー (Clover+) スナップショットイベントハンドラを作成するときは、イベントの data . object フィールドにアクセスして、イベント発生時の API オブジェクト定義をロジックに使用します。また、Stripe API から API リソースを取得して、最新のオブジェクト定義にアクセスすることもできます。 言語を選択 Ruby Python PHP Java Node.js Go .NET No results require 'json' 
+ require 'stripe' 
+client = Stripe : : StripeClient . new ( ENV . fetch ( 'STRIPE_API_KEY' ) ) 
+ # Replace this endpoint secret with your unique endpoint secret key 
+ # If you're testing with the CLI, run 'stripe listen' to find the secret key 
+ # If you defined your endpoint using the API or the Dashboard, check your webhook settings for your endpoint secret: https://dashboard.stripe.com/webhooks 
+endpoint_secret = 'whsec_...' ; 
+ # Using Sinatra 
+post '/webhook' do 
+ payload = request . body . read
+ event = nil 
+ begin 
+ event = Stripe : : Event . construct_from ( 
+ JSON . parse ( payload , symbolize_names : true ) 
+ ) 
+ rescue JSON : : ParserError = > e
+ # Invalid payload 
+ status 400 
+ return 
+ end 
+ # Check that you have configured webhook signing 
+ if endpoint_secret
+ # Retrieve the event by verifying the signature using the raw body and the endpoint secret 
+ signature = request . env [ 'HTTP_STRIPE_SIGNATURE' ] ; 
+ begin 
+ event = Stripe : : Webhook . construct_event ( 
+ payload , signature , endpoint_secret
+ ) 
+ rescue Stripe : : SignatureVerificationError = > e
+ puts "⚠️ Webhook signature verification failed. #{ e . message } " 
+ status 400 
+ end 
+ end 
+ # Handle the event 
+ case event . type
+ when 'payment_intent.succeeded' 
+ payment_intent = event . data . object # contains a Stripe::PaymentIntent 
+ # Then define and call a method to handle the successful payment intent. 
+ # handle_payment_intent_succeeded(payment_intent) 
+ when 'payment_method.attached' 
+ payment_method = event . data . object # contains a Stripe::PaymentMethod 
+ # Then define and call a method to handle the successful attachment of a PaymentMethod. 
+ # handle_payment_method_attached(payment_method) 
+ # ... handle other event types 
+ else 
+ puts "Unhandled event type: #{ event . type } " 
+ end 
+ status 200 
+ end ハンドラをテストする Webhook エンドポイント機能を本番環境で有効化する前に、サンドボックスでイベントをトリガーするか、 Stripe CLI を使用してテストイベントを送信し、アプリケーションの連携をテストすることをお勧めします。 テストイベントをトリガーする テストイベントを送信するには、Stripe ダッシュボードでオブジェクトを手動で作成し、イベントの送信先が登録されているイベントタイプをトリガーします。 Stripe for VS Code を使用してイベントをトリガーする方法をご確認ください。 スナップショットイベントをトリガーする シンイベントのトリガー Stripe Shell または Stripe CLI で次のコマンドを使用できます。この例では、 payment _ intent . succeeded イベントがトリガーされます。 Command Line stripe trigger payment_intent.succeeded 
+Running fixture for: payment_intent
+Trigger succeeded ! Check dashboard for event details. オプション Connect 用のイベント送信先の作成 オプション 組織用のイベント送信先の作成 Webhook 連携のデバッグ Webhook エンドポイントにイベントを送信する際に、以下のような複数のタイプの問題が発生することがあります。 Stripe が Webhook エンドポイントにイベントを送信できない可能性がある Webhook エンドポイントで SSL の問題が発生している可能性がある ネットワーク接続が断続的である Webhook エンドポイントが、受信する予定のイベントを受信していない イベント配信を表示する イベント配信を表示するには、 ワークベンチ を開き、 Webhook で Webhook エンドポイントを選択してから、 イベント配信 タブを選択します。 イベント配信 タブには、イベントのリストと、イベントが 配信済み 、 保留中 、 失敗 のいずれであるかが表示されます。イベントをクリックすると、配信試行の HTTP ステータスコードや、保留中の今後の配信時刻などのメタデータを確認できます。 Stripe CLI を使用して、ターミナルで直接 イベントをリッスンする こともできます。 HTTP ステータスコードを修正する イベントにステータスコード 200 が表示されている場合は、Webhook エンドポイントへの送信が成功したことを示しています。 200 以外のステータスコードを受信する場合もあります。次の表で、一般的な HTTP ステータスコードと推奨される解決方法の一覧をご覧ください。 保留中の Webhook ステータス 説明 修正 (接続不可) ERR 宛先サーバーへの接続を確立できません。 ホストドメインがインターネットで一般に公開されアクセス可能であることを確認します。 ( 302 ) ERR (またはその他の 3xx ステータス) 宛先サーバーがリクエストを別の店舗にリダイレクトしようとしました。Webhook リクエストへのリダイレクト応答は失敗と見なされます。 Webhook エンドポイントの送信先を、リダイレクトによって解決される URL に設定します。 ( 400 ) ERR (またはその他の 4xx ステータス) 宛先サーバーがリクエストを処理できないか、処理を拒否しています。これは、サーバーがエラーを検出した場合 ( 400 )、宛先 URL にアクセス制限が設定されている場合 ( 401 、 403 、 405 )、または宛先 URL が存在しない場合 ( 404 ) に発生することがあります。 エンドポイントがインターネットに公開でアクセスでき、POST HTTP メソッドを受け付けていることを確認してください。 ( 500 ) ERR (またはその他の 5xx ステータス) リクエストの処理中に、宛先サーバーでエラーが発生しました。 アプリケーションのログを確認して、 500 エラーが返されている理由を調べます。 (TLS エラー) ERR 送信先サーバーへの安全な接続を確立できませんでした。通常、送信先サーバーの証明書チェーン内の SSL/TLS 証明書または中間証明書に問題があると、これらのエラーが発生します。Stripe には TLS バージョン v1 . 2 以降が必要です。 SSL サーバーテスト を実行して、このエラーの原因となった可能性がある問題を見つけます。 (タイムアウト) ERR 宛先サーバーで Webhook リクエストに応答するのに時間がかかりすぎました。 Webhook 処理コードで複雑なロジックを延期して、成功を示すレスポンスを即時に返すようにしてください。 イベント送信の動作 このセクションは、Stripe が Webhook エンドポイントにイベントを送信する際に想定されるさまざまな動作を理解するのに役立ちます。 自動での再試行 本番環境では、Stripe は指数バックオフを使用して最長 3 日間、送信先へのイベントの配信を試行します。イベント送信先の イベントの配信 タブで、該当がある場合、次回の再試行のタイミングを確認します。Stripe はサンドボックスで作成されたイベントの配信を数時間のうちに 3 回再試行します。Stripe が再試行するときに、送信先が無効化または削除されていた場合、そのイベントの以降の再試行は行われません。ただし、Stripe が再試行できるようになる前にイベントの送信先を無効にして、再び有効にした場合は、以降の再試行が引き続き行われます。 手動での再試行 イベントを手動で再試行するには、2 つの方法があります。 Stripe ダッシュボードで、特定のイベントを確認しているときに 再送する をクリックします。これは、イベント作成後最大 15 日間機能します。 Stripe CLI を使用して stripe events resend <event _ id> --webhook-endpoint=<endpoint _ id> コマンドを実行します。これは、イベント作成後最大 30 日間機能します。 Manually resending an event that failed to reach a webhook endpoint doesn’t cancel Stripe’s automatic retry behavior , even if it results in a 2xx status code. Learn how to process undelivered webhook events to stop future retries. イベントの順序付け Stripe は、イベントが生成された順序で配信されることを保証しません。たとえば、サブスクリプションを作成することで、次のイベントが生成されるとします。 customer . subscription . created invoice . created invoice . paid charge . created (支払いが付随する場合) イベントの宛先が、特定の順序でのイベントの受信に依存しないようにしてください。スナップショットイベントは created を秒単位で記録するため、異なるイベントが同じタイムスタンプを共有することがあります。イベントの順序や、イベントをすでに処理したかどうかを判断するために created を使用しないでください。代わりに イベント ID を追跡して、重複した配信を特定します。API を使用して、不足しているオブジェクトを取得することもできます。たとえば、このイベントを最初に受信した場合、 invoice . paid の情報を使用して、invoice、charge、subscription オブジェクトを取得できます。 API のバージョン管理 イベント発生時のアカウント設定の API バージョンによって API バージョンが決まり、さらに送信先に送られる Event (イベント) の構造が決まります。たとえば、アカウントで 2015-02-16 など、以前の API バージョンが設定されている場合、 バージョン管理 を使用して特定のリクエストの API バージョンを変更しても、生成され送信先に送られる Event (イベント) オブジェクトは、2015-02-16 の API バージョンに基づくものになります。 Event (イベント) オブジェクトは、作成後に変更することはできません。たとえば、支払いを更新しても、元の支払いイベントは変更されません。そのため、アカウントの API バージョンを後から更新しても、既存の Event (イベント) オブジェクトがさかのぼって変更されることはありません。新しい API バージョンを使用して /v1/events を呼び出すことで以前の Event (イベント) を取得しても、受信したイベントの構造には影響しません。テストイベントの送信先は、デフォルトの API バージョンか、最新の API バージョンのいずれかに設定できます。送信先に送られる Event (イベント) は、イベントの送信先で指定されているバージョンに従って構造化されます。 Webhook 使用のベストプラクティス これらのベストプラクティスを見直し、Webhook エンドポイントがセキュリティで保護され、システムで適切に機能することを確認してください。 重複するイベントを処理する Webhook エンドポイントは、同じイベントを複数回受信する可能性があります。処理した イベント ID をログに記録し、すでにログに記録したイベントを処理しないようにすることで、重複するイベントの受信に対処することができます。 場合によっては、2 つの Event オブジェクトが個別に生成・送信されます。これらの重複を識別するには、 data . object のオブジェクト ID と event . type を使用します。 構築済みのシステムに必要なイベントタイプのみをリッスンする Webhook エンドポイントは、お客様の実装で必要なイベントのタイプのみを受信するように設定します。その他のイベント (またはすべてのイベント) をリッスンすると、お客様のサーバーに過度の負荷がかかるため、お勧めしません。 ダッシュボードまたは API で、Webhook エンドポイントが受信する イベントを変更 できます。 イベントを非同期で処理する 非同期キューで受信したイベントを処理するようにハンドラを設定します。非同期でイベントを処理することを選択した場合は、拡張性の問題が発生する可能性があります。Webhook の配信が急増すると (たとえば、すべてのサブスクリプションが更新される月初など)、エンドポイントホストが対処不可能になる場合があります。 非同期キューを使用することで、同時に発生するイベントをシステムが対応できる速度で処理できるようになります。 Webhook ルートを CSRF 保護から除外する Rails、Django、その他のウェブフレームワークを使用している場合、貴社のサイトでは、すべての POST リクエストに 「CSRF トークン」が含まれていることを自動的に確認している可能性があります。これは、貴社とそのユーザーを クロスサイトリクエストフォージェリ の試行から保護するための重要なセキュリティ機能です。ただし、このセキュリティ対策は貴社サイトにおける正当なイベントの処理を妨げる可能性があります。この場合は、Webhook ルートを CSRF 保護から除外しなければならない可能性があります。 言語を選択 Rails Django No results class StripeController < ApplicationController 
+ # If your controller accepts requests other than Stripe webhooks, 
+ # you'll probably want to use `protect_from_forgery` to add CSRF 
+ # protection for your application. But don't forget to exempt 
+ # your webhook route! 
+ protect_from_forgery except : :webhook 
+ def webhook 
+ # Process webhook data in `params` 
+ end 
+ end HTTPS サーバーでイベントを受信する Webhook エンドポイント (本番環境で必要) に HTTPS URL を使用する場合、Stripe は Webhook データを送信する前に、お客様のサーバーへの接続が安全であることを確認します。これを機能させるには、お客様のサーバーが、有効なサーバー証明書で HTTPS をサポートするように正しく設定されている必要があります。Stripe の Webhook は、 TLS バージョン v1.2 および v1.3 のみサポートしています。 エンドポイントの署名シークレットを定期的に取り消す イベントが Stripe から送信されたことを確認する際に使用されるシークレットは、ワークベンチの Webhook タブで変更できます。シークレットを安全に保つために、定期的に、あるいは漏洩が疑われる場合に、取り消す (変更する) ことをお勧めします。 シークレットを取り消すには、以下を行います。 ワークベンチの Webhook タブで、取り消すシークレットの各エンドポイントをクリックします。 オーバーフローメニュー ( ) にアクセスし、 シークレットの更新 をクリックします。現在のシークレットキーをただちに有効期限切れにすることも、有効期限を最大 24 時間延長して、自社のサーバーの検証コードをご自身で更新する時間を確保することもできます。この間は、エンドポイントに対して複数のシークレットキーがアクティブになります。Stripe は、有効期限までシークレットキーごとに 1 つの署名を生成します。 イベントが Stripe から送信されたことを検証する 認証を行わないと、攻撃者が偽の webhook イベントをエンドポイントに送信して、注文の処理、アカウントアクセスの許可、レコードの変更などを不正に実行される可能性があります。Webhook イベントを処理する前に、必ず Stripe から発信されたイベントであることを確認してください。 次の両方の保護を使用します。 IP の許可リスト : Stripe は webhook イベントを特定の IP アドレス から送信します。サーバーやファイアウォールを設定して、これらのアドレスからのリクエストのみ受け入れるようにします。 Signature verification : Stripe signs every webhook event by including a signature in the Stripe-Signature header. Verify this signature using our official libraries or manually to confirm that the event wasn’t sent or modified by a third party. 次のセクションでは、Webhook の署名を検証する方法を説明します。 エンドポイントのシークレットを取得します。 署名を検証します。 エンドポイントのシークレットを取得する ワークベンチを使用して Webhook タブに移動し、すべてのエンドポイントを表示します。シークレットを取得するエンドポイントを選択し、 クリックして表示 をクリックします。 Stripe は、エンドポイントごとに一意のシークレットキーを生成します。 テスト API キーと本番 API キー の両方に同じエンドポイントを使用する場合、シークレットはそれぞれ異なります。さらに、複数のエンドポイントを使用する場合は、署名を検証するエンドポイントごとにシークレットを取得する必要があります。この設定後、Stripe はエンドポイントに送信する各 Webhook への署名を開始します。 署名の検証 公式ライブラリで検証 (推奨) 手動で検証 公式ライブラリで Webhook の署名を検証する 署名を検証するには、Stripe 公式ライブラリを使用することをお勧めします。イベントペイロード、 Stripe-Signature ヘッダー、エンドポイントのシークレットを指定して検証を実行します。検証に失敗するとエラーが返されます。 If you get a signature verification error, read our troubleshooting guide . 警告 Stripe で署名の検証を実行するには、未加工のリクエスト本文が必要です。フレームワークを使用している場合は、元の本文に手が加えられないようにする必要があります。 未加工のリクエスト本文に何らかの変更が行われた場合、検証は失敗します。 言語を選択 Ruby Python PHP Java Node.js Go .NET No results # Don't put any keys in code. See https://docs.stripe.com/keys-best-practices. 
+ # Find your keys at https://dashboard.stripe.com/apikeys. 
+client = Stripe : : StripeClient . new ( 'sk_test_09l3shTSTKHYCzzZZsiLl2vA' ) 
+ require 'stripe' 
+ require 'sinatra' 
+ # If you are testing your webhook locally with the Stripe CLI you 
+ # can find the endpoint's secret by running `stripe listen` 
+ # Otherwise, find your endpoint's secret in your webhook settings in 
+ # the Developer Dashboard 
+endpoint_secret = 'whsec_...' 
+ # Using the Sinatra framework 
+set :port , 4242 
+post '/my/webhook/url' do 
+ payload = request . body . read
+ sig_header = request . env [ 'HTTP_STRIPE_SIGNATURE' ] 
+ event = nil 
+ begin 
+ event = Stripe : : Webhook . construct_event ( 
+ payload , sig_header , endpoint_secret
+ ) 
+ rescue JSON : : ParserError = > e
+ # Invalid payload 
+ puts "Error parsing payload: #{ e . message } " 
+ status 400 
+ return 
+ rescue Stripe : : SignatureVerificationError = > e
+ # Invalid signature 
+ puts "Error verifying webhook signature: #{ e . message } " 
+ status 400 
+ return 
+ end 
+ # Handle the event 
+ case event . type
+ when 'payment_intent.succeeded' 
+ payment_intent = event . data . object # contains a Stripe::PaymentIntent 
+ puts 'PaymentIntent was successful!' 
+ when 'payment_method.attached' 
+ payment_method = event . data . object # contains a Stripe::PaymentMethod 
+ puts 'PaymentMethod was attached to a Customer!' 
+ # ... handle other event types 
+ else 
+ puts "Unhandled event type: #{ event . type } " 
+ end 
+ status 200 
+ end リプレイ攻撃を防止する リプレイ攻撃 とは、攻撃者が有効なペイロードとその署名を傍受し、それを再送信することを言います。そのような攻撃を低減するために、Stripe は Stripe-Signature ヘッダーにタイムスタンプを含めています。このタイムスタンプは署名されたペイロードの一部であるため、署名によっても検証され、攻撃者は署名を無効にしなければタイムスタンプを変更できません。署名が有効でもタイムスタンプが古すぎる場合は、アプリケーションにペイロードを拒否させることができます。 Stripe のライブラリには、タイムスタンプと現在時刻の間に 5 分のデフォルトの許容範囲があります。この許容範囲は、署名を検証する際に追加のパラメーターを指定することで変更できます。ネットワークタイムプロトコル ( NTP ) を使用して、サーバーのクロックが正確であり、Stripe のサーバーの時間と同期していることを確認します。 よくある間違い 許容値 0 は使用しないでください。許容値 0 を使用すると、最新性チェックが完全に無効になります。 Stripe は、イベントをエンドポイントに送信するたびにタイムスタンプと署名を生成します。Stripe がイベントを再試行する場合 (たとえば、その前にエンドポイントが 2xx 以外のステータスコードで応答した場合)、新しい配信試行に対して新しい署名とタイムスタンプを生成します。 2xx レスポンスを素早く返す エンドポイント は、タイムアウトを引き起こす可能性のある複雑なロジックが実行される前に、成功のステータスコード ( 2xx ) を素早く返す必要があります。たとえば、会計システムで顧客の請求書を支払い済みとして更新する前に、 200 のレスポンスを返してください。 参照情報 シンイベントタイプのリスト スナップショットイベントタイプの一覧 インタラクティブな Webhook エンドポイントビルダー このページはお役に立ちましたか。 はい いいえ お困りのことがございましたら 、 サポートにお問い合わせください 。 Discord で Stripe の開発者とチャットしてください。 変更ログ をご覧ください。 ご不明な点がございましたら、 お問い合わせください 。 LLM は llms.txt を参照してください。 Powered by Markdoc Code quickstart このページの内容

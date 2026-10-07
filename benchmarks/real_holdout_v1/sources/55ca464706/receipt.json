@@ -1,0 +1,19 @@
+{
+  "url": "https://www.freelancer.com/projects/ai-rpa-development/uipath-pilot-pmr-workflow-automation",
+  "final_url": "https://www.freelancer.com/projects/ai-rpa-development/uipath-pilot-pmr-workflow-automation",
+  "retrieved_at": "2026-10-07T02:58:01.892740Z",
+  "status": 200,
+  "sha256": "0b4c607f9d1dd02211853bef73a615d39f2ec9933c537623bd6def9b23fc8b1f",
+  "id": "55ca464706",
+  "order": 14,
+  "project_id": "40130968",
+  "title": "UiPath Pilot: PMR Workflow Automation",
+  "source_type": "public_client_job_brief",
+  "original_excerpt": "I am looking for a UiPath developer to train a bot to interact with a legacy Windows-based Pharmacy Management System (PMR). We have a pharmacy",
+  "brief_sha256": "7702b02f0fedfeb8dd3308890b5535649f363f024b31e54b109eec5cde46c6e4",
+  "artifact": "sources/55ca464706/brief.txt",
+  "page_artifact": "sources/55ca464706/page.html",
+  "extraction_artifact": "sources/55ca464706/client-source.json",
+  "client_text_only": true,
+  "used_for_tuning_or_calibration": false
+}

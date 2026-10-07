@@ -1,0 +1,19 @@
+{
+  "url": "https://www.freelancer.com/projects/ai-chatbot/automate-payments-lead-gen",
+  "final_url": "https://www.freelancer.com/projects/ai-chatbot/automate-payments-lead-gen",
+  "retrieved_at": "2026-10-07T02:57:56.832853Z",
+  "status": 200,
+  "sha256": "3be30b2c3db454109b064d2f200bb4a0d9eca919850487183ad7da6f00f36734",
+  "id": "bf497318e4",
+  "order": 9,
+  "project_id": "40491619",
+  "title": "Automate Payments & AI Lead Gen",
+  "source_type": "public_client_job_brief",
+  "original_excerpt": "I run a membership-based site and I’m ready to remove the manual work that still slows us down. The first priority is shifting all subscription",
+  "brief_sha256": "2cbe1b0228bde53e904c2198f6ce6dcf9a62f7bb57ad7073be7a98961eac9c01",
+  "artifact": "sources/bf497318e4/brief.txt",
+  "page_artifact": "sources/bf497318e4/page.html",
+  "extraction_artifact": "sources/bf497318e4/client-source.json",
+  "client_text_only": true,
+  "used_for_tuning_or_calibration": false
+}

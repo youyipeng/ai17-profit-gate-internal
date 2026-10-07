@@ -1,0 +1,19 @@
+{
+  "url": "https://www.freelancer.com/projects/ai-rpa-development/uipath-power-automated-flows",
+  "final_url": "https://www.freelancer.com/projects/ai-rpa-development/uipath-power-automated-flows",
+  "retrieved_at": "2026-10-07T02:58:01.772548Z",
+  "status": 200,
+  "sha256": "3e183b51b651236abbd957b15efbdfebe21e26cdfc41051c5bbc3a8228ffd79b",
+  "id": "91065deb7b",
+  "order": 13,
+  "project_id": "27787523",
+  "title": "Uipath / Power automated flows",
+  "source_type": "public_client_job_brief",
+  "original_excerpt": "Looking for an experienced Uipath , Power automate flows or other RPA developer for upcoming project including file handling and Legacy ui applications.",
+  "brief_sha256": "fed1e10de0a539e79d7570158c1fb3b7c7ebeabf2956bbd9cab1e2b11fa01de2",
+  "artifact": "sources/91065deb7b/brief.txt",
+  "page_artifact": "sources/91065deb7b/page.html",
+  "extraction_artifact": "sources/91065deb7b/client-source.json",
+  "client_text_only": true,
+  "used_for_tuning_or_calibration": false
+}

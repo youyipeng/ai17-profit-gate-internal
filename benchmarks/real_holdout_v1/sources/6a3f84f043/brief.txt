@@ -1,0 +1,2 @@
+We are looking for someone who can host and set up N8N on our Virtual server with HTTPs and PostgreSQL.  We need an overview of the installation steps. 
+The person should have excellent knowledge of N8N setup and installation as we need to add our own customer nodes.

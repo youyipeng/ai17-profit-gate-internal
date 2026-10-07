@@ -1,0 +1,26 @@
+We're looking for a Senior AI Automation Engineer to join our white-label agency on an ongoing basis.
+
+We build AI lead response systems for service businesses that automatically respond to inbound leads, qualify prospects, and book appointments.
+
+We're looking for an experienced automation specialist who has built production-ready AI workflows using platforms like [login to view URL], n8n, Zapier, OpenAI, Claude, HubSpot, GoHighLevel, Pipedrive, Zoho, Salesforce, Calendly, Twilio, APIs, and webhooks.
+
+Typical projects include:
+
+• AI Lead Response Systems
+• CRM Automation
+• Lead Qualification Workflows
+• AI Chatbots
+• Appointment Booking Automation
+• Email & SMS Follow-up Automation
+• API Integrations
+• [login to view URL] & n8n Workflow Development
+• OpenAI & Claude Integrations
+• CRM Setup & Optimization
+
+This is long-term white-label work. We are building a trusted team of contractors for ongoing client projects.
+
+Looking for senior-level professionals with real production experience—not beginners or tutorial-based experience.
+
+This is enough for the AI wizard to categorize your project correctly. After you click Next, Freelancer will ask for the title, skills, budget, and full description. That's where you'll paste the detailed version I wrote earlier.
+
+One suggestion: use "Senior AI Automation Engineer ([login to view URL] / n8n / OpenAI)" as the project title. It's specific enough to attract experienced candidates while filtering out many less-qualified applicants.

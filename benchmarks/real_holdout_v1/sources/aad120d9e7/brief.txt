@@ -1,0 +1,17 @@
+I’m ready to move several routine processes in my organisation from manual handling to a fully automated, integrated workflow. I already have the core systems in place but none of them talk to one another, so data is re-entered, updates lag behind and accuracy drops every time a person has to copy-paste. My goal is to replace that patchwork with a single, cohesive automation layer that:
+
+• pulls data from the existing applications (desktop or cloud),
+• routes it through the right business logic automatically,
+• triggers notifications or approvals where needed, and  
+• logs every action for easy auditing and future optimisation.
+
+You’ll be free to recommend the best combination of tools—whether that means scripting, middleware platforms such as Zapier/Make, Robotic Process Automation solutions like UiPath/Power Automate, or direct API integrations—so long as the end result is stable, maintainable and well documented.  
+
+Deliverables I expect  
+1. A brief discovery session to map the current workflow and pinpoint bottlenecks.  
+2. A proposed architecture diagram and tech stack.  
+3. Working automation scripts/flows with source files.  
+4. Clear hand-over documentation plus a short walkthrough video or live demo.  
+5. Post-implementation testing to ensure reliability and data integrity.
+
+If you have a track record building process automations that save hours every week and can clearly show the before/after impact, I’d love to see your approach and relevant examples.

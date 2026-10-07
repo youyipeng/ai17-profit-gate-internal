@@ -1,0 +1,62 @@
+Job Title: HubSpot Expert for Scalable Marketing Hub Setup & Optimization
+Company: Visa Advisor
+
+About Us:
+Visa Advisor is a growing migration advisory business dedicated to helping individuals and families navigate the complexities of migration. We are seeking a HubSpot Expert to set up and optimize our HubSpot Marketing Hub Starter package with scalability in mind. This role offers an exciting opportunity to build a flexible, high-performing marketing infrastructure that will evolve as we upgrade to a higher-tier HubSpot package within the next 4 to 6 months.
+
+This is an ongoing role for a freelancer who demonstrates expertise and delivers measurable results, such as increased lead conversions and streamlined marketing processes.
+
+Key Responsibilities
+HubSpot Marketing Hub Setup:
+Configure and optimize the HubSpot Marketing Hub Starter package for lead generation, CRM integration, and marketing automation.
+
+Lead Management & Segmentation:
+
+Set up custom fields, tags, and properties to track lead data (e.g., Visa Type, Eligibility Status, Consultation Status).
+Prepare for future scalability with easy segmentation for targeted campaigns.
+
+Forms & CTAs Integration:
+
+Design and implement lead capture forms and Call-to-Action (CTA) buttons (e.g., "Book a Call," "Download Visa Guide").
+Ensure scalability for future upgrades.
+
+Email Marketing & Automation:
+Develop automated email sequences for lead nurturing, consultation booking, and follow-ups.
+Create flexible workflows that can scale with increased traffic and automation needs.
+
+Landing Page Optimization:
+Build and optimize visa-specific landing pages with CTAs, eligibility checkers, and tailored content.
+Ensure pages are SEO-optimized and ready for future growth.
+
+Chatbot & Live Chat Integration:
+Integrate HubSpot’s live chat and/or chatbot tools for seamless lead engagement.
+Ensure smooth handoff between automated and human support.
+
+Social Media Integration:
+Use HubSpot’s social tools to schedule and automate posts, driving traffic to landing pages and forms.
+
+Analytics & Reporting:
+Implement tracking for key metrics (e.g., form submissions, CTA clicks, lead conversions).
+Set up custom dashboards for easy performance monitoring and scalability.
+
+Workflows & Lead Nurturing:
+Create scalable workflows to nurture leads through the sales funnel.
+Set up triggers based on specific actions (e.g., CTA clicks, form submissions).
+
+Data Privacy & Compliance:
+Ensure all forms, CTAs, and marketing automation processes comply with GDPR and other privacy regulations.
+
+Future Scalability:
+
+Design all systems with scalability in mind to handle higher lead volumes, complex workflows, and advanced automation as the business grows.
+
+Skills & Qualifications: 
+
+Proven experience with HubSpot Marketing Hub Starter.
+Expertise in email marketing, workflows, lead nurturing, and CRM integration.
+Strong knowledge of landing page optimization, A/B testing, and conversion rate optimization.
+Familiarity with HubSpot chatbot and live chat tools.
+Ability to design scalable marketing systems for future growth.
+Knowledge of Google Analytics and SEO best practices for landing pages.
+Understanding of GDPR and privacy compliance regulations.
+Strong organizational skills with a focus on optimizing workflows and systems.

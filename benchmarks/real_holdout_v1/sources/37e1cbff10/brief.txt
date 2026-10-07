@@ -1,0 +1,64 @@
+I need an experienced developer to build a complete AI automation system for my business. The system should handle messaging, lead generation, sales, and marketing.
+
+Main Requirements:
+	1.	Instagram Automation
+
+	•	Auto reply to DMs and comments
+	•	AI-based human-like conversation (Hindi + English)
+	•	Handle multiple chats at the same time
+	•	Capture and manage leads from messages
+	•	Improve conversations to increase sales
+	•	Manage my Instagram account activity
+	•	Target audience similar to selected pages (safe and compliant methods only)
+
+	2.	WhatsApp Automation
+
+	•	Auto reply system with AI
+	•	Natural human-like chat
+	•	Lead generation and qualification
+	•	I will provide contact data, and the system should send messages and try to convert them into customers (only compliant / opt-in users)
+	•	Automatic follow-up messages
+
+	3.	AI Chat System
+
+	•	Use best free or low-cost AI APIs
+	•	Smart conversation with memory (understand user intent)
+	•	Sales-focused replies to convert leads
+	•	Support Hindi and English language
+
+	4.	Pro Meta Ads Marketing (A to Z Handling)
+
+	•	Full setup and complete management of ads using Meta platform
+	•	Create and manage ad campaigns from start to end
+	•	Audience research and targeting
+	•	Custom audience and lookalike audience setup
+	•	Pixel setup and event tracking
+	•	Ad creatives, copywriting, and testing
+	•	Daily monitoring and optimization
+	•	Retargeting campaigns
+	•	Scaling winning ads for higher ROI
+	•	Performance tracking and reporting
+
+	5.	Sales Funnel Automation
+
+	•	Complete funnel (Lead → Follow-up → Conversion)
+	•	Automated follow-up based on user actions
+	•	High-converting flow setup
+
+	6.	Data Management
+
+	•	Store all leads properly
+	•	Easy tracking system
+	•	Simple CRM setup
+
+Important:
+	•	Use free or low-cost tools and APIs as much as possible
+	•	System should be smooth, fast, and reliable
+	•	Simple and easy to use
+	•	Provide full setup and guidance
+	•	Must follow platform rules
+
+Work Conditions:
+	•	Work should be done via remote access (TeamViewer / AnyDesk)
+	•	Full payment will be released only after complete working system is delivered and tested
+	•	No partial payment before final completion

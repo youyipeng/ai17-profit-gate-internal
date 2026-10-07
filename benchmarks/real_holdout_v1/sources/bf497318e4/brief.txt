@@ -1,0 +1,9 @@
+I run a membership-based site and I’m ready to remove the manual work that still slows us down. The first priority is shifting all subscription payments to a fully automated flow—secure, PCI-compliant, and seamlessly linked to our existing gateway (Stripe at the moment, but I’m open to your recommendation if another platform will scale better).
+
+At the same time, I want user account management to run itself. New members should be provisioned instantly, plan changes and cancellations must sync in real time, and failed payments need smart retry logic with automated email prompts. Everything has to talk to the CRM so our records stay clean.
+
+To grow the business, I also want AI working for us on the front line:
+• A conversational chatbot that can answer common questions, capture lead details, and hand warmer prospects to the sales inbox when human help is needed.  
+• A lightweight recommendation engine that looks at browsing and purchase history to suggest the next best offer and feed personalized messages into our email marketing platform.
+
+Please bring experience in payment gateway APIs, webhook-driven account logic, and NLP/ML tools such as Dialogflow, Rasa, or OpenAI. I’ll judge success by clean, automated subscription cycles, zero manual user maintenance, and measurable lifts in lead capture and conversion. Source code in Git, a short Loom walkthrough, and basic documentation are all I need to sign off.

@@ -1,0 +1,9 @@
+My Sales Professional portal is partly automated already, but the current workflows are a patchwork of quick fixes. I now want the entire sales sequence running smoothly in HubSpot—no manual nudges, no missed hand-offs. The focus is on automating key areas: lead stages, status, lifecycle stages, and deal tracking with reliable reporting. 
+
+Some workflows exist and only need tweaking; others have to be built from scratch. I will provide access to the portal and the current scoring matrix. Your job is to streamline what is there and design what is missing.
+
+Deliverables
+• Revamped lead-scoring workflow that automatically updates contact and deal properties  
+• Multi-step follow-up email workflow with branching logic based on engagement  
+• End-to-end deal tracking workflow that feeds accurate data to the sales dashboard  
+• Short Loom walkthrough and written notes explaining configuration choices and future maintenance steps

@@ -1,0 +1,19 @@
+{
+  "url": "https://www.freelancer.com/projects/hubspot/hubspot-marketing-automation-crm-setup",
+  "final_url": "https://www.freelancer.com/projects/hubspot/hubspot-marketing-automation-crm-setup",
+  "retrieved_at": "2026-10-07T02:57:49.149442Z",
+  "status": 200,
+  "sha256": "60c91d7fded6b7e31f1e86b5ef023a7376d1b3130d82e4cb61471ee5bda399fb",
+  "id": "b9232668a0",
+  "order": 6,
+  "project_id": "39663677",
+  "title": "HubSpot Marketing Automation & CRM Setup",
+  "source_type": "public_client_job_brief",
+  "original_excerpt": "Job Title: HubSpot Expert for Scalable Marketing Hub Setup & Optimization Company: Visa Advisor About Us: Visa Advisor is a growing migration advisory business dedicated",
+  "brief_sha256": "acc6184c1048050c3ee117bdbb50c839dac2c647e889cdcc98756790d8ff0433",
+  "artifact": "sources/b9232668a0/brief.txt",
+  "page_artifact": "sources/b9232668a0/page.html",
+  "extraction_artifact": "sources/b9232668a0/client-source.json",
+  "client_text_only": true,
+  "used_for_tuning_or_calibration": false
+}

@@ -1,0 +1,2626 @@
+External JSON-2 API — Odoo 19.0 documentation 
+ User Docs 
+ Odoo essentials 
+ Stages 
+ Activities 
+ Reporting 
+ Search, filter, and group records 
+ Odoo rich-text editor 
+ Contacts 
+ Merge contacts 
+ Export and import data 
+ In-app purchases (IAP) 
+ Keyboard shortcuts 
+ Property fields 
+ Product catalog 
+ Finance 
+ Accounting and Invoicing 
+ Get started 
+ Accounting cheat sheet 
+ Chart of accounts 
+ Consolidation 
+ Journals 
+ Multi-currency system 
+ Average price on returned goods 
+ Tax units 
+ Inventory valuation 
+ Taxes 
+ Cash basis taxes 
+ Tax computation 
+ Withholding taxes 
+ VAT numbers verification (VIES) 
+ Fiscal positions (tax and account mapping) 
+ AvaTax integration 
+ AvaTax use 
+ Avalara (Avatax) portal 
+ EU intra-community distance selling 
+ B2B (tax excluded) and B2C (tax included) pricing 
+ Customer invoices 
+ Invoicing processes 
+ Delivery and invoice addresses 
+ Payment terms and installment plans 
+ Default terms and conditions (T&C) 
+ Cash discounts and tax reduction 
+ Credit notes and refunds 
+ Cash rounding 
+ Deferred revenues 
+ Electronic invoicing ( EDI ) 
+ Invoice sequence 
+ Snailmail 
+ EPC QR codes 
+ Incoterms 
+ Vendor bills 
+ Document digitization 
+ Non-current assets and fixed assets 
+ Deferred expenses 
+ Vendor bill sequence 
+ Payments 
+ Batch payments 
+ SEPA payments 
+ Follow-up on invoices 
+ Pay by checks 
+ Bank and cash accounts 
+ Bank synchronization 
+ Ponto 
+ Basiq 
+ Transactions 
+ Bank reconciliation 
+ Reconciliation models 
+ Internal transfers 
+ Manage a bank account in a foreign currency 
+ Loans management 
+ Reporting 
+ Tax return (VAT report) 
+ Tax carryover 
+ Analytic accounting 
+ Budgets 
+ Annual/Audit report 
+ Intrastat 
+ Data inalterability check report 
+ Silverfin integration 
+ Custom reports 
+ Year-end closing 
+ Expenses 
+ Expense categories 
+ Expense cards 
+ Log expenses 
+ Submit expenses 
+ Process expenses 
+ Post expenses 
+ Reimburse employees 
+ Reinvoice expenses 
+ Expenses analysis 
+ Online payments 
+ Adyen 
+ Amazon Payment Services 
+ AsiaPay 
+ Authorize.Net 
+ Buckaroo 
+ Demo 
+ DPO Pay 
+ ECPay 
+ Flutterwave 
+ Iyzico 
+ Mercado Pago 
+ Mollie 
+ Nuvei 
+ Paymob 
+ PayPal 
+ PayU 
+ Razorpay 
+ Redsys 
+ Stripe 
+ Toss Payments 
+ Worldline 
+ Xendit 
+ Bank payments 
+ In-person payments 
+ Fiscal localizations 
+ Argentina 
+ Australia 
+ Austria 
+ Belgium 
+ Brazil 
+ Canada 
+ Chile 
+ Colombia 
+ Croatia 
+ Denmark 
+ Ecuador 
+ Egypt 
+ France 
+ Germany 
+ Guatemala 
+ Hong Kong 
+ Hungary 
+ India 
+ Indonesia 
+ Italy 
+ Jordan 
+ Kenya 
+ Luxembourg 
+ Malaysia 
+ Mexico 
+ Netherlands 
+ New Zealand 
+ Oman 
+ Peru 
+ Philippines 
+ Poland 
+ Romania 
+ Saudi Arabia 
+ Singapore 
+ Spain 
+ Switzerland 
+ Taiwan 
+ Thailand 
+ Türkiye 
+ United Arab Emirates 
+ United Kingdom 
+ United States 
+ Uruguay 
+ Uzbekistan 
+ Vietnam 
+ ESG 
+ Sales 
+ CRM 
+ Organize the pipeline 
+ Lost opportunities 
+ Merge similar leads and opportunities 
+ Manage sales teams 
+ Acquire leads 
+ Convert leads into opportunities 
+ Create opportunities from web contact forms 
+ Create leads (from email or manually) 
+ Create and send quotations 
+ Lead mining 
+ Assign and track leads 
+ Assign leads with predictive lead scoring 
+ Unattended leads report 
+ Quality leads report 
+ Resellers 
+ Marketing attribution reports 
+ Lead distribution report 
+ Analyze performance 
+ Pipeline Analysis 
+ Expected revenue report 
+ Forecast report 
+ Optimize your Day-to-Day work 
+ Partner autocomplete 
+ CRM Gamification 
+ CRM activities and activity plans 
+ Lead enrichment 
+ Membership / Partnership module 
+ Sales 
+ Sales quotations 
+ Create quotations 
+ Quotation templates 
+ Margins 
+ Optional products 
+ Online signatures for order confirmations 
+ Online payment order confirmation 
+ Quotation deadlines 
+ Deliveries and invoices to different addresses 
+ Product variants on quotations and sales orders 
+ PDF quote builder 
+ Configure dynamic form fields in PDFs 
+ Add PDFs to a quote 
+ Add a PDF or a URL to a product 
+ Custom email signatures 
+ Invoicing Method 
+ Invoicing policies 
+ Down payments 
+ Pro-forma invoices 
+ Invoicing based on time and materials 
+ Invoice project milestones 
+ Products & Prices 
+ Manage your products 
+ Import products 
+ Product variants 
+ Manage your pricing 
+ Pricelists 
+ Foreign currencies 
+ Discounts 
+ Returns and refunds 
+ Use eWallets and gift cards 
+ Discount and loyalty programs 
+ Commissions 
+ Amazon Connector 
+ Amazon Connector features 
+ Amazon Connector configuration 
+ Amazon order management 
+ Tracking lot or serial number products with FBA orders 
+ Shopee Connector 
+ Shopee Connector features 
+ Shopee Connector configuration 
+ Shopee order management 
+ Lazada Connector 
+ Lazada Connector features 
+ Lazada Connector configuration 
+ Lazada order management 
+ TikTok Connector 
+ TikTok Shop connector features 
+ TikTok Shop connector configuration 
+ TikTok Shop order management 
+ Gelato 
+ Point of Sale 
+ Workflow 
+ Receipts 
+ Invoices 
+ Products 
+ Hardware and network 
+ Local Network Access 
+ IoT system connection 
+ Receipt printers 
+ Electronic shelf labels 
+ Customer display 
+ Scale 
+ Self-signed certificate for ePOS printers 
+ Shop features 
+ Restaurant features 
+ UrbanPiper 
+ Extra features 
+ Multi-employee management 
+ Preparation display 
+ Self-ordering 
+ Presets 
+ Pricing features 
+ Payment methods 
+ Cash machines 
+ Cashdro 
+ Cashmatic 
+ Glory 
+ Customer account 
+ QR code payments 
+ Payment terminals 
+ Adyen 
+ DPO Pay 
+ Ingenico 
+ Mercado Pago 
+ Mollie 
+ Pine Labs 
+ QFPay 
+ Razorpay 
+ SIX 
+ Stripe 
+ Tyro 
+ Viva.com 
+ Worldline 
+ Reporting 
+ Subscriptions 
+ Subscriptions in the eCommerce shop 
+ Upsell subscriptions 
+ Renew subscriptions 
+ Close subscriptions 
+ Subscription reports 
+ Subscriptions and automatic payments 
+ Subscriptions with deliveries 
+ Rental 
+ Configure rental products 
+ Rental product type 
+ Physical rental products 
+ Physical service rental products 
+ Labor service rental products 
+ Rental orders 
+ Rental Orders dashboard 
+ Create a rental order 
+ Pick up and return rental products 
+ Manage deposits 
+ Websites 
+ Website 
+ Website creation 
+ Web design 
+ Building blocks 
+ Forms 
+ General theme 
+ Elements 
+ Visibility 
+ Structure 
+ Pages 
+ Headers and footers 
+ Search Engine Optimization (SEO) 
+ Configuration 
+ Domain names 
+ Google Search Console 
+ Cookies bar 
+ Translations 
+ Multiple websites 
+ Forms spam protection 
+ Set up a content delivery network (CDN) 
+ Reporting 
+ Website analytics 
+ Link tracker 
+ Mail groups 
+ eCommerce 
+ Configuration 
+ Products 
+ Categories and variants 
+ Prices 
+ Customer accounts 
+ B2B and B2C 
+ eCommerce design 
+ Product page 
+ Product catalog 
+ Additional features 
+ Ordering and checkout 
+ Delivery methods 
+ Order handling 
+ Performance management 
+ Google Merchant Center 
+ eLearning 
+ Forum 
+ Blog 
+ Live Chat 
+ Ratings 
+ Commands and canned responses 
+ Chatbots 
+ Reports 
+ Participate in live chat 
+ Information panel 
+ Expertise 
+ Supply Chain 
+ Inventory 
+ Product management 
+ Configure product 
+ Product type 
+ Units of measure 
+ Packages 
+ Pack-in-pack 
+ Packaging 
+ Product tracking 
+ Serial numbers 
+ Lot numbers 
+ Reassign lot/serial numbers 
+ Expiration dates 
+ Warehouses and storage 
+ Inventory management 
+ Warehouses 
+ Locations 
+ Operation types 
+ Inventory adjustments 
+ Cycle counts 
+ Scrap inventory 
+ Reception report 
+ Replenishment 
+ Replenish on order (MTO) 
+ Reordering rules 
+ Just in time logic 
+ Replenishment report 
+ Lead times 
+ Inter-warehouse replenishment 
+ Reporting 
+ Forecasted report 
+ Stock report 
+ Locations report 
+ Moves history report 
+ Inventory dashboards 
+ Shipping and receiving 
+ Inbound and outbound flows 
+ Routes and push/pull rules 
+ One-step receipt and delivery 
+ Two-step receipt and delivery 
+ Three-step receipt 
+ Three-step delivery 
+ Putaway rules 
+ Storage categories 
+ Consignment: buy and sell stock without owning it 
+ Dropshipping 
+ Delivery methods 
+ Add a new delivery method 
+ Third-party shipping carriers 
+ Print shipping labels 
+ Bpost integration 
+ DHL integration 
+ EasyPost integration 
+ Envia.com integration 
+ FedEx integration 
+ Sendcloud integration 
+ Shiprocket integration 
+ Starshipit shipping 
+ UPS integration 
+ USPS integration 
+ Zebra label configuration 
+ How to cancel a shipping request to a shipper? 
+ Shipping cost invoicing 
+ Change shipping label size 
+ Multi-package shipments 
+ Printable delivery PDFs 
+ Dispatch management system 
+ Reservation methods 
+ At confirmation reservation 
+ Manual reservation 
+ Before scheduled date reservation 
+ Picking methods 
+ Batch picking 
+ Cluster picking 
+ Wave transfers 
+ Removal strategies 
+ FIFO removal 
+ LIFO removal 
+ FEFO removal 
+ Closest location removal 
+ Least packages removal 
+ Inventory valuation 
+ Valuation cheat sheet 
+ Valuation of stock movements and inventory operations 
+ Landed costs 
+ Valuation by lots/serial numbers 
+ Account for scrapped goods 
+ Manufacturing 
+ Basic setup 
+ Manufacturing product configuration 
+ Bill of materials 
+ One-step manufacturing 
+ Two-step manufacturing 
+ Three-step manufacturing 
+ Manufacturing order costs 
+ Work-in-progress costs 
+ Advanced configuration 
+ Managing BoMs for product variants 
+ Kits 
+ Multilevel BoMs 
+ Work centers 
+ Work order dependencies 
+ Workflows 
+ Master production schedule 
+ Work center time off 
+ Scrap during manufacturing 
+ Manufacturing backorders 
+ Split and merge manufacturing orders 
+ Unbuild orders 
+ By-Products 
+ Dismantle products into components 
+ Continuous product improvement 
+ Manufacture with lots and serial numbers 
+ Shop Floor 
+ Shop Floor overview 
+ Shop Floor time tracking 
+ Subcontracting 
+ Basic subcontracting 
+ Resupply subcontracting 
+ Dropship to subcontractor 
+ Reporting 
+ Delays 
+ Allocation reports 
+ Overall equipment effectiveness 
+ Production analysis 
+ Purchase 
+ Products 
+ Import vendor pricelist 
+ Configure reordering rules 
+ Temporary reordering rules 
+ Manage deals 
+ Requests for quotation 
+ Blanket orders 
+ Call for tenders 
+ Purchase templates 
+ Control policies 
+ Manage vendor bills 
+ Advanced 
+ Suggest quantities based on historical demand 
+ Purchase Analysis report 
+ Vendor costs report 
+ Procurement expenses report 
+ EDI purchase-to-sales order import 
+ Purchase & Vendor analysis dashboard 
+ Barcode 
+ Setup 
+ Barcode device troubleshooting 
+ Barcode scanner setup 
+ Product and location barcodes 
+ Barcode Lookup 
+ Barcodes for lot and serial numbers 
+ Operation types and commands 
+ RFID 
+ Daily operations 
+ Adjust inventory with barcodes 
+ Process receipts and deliveries with barcodes 
+ Process batch transfers 
+ Create and process transfers with barcodes 
+ Default barcode nomenclature 
+ GS1 barcode nomenclature 
+ GS1 barcode usage 
+ Manage inventory with RFID 
+ Retrieve EPC codes 
+ Quality 
+ Quality control basics 
+ Quality control points 
+ Quality alerts 
+ Quality checks 
+ Failure locations 
+ Quality check types 
+ Instructions quality check 
+ Pass - Fail quality check 
+ Measure quality check 
+ Take a Picture quality check 
+ Maintenance 
+ Add new equipment 
+ Maintenance calendar 
+ Maintenance requests 
+ Maintenance setup 
+ Product lifecycle management 
+ Change management 
+ Engineering change orders 
+ ECO types and stages 
+ Version control 
+ Project management 
+ Approvals 
+ Repairs 
+ Process repair orders 
+ Human resources 
+ Attendances 
+ Check in and out 
+ Kiosks 
+ Onboarding 
+ Work approvals and overtime 
+ Attendance logs 
+ Overtime rulesets 
+ Hardware 
+ Attendance reporting 
+ Time off ledger 
+ Employees 
+ New employees 
+ Onboarding 
+ Departments 
+ Learning 
+ Certifications 
+ Badges 
+ Equipment 
+ Skills inventory 
+ Offboarding 
+ Training attendances 
+ Appraisals 
+ Schedule appraisals 
+ Conduct appraisals 
+ Appraisal templates 
+ 360 Feedback 
+ Goals 
+ Appraisal analysis 
+ Skills evolution 
+ Frontdesk 
+ Visitors 
+ Fleet 
+ Models & manufacturers 
+ Adding vehicles 
+ Services 
+ Accidents 
+ Cost analysis report 
+ Odometer analysis report 
+ Payroll 
+ Contracts 
+ Salaries 
+ Work entries 
+ Working schedules 
+ Time off to report 
+ Salary adjustments 
+ Payslips 
+ Pay runs 
+ Commissions 
+ Headcount report 
+ Work entry analysis 
+ Payroll localizations 
+ Australia 
+ Belgium 
+ Egypt 
+ Hong Kong 
+ India 
+ Jordan 
+ Kenya 
+ Mexico 
+ Saudi Arabia 
+ Türkiye 
+ United Arab Emirates 
+ United States 
+ Employment Hero Payroll 
+ Time off 
+ Time off types 
+ Accrual plans 
+ Public holidays 
+ Mandatory days 
+ Allocations 
+ Request time off 
+ My time 
+ Management 
+ Reporting 
+ Recruitment 
+ Job positions 
+ Post job positions 
+ Recruitment flow 
+ Add applicants 
+ Schedule interviews 
+ Offer job positions 
+ Refuse applicants 
+ Application analysis 
+ Source analysis 
+ Hiring velocity 
+ Team performance 
+ Referrals 
+ Share job positions 
+ Referral points 
+ Rewards 
+ Alerts 
+ Employees referral analysis 
+ Rewards report 
+ Points report 
+ Lunch 
+ Vendors 
+ Products 
+ Orders 
+ Manage user accounts 
+ Lunch management 
+ Marketing 
+ Email Marketing 
+ Mailing lists 
+ Manage unsubscriptions (blacklist) 
+ Lost leads reactivation email 
+ Analyze metrics 
+ SMS Marketing 
+ Basic SMS setup 
+ Create SMS messages 
+ SMS analysis 
+ SMS campaign settings 
+ Mailing lists and blacklists 
+ SMS Pricing and FAQ 
+ SMS via Twilio 
+ Social Marketing 
+ Social posts 
+ Social marketing campaigns 
+ Marketing Automation 
+ Audience targeting 
+ Campaign workflow activities 
+ Testing/running campaigns 
+ Campaign metrics 
+ Campaign templates 
+ Double Opt-in 
+ Events 
+ Setup 
+ Create events 
+ Event templates 
+ Promote and monetize 
+ Sell event tickets 
+ Generate leads from events 
+ Event sponsors 
+ Event booths 
+ Attendee experience 
+ Multiple slots 
+ Event tracks 
+ Talks, proposals, and agenda 
+ Registration Desk 
+ Reporting 
+ Revenues report 
+ Attendees report 
+ Marketing Card 
+ Surveys 
+ Create surveys 
+ Scoring surveys 
+ Create questions 
+ Live Session surveys 
+ Survey analysis 
+ Services 
+ Project 
+ Project management 
+ Project dashboard 
+ Project profitability 
+ Project milestones 
+ Project templates 
+ Task management 
+ Task stages and statuses 
+ Task creation 
+ Recurring tasks 
+ Sub-tasks 
+ Task dependencies 
+ Timesheets 
+ Timesheet billing rates and leaderboard 
+ Time off entries 
+ Planning 
+ Field Service 
+ Creating field service tasks 
+ Product management 
+ Planning an itinerary 
+ Worksheets 
+ Helpdesk 
+ Overview 
+ Receiving tickets 
+ Help Center 
+ Service level agreements (SLA) 
+ Reporting 
+ Customer ratings 
+ Advanced 
+ After-Sales services 
+ Close tickets 
+ Track and bill time 
+ Productivity 
+ Documents 
+ Sign 
+ Request a signature 
+ Sign a document 
+ Security and authentication 
+ Configuration 
+ Validity of electronic signatures 
+ Spreadsheet 
+ Get started 
+ Insert and link to Odoo data 
+ Insert a list 
+ Insert a pivot table 
+ Insert a chart 
+ Insert clickable links 
+ Insert financial data 
+ Work with data 
+ Pivot tables 
+ Formulas and functions 
+ Global filters 
+ Present and visualize data 
+ Charts 
+ Conditional formatting 
+ Share and collaborate 
+ Dashboards 
+ Build and customize dashboards 
+ My Dashboard 
+ Knowledge 
+ Calendar 
+ Outlook Calendar synchronization 
+ Google Calendar synchronization 
+ Appointments 
+ Create opportunities from appointments 
+ Google reserve integration 
+ Discuss 
+ Use channels for team communication 
+ Configure ICE servers with Twilio 
+ Chatter 
+ Canned responses 
+ Data Cleaning 
+ WhatsApp 
+ Phone 
+ Axivox 
+ Odoo Phone with Axivox 
+ Manage users in Axivox 
+ Voicemails and audio messages 
+ Dynamic caller ID 
+ Conference calls 
+ Dial plan basics 
+ Advanced dial plans 
+ Call queues 
+ Odoo Phone with DIDWW 
+ Odoo Phone with OnSIP 
+ Phone widget 
+ Devices and integrations 
+ Sales calls with Odoo Phone 
+ Support calls with Odoo Phone 
+ To-do 
+ AI 
+ AI API keys 
+ AI agents 
+ AI default prompts 
+ AI document sort 
+ AI fields 
+ AI live chat 
+ AI server actions 
+ AI in email templates 
+ AI voice transcription 
+ Write and improve text with AI 
+ AI in support workflows 
+ Studio 
+ Fields and widgets 
+ Views 
+ Models, modules, and apps 
+ Automation rules 
+ Webhooks 
+ PDF reports 
+ Approval rules 
+ General settings 
+ Apps and modules 
+ Users 
+ Change languages 
+ Two-factor authentication 
+ Access rights 
+ User portals 
+ Granting portal access 
+ Updating portal info 
+ Facebook sign-in authentication 
+ Google Sign-In Authentication 
+ Microsoft Azure sign-in authentication 
+ LDAP authentication 
+ Companies 
+ Multi-company 
+ Digest emails 
+ Email templates 
+ Internet of Things (IoT) 
+ IoT box 
+ Windows virtual IoT 
+ IoT system connection to Odoo 
+ Advanced 
+ Troubleshooting 
+ IoT system updates 
+ IoT box SSH connection 
+ Devices 
+ Connect a printer 
+ Connect a scale 
+ Connect a screen 
+ Connect a measurement tool 
+ Connect a camera 
+ Connect a footswitch 
+ Communication in Odoo by email 
+ Manage inbound messages 
+ Manage outbound messages 
+ Configure DNS records to send emails in Odoo 
+ Connect Microsoft Outlook 365 to Odoo using Azure OAuth 
+ Connect Gmail to Odoo using Google OAuth 
+ Mailjet API 
+ Common emailing issues and solutions 
+ Integrations 
+ Mail Plugins 
+ Outlook Plugin 
+ Gmail Plugin 
+ Unsplash 
+ Address autocomplete 
+ Geolocation 
+ Google Translate 
+ Cloud Storage 
+ Developer mode (debug mode) 
+ Offline mode 
+ Database management 
+ Hosting 
+ Odoo Online 
+ Odoo.sh 
+ Getting started 
+ Create a project 
+ Branches 
+ Builds 
+ Settings 
+ Online editor 
+ Create a module 
+ Advanced topics 
+ On-premise 
+ Packaged installers 
+ Source install 
+ Bugfix updates 
+ System configuration 
+ Email gateway 
+ Geo IP 
+ Switch from Community to Enterprise 
+ Upgrade 
+ Neutralized database 
+ Standard and extended support 
+ Odoo mobile apps 
+ Odoo.com account 
+ Developer 
+ Tutorials 
+ Setup guide 
+ Server framework 101 
+ Chapter 1: Architecture Overview 
+ Chapter 2: A New Application 
+ Chapter 3: Models And Basic Fields 
+ Chapter 4: Security - A Brief Introduction 
+ Chapter 5: Finally, Some UI To Play With 
+ Chapter 6: Basic Views 
+ Chapter 7: Relations Between Models 
+ Chapter 8: Computed Fields And Onchanges 
+ Chapter 9: Ready For Some Action? 
+ Chapter 10: Constraints 
+ Chapter 11: Add The Sprinkles 
+ Chapter 12: Inheritance 
+ Chapter 13: Interact With Other Modules 
+ Chapter 14: A Brief History Of QWeb 
+ Chapter 15: The final word 
+ Discover the web framework 
+ Chapter 1: Owl components 
+ Chapter 2: Build a dashboard 
+ Define module data 
+ Restrict access to data 
+ Safeguard your code with unit tests 
+ Write importable modules 
+ Reuse code with mixins 
+ Build PDF Reports 
+ Build a website theme 
+ Chapter 1 - Theming 
+ Chapter 2 - Build your website 
+ Chapter 3 - Customisation, Part I 
+ Chapter 4 - Customisation, Part II 
+ Chapter 5 - Dynamic templates 
+ Chapter 6 - Going live 
+ How-to guides 
+ Write lean easy-to-maintain CSS 
+ Customize a field 
+ Customize a view type 
+ Create a client action 
+ Create a standalone Owl application 
+ Use Owl components on the portal and website 
+ Website themes 
+ Setup 
+ Theming 
+ Layout 
+ Navigation 
+ Pages 
+ Media 
+ Building blocks 
+ Shapes 
+ Gradients 
+ Animations 
+ Forms 
+ Translations 
+ Going live 
+ Multi-company Guidelines 
+ Create customized reports 
+ Accounting localization 
+ Translating Modules 
+ Connect with a device 
+ Upgrade a customized database 
+ Reference 
+ Server framework 
+ ORM API 
+ Changelog 
+ Data Files 
+ Actions 
+ QWeb Reports 
+ Module Manifests 
+ Security in Odoo 
+ Performance 
+ Testing Odoo 
+ Web Controllers 
+ Mixins and Useful Classes 
+ Web framework 
+ Framework Overview 
+ Assets 
+ Javascript Modules 
+ Owl components 
+ Registries 
+ Services 
+ Hooks 
+ Patching code 
+ Error handling 
+ Javascript Reference 
+ Mobile JavaScript 
+ QWeb Templates 
+ Odoo Editor 
+ JavaScript Unit Testing 
+ HOOT 
+ Web test helpers 
+ Mock server 
+ User interface 
+ View records 
+ View architectures 
+ SCSS inheritance 
+ UI icons 
+ Standard modules 
+ Accounting 
+ Account Tag 
+ Account 
+ Fiscal Position 
+ Account Group 
+ Report 
+ Report Line 
+ Taxes 
+ Tax Repartitions 
+ Payment 
+ Payment Method 
+ Payment Provider 
+ Payment Token 
+ Payment Transaction 
+ Command-line interface (CLI) 
+ Upgrades 
+ Upgrade scripts 
+ Upgrade utils 
+ External JSON-2 API 
+ External RPC API 
+ Extract API 
+ Contributing 
+ Development 
+ Coding guidelines 
+ Git guidelines 
+ Documentation 
+ Content guidelines 
+ RST guidelines and cheat sheet 
+ On this page 
+ External JSON-2 API 
+ API 
+ Request 
+ Response 
+ Configuration 
+ API Keys 
+ Manual Key Generation 
+ Programmatic Key Management 
+ Prerequisites 
+ Key Generation 
+ Key Revocation 
+ Key Rotation Best Practices 
+ Access Rights 
+ Database 
+ Transaction 
+ Code Example 
+ Dynamic Documentation 
+ Migrating from XML-RPC / JSON-RPC 
+ Common service 
+ Database service 
+ Object service 
+ User Docs 
+ Odoo essentials 
+ Stages 
+ Activities 
+ Reporting 
+ Search, filter, and group records 
+ Odoo rich-text editor 
+ Contacts 
+ Merge contacts 
+ Export and import data 
+ In-app purchases (IAP) 
+ Keyboard shortcuts 
+ Property fields 
+ Product catalog 
+ Finance 
+ Accounting and Invoicing 
+ Get started 
+ Accounting cheat sheet 
+ Chart of accounts 
+ Consolidation 
+ Journals 
+ Multi-currency system 
+ Average price on returned goods 
+ Tax units 
+ Inventory valuation 
+ Taxes 
+ Cash basis taxes 
+ Tax computation 
+ Withholding taxes 
+ VAT numbers verification (VIES) 
+ Fiscal positions (tax and account mapping) 
+ AvaTax integration 
+ AvaTax use 
+ Avalara (Avatax) portal 
+ EU intra-community distance selling 
+ B2B (tax excluded) and B2C (tax included) pricing 
+ Customer invoices 
+ Invoicing processes 
+ Delivery and invoice addresses 
+ Payment terms and installment plans 
+ Default terms and conditions (T&C) 
+ Cash discounts and tax reduction 
+ Credit notes and refunds 
+ Cash rounding 
+ Deferred revenues 
+ Electronic invoicing ( EDI ) 
+ Invoice sequence 
+ Snailmail 
+ EPC QR codes 
+ Incoterms 
+ Vendor bills 
+ Document digitization 
+ Non-current assets and fixed assets 
+ Deferred expenses 
+ Vendor bill sequence 
+ Payments 
+ Batch payments 
+ SEPA payments 
+ Follow-up on invoices 
+ Pay by checks 
+ Bank and cash accounts 
+ Bank synchronization 
+ Ponto 
+ Basiq 
+ Transactions 
+ Bank reconciliation 
+ Reconciliation models 
+ Internal transfers 
+ Manage a bank account in a foreign currency 
+ Loans management 
+ Reporting 
+ Tax return (VAT report) 
+ Tax carryover 
+ Analytic accounting 
+ Budgets 
+ Annual/Audit report 
+ Intrastat 
+ Data inalterability check report 
+ Silverfin integration 
+ Custom reports 
+ Year-end closing 
+ Expenses 
+ Expense categories 
+ Expense cards 
+ Log expenses 
+ Submit expenses 
+ Process expenses 
+ Post expenses 
+ Reimburse employees 
+ Reinvoice expenses 
+ Expenses analysis 
+ Online payments 
+ Adyen 
+ Amazon Payment Services 
+ AsiaPay 
+ Authorize.Net 
+ Buckaroo 
+ Demo 
+ DPO Pay 
+ ECPay 
+ Flutterwave 
+ Iyzico 
+ Mercado Pago 
+ Mollie 
+ Nuvei 
+ Paymob 
+ PayPal 
+ PayU 
+ Razorpay 
+ Redsys 
+ Stripe 
+ Toss Payments 
+ Worldline 
+ Xendit 
+ Bank payments 
+ In-person payments 
+ Fiscal localizations 
+ Argentina 
+ Australia 
+ Austria 
+ Belgium 
+ Brazil 
+ Canada 
+ Chile 
+ Colombia 
+ Croatia 
+ Denmark 
+ Ecuador 
+ Egypt 
+ France 
+ Germany 
+ Guatemala 
+ Hong Kong 
+ Hungary 
+ India 
+ Indonesia 
+ Italy 
+ Jordan 
+ Kenya 
+ Luxembourg 
+ Malaysia 
+ Mexico 
+ Netherlands 
+ New Zealand 
+ Oman 
+ Peru 
+ Philippines 
+ Poland 
+ Romania 
+ Saudi Arabia 
+ Singapore 
+ Spain 
+ Switzerland 
+ Taiwan 
+ Thailand 
+ Türkiye 
+ United Arab Emirates 
+ United Kingdom 
+ United States 
+ Uruguay 
+ Uzbekistan 
+ Vietnam 
+ ESG 
+ Sales 
+ CRM 
+ Organize the pipeline 
+ Lost opportunities 
+ Merge similar leads and opportunities 
+ Manage sales teams 
+ Acquire leads 
+ Convert leads into opportunities 
+ Create opportunities from web contact forms 
+ Create leads (from email or manually) 
+ Create and send quotations 
+ Lead mining 
+ Assign and track leads 
+ Assign leads with predictive lead scoring 
+ Unattended leads report 
+ Quality leads report 
+ Resellers 
+ Marketing attribution reports 
+ Lead distribution report 
+ Analyze performance 
+ Pipeline Analysis 
+ Expected revenue report 
+ Forecast report 
+ Optimize your Day-to-Day work 
+ Partner autocomplete 
+ CRM Gamification 
+ CRM activities and activity plans 
+ Lead enrichment 
+ Membership / Partnership module 
+ Sales 
+ Sales quotations 
+ Create quotations 
+ Quotation templates 
+ Margins 
+ Optional products 
+ Online signatures for order confirmations 
+ Online payment order confirmation 
+ Quotation deadlines 
+ Deliveries and invoices to different addresses 
+ Product variants on quotations and sales orders 
+ PDF quote builder 
+ Configure dynamic form fields in PDFs 
+ Add PDFs to a quote 
+ Add a PDF or a URL to a product 
+ Custom email signatures 
+ Invoicing Method 
+ Invoicing policies 
+ Down payments 
+ Pro-forma invoices 
+ Invoicing based on time and materials 
+ Invoice project milestones 
+ Products & Prices 
+ Manage your products 
+ Import products 
+ Product variants 
+ Manage your pricing 
+ Pricelists 
+ Foreign currencies 
+ Discounts 
+ Returns and refunds 
+ Use eWallets and gift cards 
+ Discount and loyalty programs 
+ Commissions 
+ Amazon Connector 
+ Amazon Connector features 
+ Amazon Connector configuration 
+ Amazon order management 
+ Tracking lot or serial number products with FBA orders 
+ Shopee Connector 
+ Shopee Connector features 
+ Shopee Connector configuration 
+ Shopee order management 
+ Lazada Connector 
+ Lazada Connector features 
+ Lazada Connector configuration 
+ Lazada order management 
+ TikTok Connector 
+ TikTok Shop connector features 
+ TikTok Shop connector configuration 
+ TikTok Shop order management 
+ Gelato 
+ Point of Sale 
+ Workflow 
+ Receipts 
+ Invoices 
+ Products 
+ Hardware and network 
+ Local Network Access 
+ IoT system connection 
+ Receipt printers 
+ Electronic shelf labels 
+ Customer display 
+ Scale 
+ Self-signed certificate for ePOS printers 
+ Shop features 
+ Restaurant features 
+ UrbanPiper 
+ Extra features 
+ Multi-employee management 
+ Preparation display 
+ Self-ordering 
+ Presets 
+ Pricing features 
+ Payment methods 
+ Cash machines 
+ Cashdro 
+ Cashmatic 
+ Glory 
+ Customer account 
+ QR code payments 
+ Payment terminals 
+ Adyen 
+ DPO Pay 
+ Ingenico 
+ Mercado Pago 
+ Mollie 
+ Pine Labs 
+ QFPay 
+ Razorpay 
+ SIX 
+ Stripe 
+ Tyro 
+ Viva.com 
+ Worldline 
+ Reporting 
+ Subscriptions 
+ Subscriptions in the eCommerce shop 
+ Upsell subscriptions 
+ Renew subscriptions 
+ Close subscriptions 
+ Subscription reports 
+ Subscriptions and automatic payments 
+ Subscriptions with deliveries 
+ Rental 
+ Configure rental products 
+ Rental product type 
+ Physical rental products 
+ Physical service rental products 
+ Labor service rental products 
+ Rental orders 
+ Rental Orders dashboard 
+ Create a rental order 
+ Pick up and return rental products 
+ Manage deposits 
+ Websites 
+ Website 
+ Website creation 
+ Web design 
+ Building blocks 
+ Forms 
+ General theme 
+ Elements 
+ Visibility 
+ Structure 
+ Pages 
+ Headers and footers 
+ Search Engine Optimization (SEO) 
+ Configuration 
+ Domain names 
+ Google Search Console 
+ Cookies bar 
+ Translations 
+ Multiple websites 
+ Forms spam protection 
+ Set up a content delivery network (CDN) 
+ Reporting 
+ Website analytics 
+ Link tracker 
+ Mail groups 
+ eCommerce 
+ Configuration 
+ Products 
+ Categories and variants 
+ Prices 
+ Customer accounts 
+ B2B and B2C 
+ eCommerce design 
+ Product page 
+ Product catalog 
+ Additional features 
+ Ordering and checkout 
+ Delivery methods 
+ Order handling 
+ Performance management 
+ Google Merchant Center 
+ eLearning 
+ Forum 
+ Blog 
+ Live Chat 
+ Ratings 
+ Commands and canned responses 
+ Chatbots 
+ Reports 
+ Participate in live chat 
+ Information panel 
+ Expertise 
+ Supply Chain 
+ Inventory 
+ Product management 
+ Configure product 
+ Product type 
+ Units of measure 
+ Packages 
+ Pack-in-pack 
+ Packaging 
+ Product tracking 
+ Serial numbers 
+ Lot numbers 
+ Reassign lot/serial numbers 
+ Expiration dates 
+ Warehouses and storage 
+ Inventory management 
+ Warehouses 
+ Locations 
+ Operation types 
+ Inventory adjustments 
+ Cycle counts 
+ Scrap inventory 
+ Reception report 
+ Replenishment 
+ Replenish on order (MTO) 
+ Reordering rules 
+ Just in time logic 
+ Replenishment report 
+ Lead times 
+ Inter-warehouse replenishment 
+ Reporting 
+ Forecasted report 
+ Stock report 
+ Locations report 
+ Moves history report 
+ Inventory dashboards 
+ Shipping and receiving 
+ Inbound and outbound flows 
+ Routes and push/pull rules 
+ One-step receipt and delivery 
+ Two-step receipt and delivery 
+ Three-step receipt 
+ Three-step delivery 
+ Putaway rules 
+ Storage categories 
+ Consignment: buy and sell stock without owning it 
+ Dropshipping 
+ Delivery methods 
+ Add a new delivery method 
+ Third-party shipping carriers 
+ Print shipping labels 
+ Bpost integration 
+ DHL integration 
+ EasyPost integration 
+ Envia.com integration 
+ FedEx integration 
+ Sendcloud integration 
+ Shiprocket integration 
+ Starshipit shipping 
+ UPS integration 
+ USPS integration 
+ Zebra label configuration 
+ How to cancel a shipping request to a shipper? 
+ Shipping cost invoicing 
+ Change shipping label size 
+ Multi-package shipments 
+ Printable delivery PDFs 
+ Dispatch management system 
+ Reservation methods 
+ At confirmation reservation 
+ Manual reservation 
+ Before scheduled date reservation 
+ Picking methods 
+ Batch picking 
+ Cluster picking 
+ Wave transfers 
+ Removal strategies 
+ FIFO removal 
+ LIFO removal 
+ FEFO removal 
+ Closest location removal 
+ Least packages removal 
+ Inventory valuation 
+ Valuation cheat sheet 
+ Valuation of stock movements and inventory operations 
+ Landed costs 
+ Valuation by lots/serial numbers 
+ Account for scrapped goods 
+ Manufacturing 
+ Basic setup 
+ Manufacturing product configuration 
+ Bill of materials 
+ One-step manufacturing 
+ Two-step manufacturing 
+ Three-step manufacturing 
+ Manufacturing order costs 
+ Work-in-progress costs 
+ Advanced configuration 
+ Managing BoMs for product variants 
+ Kits 
+ Multilevel BoMs 
+ Work centers 
+ Work order dependencies 
+ Workflows 
+ Master production schedule 
+ Work center time off 
+ Scrap during manufacturing 
+ Manufacturing backorders 
+ Split and merge manufacturing orders 
+ Unbuild orders 
+ By-Products 
+ Dismantle products into components 
+ Continuous product improvement 
+ Manufacture with lots and serial numbers 
+ Shop Floor 
+ Shop Floor overview 
+ Shop Floor time tracking 
+ Subcontracting 
+ Basic subcontracting 
+ Resupply subcontracting 
+ Dropship to subcontractor 
+ Reporting 
+ Delays 
+ Allocation reports 
+ Overall equipment effectiveness 
+ Production analysis 
+ Purchase 
+ Products 
+ Import vendor pricelist 
+ Configure reordering rules 
+ Temporary reordering rules 
+ Manage deals 
+ Requests for quotation 
+ Blanket orders 
+ Call for tenders 
+ Purchase templates 
+ Control policies 
+ Manage vendor bills 
+ Advanced 
+ Suggest quantities based on historical demand 
+ Purchase Analysis report 
+ Vendor costs report 
+ Procurement expenses report 
+ EDI purchase-to-sales order import 
+ Purchase & Vendor analysis dashboard 
+ Barcode 
+ Setup 
+ Barcode device troubleshooting 
+ Barcode scanner setup 
+ Product and location barcodes 
+ Barcode Lookup 
+ Barcodes for lot and serial numbers 
+ Operation types and commands 
+ RFID 
+ Daily operations 
+ Adjust inventory with barcodes 
+ Process receipts and deliveries with barcodes 
+ Process batch transfers 
+ Create and process transfers with barcodes 
+ Default barcode nomenclature 
+ GS1 barcode nomenclature 
+ GS1 barcode usage 
+ Manage inventory with RFID 
+ Retrieve EPC codes 
+ Quality 
+ Quality control basics 
+ Quality control points 
+ Quality alerts 
+ Quality checks 
+ Failure locations 
+ Quality check types 
+ Instructions quality check 
+ Pass - Fail quality check 
+ Measure quality check 
+ Take a Picture quality check 
+ Maintenance 
+ Add new equipment 
+ Maintenance calendar 
+ Maintenance requests 
+ Maintenance setup 
+ Product lifecycle management 
+ Change management 
+ Engineering change orders 
+ ECO types and stages 
+ Version control 
+ Project management 
+ Approvals 
+ Repairs 
+ Process repair orders 
+ Human resources 
+ Attendances 
+ Check in and out 
+ Kiosks 
+ Onboarding 
+ Work approvals and overtime 
+ Attendance logs 
+ Overtime rulesets 
+ Hardware 
+ Attendance reporting 
+ Time off ledger 
+ Employees 
+ New employees 
+ Onboarding 
+ Departments 
+ Learning 
+ Certifications 
+ Badges 
+ Equipment 
+ Skills inventory 
+ Offboarding 
+ Training attendances 
+ Appraisals 
+ Schedule appraisals 
+ Conduct appraisals 
+ Appraisal templates 
+ 360 Feedback 
+ Goals 
+ Appraisal analysis 
+ Skills evolution 
+ Frontdesk 
+ Visitors 
+ Fleet 
+ Models & manufacturers 
+ Adding vehicles 
+ Services 
+ Accidents 
+ Cost analysis report 
+ Odometer analysis report 
+ Payroll 
+ Contracts 
+ Salaries 
+ Work entries 
+ Working schedules 
+ Time off to report 
+ Salary adjustments 
+ Payslips 
+ Pay runs 
+ Commissions 
+ Headcount report 
+ Work entry analysis 
+ Payroll localizations 
+ Australia 
+ Belgium 
+ Egypt 
+ Hong Kong 
+ India 
+ Jordan 
+ Kenya 
+ Mexico 
+ Saudi Arabia 
+ Türkiye 
+ United Arab Emirates 
+ United States 
+ Employment Hero Payroll 
+ Time off 
+ Time off types 
+ Accrual plans 
+ Public holidays 
+ Mandatory days 
+ Allocations 
+ Request time off 
+ My time 
+ Management 
+ Reporting 
+ Recruitment 
+ Job positions 
+ Post job positions 
+ Recruitment flow 
+ Add applicants 
+ Schedule interviews 
+ Offer job positions 
+ Refuse applicants 
+ Application analysis 
+ Source analysis 
+ Hiring velocity 
+ Team performance 
+ Referrals 
+ Share job positions 
+ Referral points 
+ Rewards 
+ Alerts 
+ Employees referral analysis 
+ Rewards report 
+ Points report 
+ Lunch 
+ Vendors 
+ Products 
+ Orders 
+ Manage user accounts 
+ Lunch management 
+ Marketing 
+ Email Marketing 
+ Mailing lists 
+ Manage unsubscriptions (blacklist) 
+ Lost leads reactivation email 
+ Analyze metrics 
+ SMS Marketing 
+ Basic SMS setup 
+ Create SMS messages 
+ SMS analysis 
+ SMS campaign settings 
+ Mailing lists and blacklists 
+ SMS Pricing and FAQ 
+ SMS via Twilio 
+ Social Marketing 
+ Social posts 
+ Social marketing campaigns 
+ Marketing Automation 
+ Audience targeting 
+ Campaign workflow activities 
+ Testing/running campaigns 
+ Campaign metrics 
+ Campaign templates 
+ Double Opt-in 
+ Events 
+ Setup 
+ Create events 
+ Event templates 
+ Promote and monetize 
+ Sell event tickets 
+ Generate leads from events 
+ Event sponsors 
+ Event booths 
+ Attendee experience 
+ Multiple slots 
+ Event tracks 
+ Talks, proposals, and agenda 
+ Registration Desk 
+ Reporting 
+ Revenues report 
+ Attendees report 
+ Marketing Card 
+ Surveys 
+ Create surveys 
+ Scoring surveys 
+ Create questions 
+ Live Session surveys 
+ Survey analysis 
+ Services 
+ Project 
+ Project management 
+ Project dashboard 
+ Project profitability 
+ Project milestones 
+ Project templates 
+ Task management 
+ Task stages and statuses 
+ Task creation 
+ Recurring tasks 
+ Sub-tasks 
+ Task dependencies 
+ Timesheets 
+ Timesheet billing rates and leaderboard 
+ Time off entries 
+ Planning 
+ Field Service 
+ Creating field service tasks 
+ Product management 
+ Planning an itinerary 
+ Worksheets 
+ Helpdesk 
+ Overview 
+ Receiving tickets 
+ Help Center 
+ Service level agreements (SLA) 
+ Reporting 
+ Customer ratings 
+ Advanced 
+ After-Sales services 
+ Close tickets 
+ Track and bill time 
+ Productivity 
+ Documents 
+ Sign 
+ Request a signature 
+ Sign a document 
+ Security and authentication 
+ Configuration 
+ Validity of electronic signatures 
+ Spreadsheet 
+ Get started 
+ Insert and link to Odoo data 
+ Insert a list 
+ Insert a pivot table 
+ Insert a chart 
+ Insert clickable links 
+ Insert financial data 
+ Work with data 
+ Pivot tables 
+ Formulas and functions 
+ Global filters 
+ Present and visualize data 
+ Charts 
+ Conditional formatting 
+ Share and collaborate 
+ Dashboards 
+ Build and customize dashboards 
+ My Dashboard 
+ Knowledge 
+ Calendar 
+ Outlook Calendar synchronization 
+ Google Calendar synchronization 
+ Appointments 
+ Create opportunities from appointments 
+ Google reserve integration 
+ Discuss 
+ Use channels for team communication 
+ Configure ICE servers with Twilio 
+ Chatter 
+ Canned responses 
+ Data Cleaning 
+ WhatsApp 
+ Phone 
+ Axivox 
+ Odoo Phone with Axivox 
+ Manage users in Axivox 
+ Voicemails and audio messages 
+ Dynamic caller ID 
+ Conference calls 
+ Dial plan basics 
+ Advanced dial plans 
+ Call queues 
+ Odoo Phone with DIDWW 
+ Odoo Phone with OnSIP 
+ Phone widget 
+ Devices and integrations 
+ Sales calls with Odoo Phone 
+ Support calls with Odoo Phone 
+ To-do 
+ AI 
+ AI API keys 
+ AI agents 
+ AI default prompts 
+ AI document sort 
+ AI fields 
+ AI live chat 
+ AI server actions 
+ AI in email templates 
+ AI voice transcription 
+ Write and improve text with AI 
+ AI in support workflows 
+ Studio 
+ Fields and widgets 
+ Views 
+ Models, modules, and apps 
+ Automation rules 
+ Webhooks 
+ PDF reports 
+ Approval rules 
+ General settings 
+ Apps and modules 
+ Users 
+ Change languages 
+ Two-factor authentication 
+ Access rights 
+ User portals 
+ Granting portal access 
+ Updating portal info 
+ Facebook sign-in authentication 
+ Google Sign-In Authentication 
+ Microsoft Azure sign-in authentication 
+ LDAP authentication 
+ Companies 
+ Multi-company 
+ Digest emails 
+ Email templates 
+ Internet of Things (IoT) 
+ IoT box 
+ Windows virtual IoT 
+ IoT system connection to Odoo 
+ Advanced 
+ Troubleshooting 
+ IoT system updates 
+ IoT box SSH connection 
+ Devices 
+ Connect a printer 
+ Connect a scale 
+ Connect a screen 
+ Connect a measurement tool 
+ Connect a camera 
+ Connect a footswitch 
+ Communication in Odoo by email 
+ Manage inbound messages 
+ Manage outbound messages 
+ Configure DNS records to send emails in Odoo 
+ Connect Microsoft Outlook 365 to Odoo using Azure OAuth 
+ Connect Gmail to Odoo using Google OAuth 
+ Mailjet API 
+ Common emailing issues and solutions 
+ Integrations 
+ Mail Plugins 
+ Outlook Plugin 
+ Gmail Plugin 
+ Unsplash 
+ Address autocomplete 
+ Geolocation 
+ Google Translate 
+ Cloud Storage 
+ Developer mode (debug mode) 
+ Offline mode 
+ Database management 
+ Hosting 
+ Odoo Online 
+ Odoo.sh 
+ Getting started 
+ Create a project 
+ Branches 
+ Builds 
+ Settings 
+ Online editor 
+ Create a module 
+ Advanced topics 
+ On-premise 
+ Packaged installers 
+ Source install 
+ Bugfix updates 
+ System configuration 
+ Email gateway 
+ Geo IP 
+ Switch from Community to Enterprise 
+ Upgrade 
+ Neutralized database 
+ Standard and extended support 
+ Odoo mobile apps 
+ Odoo.com account 
+ Developer 
+ Tutorials 
+ Setup guide 
+ Server framework 101 
+ Chapter 1: Architecture Overview 
+ Chapter 2: A New Application 
+ Chapter 3: Models And Basic Fields 
+ Chapter 4: Security - A Brief Introduction 
+ Chapter 5: Finally, Some UI To Play With 
+ Chapter 6: Basic Views 
+ Chapter 7: Relations Between Models 
+ Chapter 8: Computed Fields And Onchanges 
+ Chapter 9: Ready For Some Action? 
+ Chapter 10: Constraints 
+ Chapter 11: Add The Sprinkles 
+ Chapter 12: Inheritance 
+ Chapter 13: Interact With Other Modules 
+ Chapter 14: A Brief History Of QWeb 
+ Chapter 15: The final word 
+ Discover the web framework 
+ Chapter 1: Owl components 
+ Chapter 2: Build a dashboard 
+ Define module data 
+ Restrict access to data 
+ Safeguard your code with unit tests 
+ Write importable modules 
+ Reuse code with mixins 
+ Build PDF Reports 
+ Build a website theme 
+ Chapter 1 - Theming 
+ Chapter 2 - Build your website 
+ Chapter 3 - Customisation, Part I 
+ Chapter 4 - Customisation, Part II 
+ Chapter 5 - Dynamic templates 
+ Chapter 6 - Going live 
+ How-to guides 
+ Write lean easy-to-maintain CSS 
+ Customize a field 
+ Customize a view type 
+ Create a client action 
+ Create a standalone Owl application 
+ Use Owl components on the portal and website 
+ Website themes 
+ Setup 
+ Theming 
+ Layout 
+ Navigation 
+ Pages 
+ Media 
+ Building blocks 
+ Shapes 
+ Gradients 
+ Animations 
+ Forms 
+ Translations 
+ Going live 
+ Multi-company Guidelines 
+ Create customized reports 
+ Accounting localization 
+ Translating Modules 
+ Connect with a device 
+ Upgrade a customized database 
+ Reference 
+ Server framework 
+ ORM API 
+ Changelog 
+ Data Files 
+ Actions 
+ QWeb Reports 
+ Module Manifests 
+ Security in Odoo 
+ Performance 
+ Testing Odoo 
+ Web Controllers 
+ Mixins and Useful Classes 
+ Web framework 
+ Framework Overview 
+ Assets 
+ Javascript Modules 
+ Owl components 
+ Registries 
+ Services 
+ Hooks 
+ Patching code 
+ Error handling 
+ Javascript Reference 
+ Mobile JavaScript 
+ QWeb Templates 
+ Odoo Editor 
+ JavaScript Unit Testing 
+ HOOT 
+ Web test helpers 
+ Mock server 
+ User interface 
+ View records 
+ View architectures 
+ SCSS inheritance 
+ UI icons 
+ Standard modules 
+ Accounting 
+ Account Tag 
+ Account 
+ Fiscal Position 
+ Account Group 
+ Report 
+ Report Line 
+ Taxes 
+ Tax Repartitions 
+ Payment 
+ Payment Method 
+ Payment Provider 
+ Payment Token 
+ Payment Transaction 
+ Command-line interface (CLI) 
+ Upgrades 
+ Upgrade scripts 
+ Upgrade utils 
+ External JSON-2 API 
+ External RPC API 
+ Extract API 
+ Contributing 
+ Development 
+ Coding guidelines 
+ Git guidelines 
+ Documentation 
+ Content guidelines 
+ RST guidelines and cheat sheet 
+ docs 
+ Try Odoo for FREE 
+ EN 
+ AR 
+ DE 
+ ES 
+ ES (LATAM) 
+ FR 
+ ID 
+ IT 
+ JA 
+ KR 
+ NL 
+ PT 
+ RO 
+ SV 
+ TH 
+ VI 
+ ZH (CN) 
+ ZH (TW) 
+ Odoo 19 
+ Master 
+ Odoo 20 
+ Odoo 19.4 
+ Odoo 18 
+ Odoo 17 
+ Odoo 16 
+ Odoo 15 
+ Odoo 14 
+ Navigation 
+ index 
+ modules | 
+ next | 
+ previous | 
+ Odoo 19.0 documentation » 
+ Developer » 
+ Reference » 
+ External JSON-2 API 
+ External JSON-2 API ¶ 
+ New in version 19.0. 
+ Odoo is usually extended internally via modules, but many of its features and all of its data are
+also available externally for analysis or integration with various other softwares. Part of the
+ Models API is easily available over HTTP via the /json/2 endpoint. 
+Tip The actual models, fields and methods available are specific to every database and can be
+consulted on their /doc page. 
+Note Access to data via the external API is only available on Custom Odoo pricing plans. Access to
+the external API is not available on One App Free or Standard plans. For more information
+visit the Odoo pricing page or reach out to your Customer
+Success Manager. 
+ API ¶ 
+ Request ¶ 
+ Post a JSON object at the /json/2/<model>/<method> URL. 
+ HTTP Headers 
+ Host 
+ Required, the hostname of the server. 
+ Autorization 
+ Required, bearer followed by an API key . 
+ Content-Type 
+ Required, application/json , a charset is recommended. 
+ X-Odoo-Database 
+ Optional, the name of the database to connect to. 
+ User-Agent 
+ Recommended, the name of your software. 
+ URL Path 
+ model 
+ Required, the technical model name. 
+ method 
+ Required, the method to execute. 
+ Body JSON object 
+ ids 
+ An array of record ids on which to execute the method. Empty or omitted when calling an
+ @api.model -decorated method. 
+ context 
+ Optional, an object of additional values. e.g. {"lang": "en_US"} . 
+ param 
+ As many time as needed, the method’s parameters. 
+Example POST /json/2/res.partner/search_read HTTP / 1.1 
+ Host : mycompany.example.com 
+ X-Odoo-Database : mycompany 
+ Authorization : bearer 6578616d706c65206a736f6e20617069206b6579 
+ Content-Type : application/json; charset=utf-8 
+ User-Agent : mysoftware python-requests/2.25.1 
+ { 
+ "context" : { 
+ "lang" : "en_US" 
+ }, 
+ "domain" : [ 
+ [ "name" , "ilike" , "%deco%" ], 
+ [ "is_company" , "=" , true ] 
+ ], 
+ "fields" : [ "name" ] 
+ } 
+ Response ¶ 
+ In case of success , a 200 status with the JSON-serialized return value of the called method
+in the body. 
+Example HTTP / 1.1 200 OK 
+ Content-Type : application/json; charset=utf-8 
+ [ 
+ { "id" : 25 , "name" : "Deco Addict" } 
+ ] 
+ In case of error , a 4xx / 5xx status with a JSON-serialized error object in the body. 
+ name 
+ The fully qualified name of the Python exception that occured. 
+ message 
+ The exception message, usually the same as arguments[0] . 
+ arguments 
+ All the exception arguments. 
+ context 
+ The context used by the request. 
+ debug 
+ The exception traceback, for debugging purpose. 
+Example 
+ HTTP Debug HTTP / 1.1 401 Unauthorized 
+ Content-Type : application/json; charset=utf-8 
+ { 
+ "name" : "werkzeug.exceptions.Unauthorized" , 
+ "message" : "Invalid apikey" , 
+ "arguments" : [ "Invalid apikey" , 401 ], 
+ "context" : {}, 
+ "debug" : "Traceback (most recent call last):\n File \"/opt/Odoo/community/odoo/http.py\", line 2212, in _transactioning\n return service_model.retrying(func, env=self.env)\n File \"/opt/Odoo/community/odoo/service/model.py\", line 176, in retrying\n result = func()\n File \"/opt/Odoo/community/odoo/http.py\", line 2177, in _serve_ir_http\n self.registry['ir.http']._authenticate(rule.endpoint)\n File \"/opt/Odoo/community/odoo/addons/base/models/ir_http.py\", line 274, in _authenticate\n cls._authenticate_explicit(auth)\n File \"/opt/Odoo/community/odoo/addons/base/models/ir_http.py\", line 283, in _authenticate_explicit\n getattr(cls, f'_auth_method_{auth}')()\n File \"/opt/Odoo/community/odoo/addons/base/models/ir_http.py\", line 240, in _auth_method_bearer\n raise werkzeug.exceptions.Unauthorized(\nwerkzeug.exceptions.Unauthorized: 401 Unauthorized: Invalid apikey\n" 
+ } 
+ Traceback ( most recent call last ): 
+ File "/opt/Odoo/community/odoo/http.py" , line 2212 , in _transactioning 
+ return service_model . retrying ( func , env = self . env ) 
+ File "/opt/Odoo/community/odoo/service/model.py" , line 176 , in retrying 
+ result = func () 
+ File "/opt/Odoo/community/odoo/http.py" , line 2177 , in _serve_ir_http 
+ self . registry [ 'ir.http' ] . _authenticate ( rule . endpoint ) 
+ File "/opt/Odoo/community/odoo/addons/base/models/ir_http.py" , line 274 , in _authenticate 
+ cls . _authenticate_explicit ( auth ) 
+ File "/opt/Odoo/community/odoo/addons/base/models/ir_http.py" , line 283 , in _authenticate_explicit 
+ getattr ( cls , f '_auth_method_ { auth } ' )() 
+ File "/opt/Odoo/community/odoo/addons/base/models/ir_http.py" , line 240 , in _auth_method_bearer 
+ raise werkzeug . exceptions . Unauthorized ( 
+ werkzeug . exceptions . Unauthorized : 401 Unauthorized : Invalid apikey 
+ Configuration ¶ 
+ API Keys ¶ 
+ Manual Key Generation ¶ 
+ An API key must be set in the Authorization request header, as a bearer token. 
+ Create a new API key for a user via Preferences ‣ Account Security ‣
+New API Key . 
+ Both a description and a duration are needed to create a new API key. The description makes it
+possible to identify the key, and to determine later whether the key is still in use or should be
+removed. The duration determines the lifetime of the key, after which the key becomes invalid. It is
+recommended to set a short duration (typically one day) for interactive usage. For security reasons,
+it is not possible to create keys that last for more than three months. This means that long lasting
+keys must be rotated at least once every three months. 
+ The Generate Key button creates a strong 160-bits random key. The key value is displayed
+only once during creation and cannot be retrieved later. Copy the key immediately and store it
+securely. If the key is compromised or lost, delete it immediately and generate a new one. 
+ Please refer to OWASP’s Secrets Management Cheat Sheet 
+for further guidance on the management of API keys. 
+ Programmatic Key Management ¶ 
+ Odoo provides RPC methods to generate and revoke API keys programmatically. 
+ Prerequisites ¶ 
+ By default, programmatic API key management is restricted to users with the Settings 
+administration access right. 
+ To allow other users to manage API keys programmatically, navigate to
+ Settings ‣ Technical ‣ System Parameters and set the parameter
+ base.enable_programmatic_api_keys to True . 
+ Key Generation ¶ 
+ API keys can be generated with res.users.apikeys.generate() . 
+ The method accepts the following parameters: 
+ key (string): an existing valid API key 
+ scope (string or null ): the scope assigned to the new key 
+ name (string): a human-readable label 
+ expiration_date (string): the expiration date formatted as ISO 8601
+(e.g. "2026-05-19" ) 
+ A scope restricts where an API key can be used. 
+ The rpc scope is the generic scope used for RPC access through controllers with auth='bearer' . 
+ The new key should generally use the same scope as the existing key. However, it is possible to create
+a scoped key from an unscoped key when needed. Unscoped keys use null as their scope value
+( None in Python). 
+ The expiration date is validated against the maximum API key duration allowed by the roles assigned
+to the user. 
+ Use shorter expiration periods for high-privilege or externally exposed integrations, and longer
+periods only for tightly controlled internal systems. 
+Example 
+ Python JavaScript Bash import requests 
+ API_KEY = ... # get it from a secure location 
+ res_apikey = requests . post ( 
+ f "https://mycompany.example.com/json/2/res.users.apikeys/generate" , 
+ headers = { "Authorization" : f "bearer { API_KEY } " }, 
+ json = { 
+ "key" : API_KEY , 
+ "scope" : None , 
+ "name" : "Some service" , 
+ "expiration_date" : "2026-05-19" , 
+ }, 
+ ) 
+ res_apikey . raise_for_status () 
+ new_apikey = res_apikey . json () 
+ # store the new key securely 
+ ( async () => { 
+ const API_KEY = ; // get it from a secure location 
+ const headers = { 
+ "Content-Type" : "application/json" , 
+ "Authorization" : "bearer " + API_KEY , 
+ } 
+ const reqSearch = { 
+ method : "POST" , 
+ headers : headers , 
+ body : JSON . stringify ({ 
+ "key" : API_KEY , 
+ "scope" : null , 
+ "name" : "Some service" , 
+ "expiration_date" : "2026-05-19" , 
+ }), 
+ }; 
+ const resSearch = await fetch ( "https://mycompany.example.com/json/2/res.users.apikeys/generate" , reqSearch ); 
+ if ( ! resSearch . ok ) throw new Error ( resSearch . json ()); 
+ const new_apikey = await resSearch . json (); 
+ // store the new key securely 
+ })(); 
+ set -eu
+ API_KEY = 
+curl https://mycompany.example.com/json/2/res.users.apikeys/generate \ 
+ -X POST \ 
+ --oauth2-bearer $API_KEY \ 
+ -H "Content-Type: application/json" \ 
+ -d '{ 
+ "key": "' " $API_KEY " '", 
+ "scope": null, 
+ "name": "Some service", 
+ "expiration_date": "2026-05-19" 
+ }' \ 
+ --silent \ 
+ --fail
+ # store the new key securely 
+ The method returns the newly generated API key as a string that cannot be retrieved otherwise. 
+ By default, a user can generate up to 10 API keys programmatically. This limit can be configured with
+the system parameter base.programmatic_api_keys_limit . 
+ Attempting to exceed the configured limit fails with an HTTP 422 Unprocessable Content status
+code. 
+ Key Revocation ¶ 
+ API keys can be revoked with res.users.apikeys.revoke() . 
+ The method accepts the following parameter: 
+ key (string): the API key to revoke 
+Example 
+ Python JavaScript Bash import requests 
+ API_KEY = ... # get it from a secure location 
+ res_apikey = requests . post ( 
+ f "https://mycompany.example.com/json/2/res.users.apikeys/revoke" , 
+ headers = { "Authorization" : f "bearer { API_KEY } " }, 
+ json = { 
+ "key" : API_KEY , 
+ }, 
+ ) 
+ res_apikey . raise_for_status () 
+ ( async () => { 
+ const API_KEY = ; // get it from a secure location 
+ const headers = { 
+ "Content-Type" : "application/json" , 
+ "Authorization" : "bearer " + API_KEY , 
+ } 
+ const reqSearch = { 
+ method : "POST" , 
+ headers : headers , 
+ body : JSON . stringify ({ 
+ "key" : API_KEY , 
+ }), 
+ }; 
+ const resSearch = await fetch ( "https://mycompany.example.com/json/2/res.users.apikeys/revoke" , reqSearch ); 
+ if ( ! resSearch . ok ) throw new Error ( resSearch . json ()); 
+ })(); 
+ set -eu
+ API_KEY = 
+curl https://mycompany.example.com/json/2/res.users.apikeys/revoke \ 
+ -X POST \ 
+ --oauth2-bearer $API_KEY \ 
+ -H "Content-Type: application/json" \ 
+ -d "{\"key\": \" $API_KEY \"}" \ 
+ --silent \ 
+ --fail
+ If the key is valid, it is revoked immediately and becomes unusable for subsequent requests.
+Otherwise, the request fails with an HTTP 403 Forbidden status code. 
+ Note that the key being revoked and the one given in the Authorization header don’t need to match. A
+good practice during rotation is to authenticate with the new key to revoke the old key. 
+ Key Rotation Best Practices ¶ 
+ Rotating API keys regularly reduces the risk of unauthorized access if a key is compromised. 
+ When rotating API keys: 
+ Generate a new key before revoking the previous one. 
+ Store the new key securely before deployment. 
+ Verify that all services are using the new key. 
+ Revoke the previous key only after the transition is complete. 
+ Use expiration dates appropriate for the security requirements of the system. 
+ Prefer dedicated API keys per service or integration to simplify auditing and revocation. 
+ Access Rights ¶ 
+ The JSON-2 API uses the standard security models of Odoo . All operations
+are validated against the access rights, record rules and field accesses of the user. 
+ For interactive usage , such as discovering the API or running one-time scripts, it is fine to
+use a personal account . 
+ For extended automated usage , such as an integration with another software, it is recommended to
+create and use dedicated bot users . Using dedicated bot users has several benefits: 
+ The minimum required permissions can be granted to the bot, limiting the impact if the API key
+gets compromised. 
+ The password can be set empty to disable login/password authentication, limiting the likelihood
+of the account getting compromised. 
+ The Access Log fields use the bot account. No user is impersonalized. 
+ Database ¶ 
+ Depending on the deployment, the Host and/or X-Odoo-Database request headers might be
+required. The Host header is required by HTTP/1.1 and is needed on servers where Odoo is
+installed next to other web applications, so that a web-server/reverse-proxy is able to route the
+request to the Odoo server. The X-Odoo-Database header is required when a single Odoo server
+hosts multiple databases and the dbfilter wasn’t configured to use the Host header. 
+ Most HTTP client libraries automatically set the Host header using the connection URL. 
+ Transaction ¶ 
+ All calls to the JSON-2 endpoint run in their own SQL transaction. The transaction is committed in
+case of success and is discarded in case of error. Using the JSON-2 API, it is not possible to chain
+multiple calls inside a single transaction. It means that one must be cautious when making multiple
+consecutive calls, as the database might be modified by other concurrent transactions. This is
+especially dangerous when performing operations related to reservations, payments, and such. 
+ The solution is to always call a single method that performs all the related operations in a single
+transaction. This way, the data is guaranteed to stay consistent: either everything is done
+(success, commit), or nothing is done (error, rollback). 
+ In the ORM, the search_read method is an example of a single method that performs multiple
+operations ( search then read ) in a single transaction. If a concurrent request removes one
+of the records search retrieves, then there is a risk that subsequent calls to read fail for
+a missing record error. Such a problem cannot occur in search_read , as the system guarantees
+proper isolation between transactions. 
+ In business models, those methods are often prefixed by action_ , such as
+ sale.order ’s action_confirm method, which verifies that a sales order is valid before
+confirming it. 
+ When no method exists for a set of related operations, a new one can be created in a dedicated
+module. 
+See also 
+ Tutorial to create a module 
+ PostgreSQL - Transaction Isolation - Repeatable Read 
+ Code Example ¶ 
+ The following examples showcase how to execute two of the common ORM methods on a dummy database mycompany hosted on the dummy website
+ https://mycompany.example.com . Its dynamic documentation would be available at https://mycompany.example.com/doc . 
+ Python JavaScript Bash import requests 
+ BASE_URL = "https://mycompany.example.com/json/2" 
+ API_KEY = ... # get it from a secure location 
+ headers = { 
+ "Authorization" : f "bearer { API_KEY } " , 
+ "X-Odoo-Database" : "mycompany" , 
+ "User-Agent" : "mysoftware " + requests . utils . default_user_agent (), 
+ } 
+ res_search = requests . post ( 
+ f " { BASE_URL } /res.partner/search" , 
+ headers = headers , 
+ json = { 
+ "context" : { "lang" : "en_US" }, 
+ "domain" : [ 
+ ( "name" , "ilike" , " %d eco%" ), 
+ ( "is_company" , "=" , True ), 
+ ], 
+ }, 
+ ) 
+ res_search . raise_for_status () 
+ ids = res_search . json () 
+ res_read = requests . post ( 
+ f " { BASE_URL } /res.partner/read" , 
+ headers = headers , 
+ json = { 
+ "ids" : ids , 
+ "context" : { "lang" : "en_US" }, 
+ "fields" : [ "name" ], 
+ } 
+ ) 
+ res_read . raise_for_status () 
+ names = res_read . json () 
+ print ( names ) 
+ ( async () => { 
+ const BASE_URL = "https://mycompany.example.com/json/2" ; 
+ const API_KEY = ; // get it from a secure location 
+ const headers = { 
+ "Content-Type" : "application/json" , 
+ "Authorization" : "bearer " + API_KEY , 
+ "X-Odoo-Database" : DATABASE , 
+ } 
+ const reqSearch = { 
+ method : "POST" , 
+ headers : headers , 
+ body : JSON . stringify ({ 
+ context : { lang : "en_US" }, 
+ domain : [ 
+ [ "name" , "ilike" , "%deco%" ], 
+ [ "is_company" , "=" , true ], 
+ ], 
+ }), 
+ }; 
+ const resSearch = await fetch ( BASE_URL + "/res.partner/search_read" , reqSearch ); 
+ if ( ! resSearch . ok ) throw new Error ( resSearch . json ()); 
+ const ids = await resSearch . json (); 
+ const reqRead = { 
+ method : "POST" , 
+ headers : headers , 
+ body : JSON . stringify ({ 
+ ids : ids , 
+ context : { lang : "en_US" }, 
+ fields : [ "name" ], 
+ }), 
+ }; 
+ const resRead = await fetch ( BASE_URL + "/res.partner/search_read" , reqRead ); 
+ if ( ! resRead . ok ) throw new Error ( resRead . json ()); 
+ const names = await resRead . json (); 
+ console . log ( names ); 
+ })(); 
+ set -eu
+ DATABASE = mycompany
+ BASE_URL = https:// $DATABASE .odoo.com/json/2
+ API_KEY = 
+ ids = $( curl $BASE_URL /res.partner/search \ 
+ -X POST \ 
+ --oauth2-bearer $API_KEY \ 
+ -H "X-Odoo-Database: $DATABASE " \ 
+ -H "Content-Type: application/json" \ 
+ -d '{"context": {"lang": "en_US"}, "domain": [["name", "ilike", "%deco%"], ["is_company", "=", true]]}' \ 
+ --silent \ 
+ --fail
+ ) 
+curl $BASE_URL /res.partner/read \ 
+ -X POST \ 
+ --oauth2-bearer $API_KEY \ 
+ -H "X-Odoo-Database: $DATABASE " \ 
+ -H "Content-Type: application/json" \ 
+ -d "{\"ids\": $ids , \"context\": {\"lang\": \"en_US\"}, \"fields\": [\"name\"]}" \ 
+ --silent \ 
+ --fail-with-body
+ The above example is equivalent to running: 
+ Model = self . env [ "res.partner" ] . with_context ({ "lang" : "en_US" }) 
+ records = Model . search ([( "name" , "ilike" , " %d eco%" ), ( "is_company" , "=" , True )]) 
+ return json . dumps ( records . ids ) 
+ Then, in a new transaction: 
+ records = self . env [ "res.partner" ] . with_context ({ "lang" : "en_US" }) . browse ( ids ) 
+ names = records . read ([ "name" ]) 
+ return json . dumps ( names ) 
+ Dynamic Documentation ¶ 
+ Under construction 
+ Migrating from XML-RPC / JSON-RPC ¶ 
+ Both the XML-RPC and JSON-RPC APIs at endpoints /xmlrpc , /xmlrpc/2 and /jsonrpc are
+scheduled for removal in Odoo 22 (fall 2028). Both RPC APIs expose the three same services: common,
+db (database) and object. All three services are deprecated. 
+Note The other controllers @route(type='jsonrpc') (known until Odoo 18 as type='json' ) are not
+subject to this deprecation notice. 
+ Common service ¶ 
+ The common service defines 3 functions: 
+ version() 
+ login(db, login, password) 
+ authenticate(db, login, password, user_agent_env) 
+ The version function is replaced by the /web/version endpoint. 
+ GET /web/version HTTP / 1.1 
+ HTTP / 1.1 200 OK 
+ Content-Type : application/json 
+ { "version_info" : [ 19 , 0 , 0 , "final" , 0 , "" ], "version" : "19.0" } 
+ The two login and authenticate functions return the user ID corresponding to the user after
+a successful login. The user ID and password are necessary for subsequent RPC calls to the object 
+service. The JSON-2 API uses a different authentication scheme where neither the user ID nor the
+password are used. It is still possible to retrieve the user’s own ID by sending a JSON-2 request to
+ res.users/context_get with no ID (the current user is extracted from the API key). 
+ Database service ¶ 
+See also Database Manager Security 
+ The db service defines 13 functions: 
+ create_database(master_pwd, db_name, demo, lang, user_password, login, country_code, phone) 
+ duplicate_database(master_pwd, db_original_name, db_name, neutralize_database) 
+ drop(master_pwd, db_name) 
+ dump(master_pwd, db_name, format) 
+ restore(master_pwd, db_name, data, copy) 
+ change_admin_password(master_pwd, new_password) 
+ rename(master_pwd, old_name, new_name) 
+ migrate_databases(master_pwd, databases) 
+ db_exist(db_name) 
+ list() 
+ list_lang() 
+ list_countries(master_pwd) 
+ server_version() 
+ Many of those function are accessible via the /web/database controllers. Those controllers
+work hand-in-hand with the HTML form at /web/database/manager and are accessible via HTTP. 
+ The following controllers use the verb POST and content-type
+ application/x-www-form-urlencoded . 
+ /web/database/create takes inputs master_pwd , name , login , password ,
+ demo , lang , and phone . 
+ /web/database/duplicate takes inputs master_pwd , name , new_name , and
+ neutralize_database (not neutralized by default). 
+ /web/database/drop takes inputs master_pwd and name . 
+ /web/database/backup takes inputs master_pwd , name , and backup_format (zip by
+default), and returns the backup in the http response. 
+ /web/database/change_password takes inputs master_pwd and master_pwd_new . 
+ The following controller uses the verb POST and content-type multipart/form-data . 
+ /web/database/restore takes inputs master_pwd , name , copy (not copied by
+default) and neutralize (not neutralized by default), it takes a file input backup_file . 
+ The following controller uses the verb POST and content-type application/json-rpc . 
+ /web/database/list takes an empty JSON object as input, and returns the database list under
+the JSON response’s result entry. 
+ The remaining function are: server_version , which exists under /web/version , list_lang ,
+and list_countries , which exist via JSON-2 on the res.lang and res.country models, and
+ migrate_databases , which as non-programmable API at the moment. 
+ Object service ¶ 
+ The object service defines 2 functions: 
+ execute(db, uid, passwd, model, method, *args) 
+ execute_kw(db, uid, passwd, model, method, args, kw={}) 
+ They both give for access to all public model methods, including the generic ORM ones. 
+ Both functions are stateless. It means that the database, user ID and user password are to be
+provided for each call. The model, method and arguments must be provided, too. The execute 
+function takes as many extra positional arguments as necessary. The execute_kw function takes an
+ args list of positional arguments and an optional kw dict of keyword arguments. 
+ The records IDs are extracted from the first args . When the called method is decorated with
+ @api.model , no record ID is extracted, and args is left as-is. It is only possible to give a
+context with execute_kw , as it is extracted from the keyword argument named context . 
+Example To run the following: 
+ ( env [ 'res.partner' ] 
+ . with_user ( 2 ) # admin 
+ . with_context ( lang = 'en_US' ) 
+ . browse ([ 1 , 2 , 3 ]) 
+ . read ([ 'name' ], load = None ) 
+ ) 
+ Using XML-RPC (JSON-RPC would be similar): 
+ from xmlrpc.client import ServerProxy 
+ object = ServerProxy ( ... ) 
+ ids = [ 1 , 2 , 3 ] 
+ fields = [ 'name' ] 
+ load = None 
+ object . execute ( "database" , 2 , "admin" , "res.partner" , "read" , ids , fields , load ) 
+ object . execute ( "database" , 2 , "admin" , "res.partner" , "search" , [ 
+ ids , 
+ fields , 
+ ], { 
+ "context" : { "lang" : "en_US" }, 
+ "load" : load , 
+ }) 
+ The JSON-2 API replaces the object service with a few differences. The database must only be
+provided (via the X-Odoo-Database HTTP header) on systems where there are multiple databases
+available for a same domain. The login/password authentication scheme is replaced by an API key (via
+the Authorization: bearer HTTP header). The model and method are placed in the URL. The
+request body is a JSON object with all the methods arguments, plus ids and context . All
+the arguments are named; there is no way in JSON-2 to call a function with positional arguments. 
+Example Using JSON-2: 
+ import requests 
+ DATABSE = ... 
+ DOMAIN = ... 
+ API_KEY = "6578616d706c65206a736f6e20617069206b6579" 
+ requests . post ( 
+ f "https:// { DOMAIN } /json/2/res.partner/read" , 
+ headers = { 
+ # "X-Odoo-Database": DATABASE, # only when DOMAIN isn't enough 
+ "Authorization" : f "bearer { API_KEY } " , 
+ }, 
+ json = { 
+ "ids" : [ 1 , 2 , 3 ], 
+ "context" : { "lang" : "en_US" }, 
+ "fields" : [ "name" ], 
+ "load" : None , 
+ }, 
+ ) . json () 
+ Edit on GitHub
+ On this page 
+ External JSON-2 API 
+ API 
+ Request 
+ Response 
+ Configuration 
+ API Keys 
+ Manual Key Generation 
+ Programmatic Key Management 
+ Prerequisites 
+ Key Generation 
+ Key Revocation 
+ Key Rotation Best Practices 
+ Access Rights 
+ Database 
+ Transaction 
+ Code Example 
+ Dynamic Documentation 
+ Migrating from XML-RPC / JSON-RPC 
+ Common service 
+ Database service 
+ Object service 
+ Get Help 
+ Contact Support 
+ Ask the Odoo Community 
+ Navigation 
+ index 
+ modules | 
+ next | 
+ previous | 
+ Odoo 19.0 documentation » 
+ Developer » 
+ Reference » 
+ External JSON-2 API

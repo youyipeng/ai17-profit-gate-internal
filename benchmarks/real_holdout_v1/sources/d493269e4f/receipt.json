@@ -1,0 +1,19 @@
+{
+  "url": "https://www.freelancer.com/projects/automation/wordpress-hubspot-automation-setup",
+  "final_url": "https://www.freelancer.com/projects/automation/wordpress-hubspot-automation-setup",
+  "retrieved_at": "2026-10-07T02:57:49.040970Z",
+  "status": 200,
+  "sha256": "d7c42274e622a768e0f001f27f23d76c4235f2670c93063fa123e6c8bdaae614",
+  "id": "d493269e4f",
+  "order": 5,
+  "project_id": "40280737",
+  "title": "WordPress & HubSpot Automation Setup",
+  "source_type": "public_client_job_brief",
+  "original_excerpt": "I am generating blog posts and resource pages that will need to live on our WordPress site and feed a purposeful conversion path. Once the",
+  "brief_sha256": "98b33f002e91b76ba6dc2037f13064aa3fee5a05abb25d8cfadbf0685d3ba46a",
+  "artifact": "sources/d493269e4f/brief.txt",
+  "page_artifact": "sources/d493269e4f/page.html",
+  "extraction_artifact": "sources/d493269e4f/client-source.json",
+  "client_text_only": true,
+  "used_for_tuning_or_calibration": false
+}

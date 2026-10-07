@@ -1,0 +1,29 @@
+The project centers on tailoring our existing ERP so the HR, Inventory, and Finance modules align perfectly with the way we work.
+
+ERP Version & Platform Constraints
+- Version & Environment: Target environment is Odoo (v16 / v17) running on a self-hosted cloud VPS / [login to view URL] environment.
+- Architectural Rules: All customizations must strictly follow standard Odoo module inheritance and ORM guidelines (no modifying core source files) to maintain database integrity and ensure seamless future version upgrades.
+- Performance Boundary: Dashboard queries must rely on indexed PostgreSQL custom views or clean ORM methods to avoid slow load times on heavy transactional data ([login to view URL], [login to view URL], [login to view URL]).
+
+Hybrid Focus (40% New Feature / 60% Module Optimization):
+
+New Feature Development (40%):
+- Building the Supplier Performance Dashboard module from scratch (custom SQL data views, backend models, and front-end dashboard UI).
+
+Optimization & Customization (60%):
+- Enhancing existing native modules (HR, Inventory, and Finance) by adding custom fields, configuring automated workflow triggers, and building custom reporting templates. 
+
+Across all three areas you will:
+• Write clean server-side scripts and front-end tweaks that slot into the current ERP framework.
+• Expose or consume REST/JSON APIs where integration with third-party services is needed.
+• Build automated workflows that eliminate manual hand-offs.
+• Produce flexible reporting templates the team can edit without code.
+• Test every scenario, squash regressions, and document configuration choices, code changes, and deployment steps in clear English.
+
+Deliverables (acceptance criteria)
+1. Updated HR, Inventory, and Finance modules running in our staging environment with all enhancements enabled.  
+2. Source-controlled scripts, API connectors, and workflow definitions.  
+3. Test log proving core use-cases pass and no existing function is broken.  
+4. A concise technical handbook covering setup, maintenance, and rollback.
+
+The current instance is live, so careful version control, rollback planning, and clear communication are essential throughout the engagement.

@@ -1,0 +1,19 @@
+{
+  "url": "https://www.freelancer.com/projects/crm/hubspot-sales-workflow-automation",
+  "final_url": "https://www.freelancer.com/projects/crm/hubspot-sales-workflow-automation",
+  "retrieved_at": "2026-10-07T02:57:43.719618Z",
+  "status": 200,
+  "sha256": "698e6296a3654cf3d3ec6f88c4e4ac960858d44774a63d5257a69835266303cc",
+  "id": "a1e857fbc6",
+  "order": 3,
+  "project_id": "40131114",
+  "title": "HubSpot Sales Workflow Automation",
+  "source_type": "public_client_job_brief",
+  "original_excerpt": "My Sales Professional portal is partly automated already, but the current workflows are a patchwork of quick fixes. I now want the entire sales sequence",
+  "brief_sha256": "4aec2bc73cea38ab0c31f6e0b80e2efe230a5f58b656de8633e00436edf80897",
+  "artifact": "sources/a1e857fbc6/brief.txt",
+  "page_artifact": "sources/a1e857fbc6/page.html",
+  "extraction_artifact": "sources/a1e857fbc6/client-source.json",
+  "client_text_only": true,
+  "used_for_tuning_or_calibration": false
+}

@@ -1,0 +1,19 @@
+{
+  "url": "https://www.freelancer.com/projects/linux/hosting-setting-with-white-label",
+  "final_url": "https://www.freelancer.com/projects/linux/hosting-setting-with-white-label",
+  "retrieved_at": "2026-10-07T02:58:09.480646Z",
+  "status": 200,
+  "sha256": "6f9bb5e868499219f097b45362cdb06ced4391a1de629cdc9c60028e4d4b561b",
+  "id": "6a3f84f043",
+  "order": 17,
+  "project_id": "36909769",
+  "title": "Hosting and Setting up N8N With White Label",
+  "source_type": "public_client_job_brief",
+  "original_excerpt": "We are looking for someone who can host and set up N8N on our Virtual server with HTTPs and PostgreSQL. We need an overview of",
+  "brief_sha256": "3b3ffd3dbf523ebdba256fb229a74a5a054efabb19f2a74b7a5312f4598d4d5d",
+  "artifact": "sources/6a3f84f043/brief.txt",
+  "page_artifact": "sources/6a3f84f043/page.html",
+  "extraction_artifact": "sources/6a3f84f043/client-source.json",
+  "client_text_only": true,
+  "used_for_tuning_or_calibration": false
+}

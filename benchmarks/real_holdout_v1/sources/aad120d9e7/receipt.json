@@ -1,0 +1,19 @@
+{
+  "url": "https://www.freelancer.com/projects/automation/end-end-system-automation",
+  "final_url": "https://www.freelancer.com/projects/automation/end-end-system-automation",
+  "retrieved_at": "2026-10-07T02:58:01.842144Z",
+  "status": 200,
+  "sha256": "942ee588ef7a4987e3f585e43d0dbce6633cf2e99c79a8ddb79655791cc26cf1",
+  "id": "aad120d9e7",
+  "order": 12,
+  "project_id": "40124954",
+  "title": "End-to-End System Automation",
+  "source_type": "public_client_job_brief",
+  "original_excerpt": "I’m ready to move several routine processes in my organisation from manual handling to a fully automated, integrated workflow. I already have the core systems",
+  "brief_sha256": "616f25b43cac9c417012c6c05fe47e7621a630d23706417edf737b12aef7673d",
+  "artifact": "sources/aad120d9e7/brief.txt",
+  "page_artifact": "sources/aad120d9e7/page.html",
+  "extraction_artifact": "sources/aad120d9e7/client-source.json",
+  "client_text_only": true,
+  "used_for_tuning_or_calibration": false
+}

@@ -1,0 +1,19 @@
+{
+  "url": "https://www.freelancer.com/projects/api/erp-invoicing-billing-integration",
+  "final_url": "https://www.freelancer.com/projects/api/erp-invoicing-billing-integration",
+  "retrieved_at": "2026-10-07T02:57:56.289673Z",
+  "status": 200,
+  "sha256": "c9832a2a8ce37061c591e0787eb06f063262e9748e35b4ed410ce7b9d1cd2645",
+  "id": "87e6bbaff9",
+  "order": 10,
+  "project_id": "40464013",
+  "title": "ERP Invoicing & Billing Integration",
+  "source_type": "public_client_job_brief",
+  "original_excerpt": "I want to consolidate the way we book bills and issue invoices by introducing an ERP module focused solely on accounting and finance. Right now",
+  "brief_sha256": "79499c01e9f96dc1885e9a05717aad70429af21e2cce410f0f32108b3baa19b0",
+  "artifact": "sources/87e6bbaff9/brief.txt",
+  "page_artifact": "sources/87e6bbaff9/page.html",
+  "extraction_artifact": "sources/87e6bbaff9/client-source.json",
+  "client_text_only": true,
+  "used_for_tuning_or_calibration": false
+}

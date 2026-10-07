@@ -1,0 +1,19 @@
+{
+  "url": "https://www.freelancer.com/projects/api-integration/secure-commerce-payment-integration",
+  "final_url": "https://www.freelancer.com/projects/api-integration/secure-commerce-payment-integration",
+  "retrieved_at": "2026-10-07T02:57:56.489051Z",
+  "status": 200,
+  "sha256": "058e93259f577cfd8b29e56aae8a7c220b6b3bf86e09c2d7ce308b5e5abcb778",
+  "id": "d86d4bfbaf",
+  "order": 8,
+  "project_id": "40742817",
+  "title": "Secure E-commerce Payment Integration",
+  "source_type": "public_client_job_brief",
+  "original_excerpt": "I run an e-commerce site that is ready to launch, but I still need a seamless, fully secure payment solution put in place. Your task",
+  "brief_sha256": "6eca12b2b4a1a71ae41a64eefab41efe9237615ac5c166d75628a06ab949466b",
+  "artifact": "sources/d86d4bfbaf/brief.txt",
+  "page_artifact": "sources/d86d4bfbaf/page.html",
+  "extraction_artifact": "sources/d86d4bfbaf/client-source.json",
+  "client_text_only": true,
+  "used_for_tuning_or_calibration": false
+}

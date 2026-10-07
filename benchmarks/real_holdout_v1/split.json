@@ -1,0 +1,27 @@
+{
+  "primary": [
+    "e2c5b183b4",
+    "37e1cbff10",
+    "cf0a763171",
+    "b9232668a0",
+    "d86d4bfbaf",
+    "87e6bbaff9",
+    "aad120d9e7",
+    "55ca464706",
+    "38417b2761",
+    "71e21ae89d"
+  ],
+  "reserve": [
+    "f318b65f07",
+    "a1e857fbc6",
+    "d493269e4f",
+    "28c362b15d",
+    "bf497318e4",
+    "40e5f1d651",
+    "91065deb7b",
+    "a637ad2c79",
+    "6a3f84f043",
+    "f753d4c79e"
+  ],
+  "assignment": "fixed collection-order parity before labels and predictions"
+}

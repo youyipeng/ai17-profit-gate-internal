@@ -1,0 +1,19 @@
+{
+  "url": "https://www.freelancer.com/projects/ai-development/full-stack-developer-for-freelancer-40298272",
+  "final_url": "https://www.freelancer.com/projects/ai-development/full-stack-developer-for-freelancer-40298272",
+  "retrieved_at": "2026-10-07T02:58:09.442511Z",
+  "status": 200,
+  "sha256": "3fa4f8074c4849730c7555e6bccc8953041770debc380285e11a8bd6e9508fac",
+  "id": "38417b2761",
+  "order": 16,
+  "project_id": "40298272",
+  "title": "Full-Stack AI Developer for Freelancer Gateway - 13/03/2026 14:44 EDT",
+  "source_type": "public_client_job_brief",
+  "original_excerpt": "Role and Objective: Act as an expert Full-Stack AI Developer. Your objective is to architect an Autonomous AI Intermediary that serves as a neutral, intelligent",
+  "brief_sha256": "65521a0f2300b99b01027e59b936e59dfa039e901755f167fbce83125a682f0f",
+  "artifact": "sources/38417b2761/brief.txt",
+  "page_artifact": "sources/38417b2761/page.html",
+  "extraction_artifact": "sources/38417b2761/client-source.json",
+  "client_text_only": true,
+  "used_for_tuning_or_calibration": false
+}

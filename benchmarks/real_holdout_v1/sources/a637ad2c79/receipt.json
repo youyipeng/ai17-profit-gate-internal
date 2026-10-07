@@ -1,0 +1,19 @@
+{
+  "url": "https://www.freelancer.com/projects/ai-hw-sw/comprehensive-hipaa-compliant-telehealth",
+  "final_url": "https://www.freelancer.com/projects/ai-hw-sw/comprehensive-hipaa-compliant-telehealth",
+  "retrieved_at": "2026-10-07T02:58:02.649235Z",
+  "status": 200,
+  "sha256": "87cb054923aff7d9e985d723df5882adfcabeec4909d9df4f09ed9bb6ed942e2",
+  "id": "a637ad2c79",
+  "order": 15,
+  "project_id": "39571943",
+  "title": "Comprehensive HIPAA-compliant Telehealth Software",
+  "source_type": "public_client_job_brief",
+  "original_excerpt": "I need a robust practice management software for our telehealth services. This platform must ensure HIPAA compliance and incorporate the following critical features: - AI",
+  "brief_sha256": "650e95ed781f83c055558fd5bd6edac5a11850433ca2eb2dfac4abac8671bdd1",
+  "artifact": "sources/a637ad2c79/brief.txt",
+  "page_artifact": "sources/a637ad2c79/page.html",
+  "extraction_artifact": "sources/a637ad2c79/client-source.json",
+  "client_text_only": true,
+  "used_for_tuning_or_calibration": false
+}

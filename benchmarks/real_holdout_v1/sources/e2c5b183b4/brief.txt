@@ -1,0 +1,18 @@
+I'm seeking an expert to automate tasks on WhatsApp via a desktop application. The automation should be fully functional with no user interaction required. 
+
+Key tasks to automate:
+- Sending bulk messages
+- Auto-replying to messages
+- Extracting contact information
+- Expert in using advanced flows
+- Ensure to get approval for message tenplate
+- Automate full business life cycle
+- Expert in integrators
+
+Ideal skills and experience:
+- Proficiency in WhatsApp automation tools
+- Experience with desktop application development
+- Strong understanding of automation workflows
+- Prior experience in similar automation projects
+
+Please provide a portfolio or examples of previous work.

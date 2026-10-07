@@ -1,0 +1,19 @@
+{
+  "url": "https://www.freelancer.com/projects/stripe/urgent-stripe-integration-for-react",
+  "final_url": "https://www.freelancer.com/projects/stripe/urgent-stripe-integration-for-react",
+  "retrieved_at": "2026-10-07T02:57:48.866117Z",
+  "status": 200,
+  "sha256": "3387c37455bc3e2104c68510ea7efa480b95b4881e991f478a43d0c7bac7b640",
+  "id": "28c362b15d",
+  "order": 7,
+  "project_id": "40733859",
+  "title": "Urgent Stripe Integration for React",
+  "source_type": "public_client_job_brief",
+  "original_excerpt": "My custom-built React application needs Stripe integrated right away so users can submit payments confidently and I can receive the events I need for fulfilment",
+  "brief_sha256": "3e474c990ca3765f1f194337ccc5617be3594cb240fdab94583482651fee13c9",
+  "artifact": "sources/28c362b15d/brief.txt",
+  "page_artifact": "sources/28c362b15d/page.html",
+  "extraction_artifact": "sources/28c362b15d/client-source.json",
+  "client_text_only": true,
+  "used_for_tuning_or_calibration": false
+}

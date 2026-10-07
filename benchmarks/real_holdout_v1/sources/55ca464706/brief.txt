@@ -1,0 +1,12 @@
+I am looking for a UiPath developer to train a bot to interact with a legacy Windows-based Pharmacy Management System (PMR). We have a pharmacy trial ready.
+
+Key Task: The goal is to see if a UiPath bot can take a Patient Name and DOB from a simple Excel sheet, search for that patient in a legacy desktop application (the PMR), and extract the value of the 'Prescription Date' field
+
+Requirements:
+
+Expert in UiPath AI Computer Vision.
+Experience with Legacy/Desktop applications (no API).
+Knowledge of OCR for data extraction.
+Ability to work via remote desktop (VPN) to the pharmacy PC.
+
+Deliverable: A working "Search and Retrieve" workflow that can be triggered by an external command.

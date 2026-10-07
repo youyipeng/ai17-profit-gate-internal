@@ -1,0 +1,19 @@
+{
+  "url": "https://www.freelancer.com/projects/artificial-intelligence/erp-modules-customization-automation",
+  "final_url": "https://www.freelancer.com/projects/artificial-intelligence/erp-modules-customization-automation",
+  "retrieved_at": "2026-10-07T02:57:56.255122Z",
+  "status": 200,
+  "sha256": "dfad3b6266c6dde7bfa0cdaa2c5684ad6912c859bace40aff74f6f363e2cc211",
+  "id": "40e5f1d651",
+  "order": 11,
+  "project_id": "40640125",
+  "title": "ERP Modules Customization & Automation",
+  "source_type": "public_client_job_brief",
+  "original_excerpt": "The project centers on tailoring our existing ERP so the HR, Inventory, and Finance modules align perfectly with the way we work. ERP Version &",
+  "brief_sha256": "f0fb94f4b2ed49f5e122bd5aff9f8e14be451fa54503f6f310cf030c3a6e1ff7",
+  "artifact": "sources/40e5f1d651/brief.txt",
+  "page_artifact": "sources/40e5f1d651/page.html",
+  "extraction_artifact": "sources/40e5f1d651/client-source.json",
+  "client_text_only": true,
+  "used_for_tuning_or_calibration": false
+}

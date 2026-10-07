@@ -1,0 +1,13 @@
+I am generating blog posts and resource pages that will need to live on our WordPress site and feed a purposeful conversion path. Once the pieces are online, every enquiry form submission flows straight into HubSpot. We then need to move contacts through three concise automated journeys—one for prospective members, one for funding partners, and one for general supporters of our mission.
+
+Here’s how I picture the flow:
+
+• Publish the supplied posts and resource pages, formatting them for maximum readability and adding clear calls-to-action that point to a HubSpot-connected form.  
+• Configure the integration so form data is captured in HubSpot without duplicates or data loss.  
+• Build the segmentation framework: lists by interest area, engagement level, and demographic information.  
+• Design and activate three nurture workflows (welcome email series, internal notifications, task creation, basic lead scoring) that shift contacts toward membership, funding partnership, or advocate for our mission.  
+• Provide brief documentation so I can tweak copy or add new emails later.
+
+Everything should stay inside standard WordPress and native HubSpot tools—no custom plugins unless necessary. When the job is complete, I’ll test each pathway; a contact in the right segment receiving the right series will count as acceptance.
+
+If this end-to-end setup sounds straightforward to you, let’s get started.
