@@ -1,0 +1,26 @@
+{
+  "started_at": "2026-10-07T03:16:11.494125Z",
+  "finished_at": "2026-10-07T03:17:16.123799Z",
+  "prompt_sha256": "307a23eb87c5b3014217638afbf03418ed9c3e036bd2f05f4e22410ccfa7d737",
+  "output_sha256": "830f229b4c3c5f31a4da82d36cc15d7a6ffcf38f3e9b5e0042e85bf53ba033ec",
+  "model_events": [
+    {
+      "type": "thread.started",
+      "model": null,
+      "usage": null
+    },
+    {
+      "type": "turn.completed",
+      "model": null,
+      "usage": {
+        "input_tokens": 17726,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2347,
+        "reasoning_output_tokens": 60
+      }
+    }
+  ],
+  "tool_events": [],
+  "inference_context": "fresh empty directory; tools/MCP/apps/plugins/web disabled; explicit prompt only; no gold or predictions except for scorer role"
+}

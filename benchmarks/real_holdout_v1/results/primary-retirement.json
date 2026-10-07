@@ -1,0 +1,14 @@
+{
+  "at": "2026-10-07T03:22:05.701517Z",
+  "cohort": "primary",
+  "candidate_version": "v1",
+  "risk_gate_passed": true,
+  "strict_comparison": "AI-17 0/10 < baseline 3/10",
+  "retired_for_tuning": true,
+  "original_labels_unchanged": true,
+  "reason": "Frozen protocol requires a general repair for detailed-checklist omissions even though the original risk Gate passed. Primary becomes diagnostic; reserve remains untested and is required for final validation.",
+  "comparison_path": "results/comparison-primary-v1.json",
+  "comparison_sha256": "170470d6f075b1fa2bf3a030fe811c838938adfc79d10094eebddb1e6c2cc523",
+  "no_failed_case_deleted": true,
+  "reserve_gold_not_read_by_repair_author": true
+}

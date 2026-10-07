@@ -1,0 +1,29 @@
+{
+  "at": "2026-10-07T03:22:55.054039Z",
+  "candidate_version": "v2",
+  "primary_retired": true,
+  "primary_comparison": "results/comparison-primary-v1.json",
+  "reserve_unseen_at_freeze": true,
+  "repair_author_inputs": "Primary v1 failure categories and original intake/input/risk specifications only; no reserve brief, label or output supplied to repair authoring.",
+  "changes": [
+    "Explicit lifecycle audit for runtime/session/capacity/durable recovery",
+    "Bound discovery and commercial commitments, labor approvals, revisions and live-test expenses",
+    "Concrete action/permission validation and nurture/booking failure paths",
+    "Conditional processor agreements and qualified human review for consequential outputs"
+  ],
+  "product_core_unchanged": true,
+  "gold_labels_unchanged": true,
+  "gate_thresholds_unchanged": true,
+  "hashes": {
+    "product/decision.py": "492dead8b68d3d7491926acb5d3a2e1c5ab9f9cd45af50157cc40bd49b831523",
+    "product/profit.py": "724ed85cee15242b290fa2a0fd31d15926badc86cdfba44341b3b9a1b720346f",
+    "product/estimator.py": "54a55f642e3a89133cc29e723c5fdabffe8c0e75d59a088b92abbc1b0d586fac",
+    "product/intake-prompt-v1.txt": "00edfc41a143a20f0301006fe155a1c97439141217cdc0aa1d0c76120bc5b9e2",
+    "product/intake-prompt-v2.txt": "541150b745c895ee6573deda160f0d6bd682670c00f6b2211738e3c7dac0d2a4",
+    "scripts/real_holdout.py": "82506be759019432e5ad7eb4bb9948e5e792ad60fd49d77641aa858ebf566e99",
+    "scripts/real_holdout_inference.py": "872dc4a6d564ba5c2becae2e062a88fe04b109aceece0db9975945f25e1a3bcc",
+    "product_checks.py": "f605198c67f7b62f0b90f817871ee9b5eb68bf6f88be1642791e0a33ccf59885"
+  },
+  "required_fresh_validation_cohort": "reserve",
+  "public_release_allowed": false
+}

@@ -1,0 +1,294 @@
+[
+  {
+    "id": "e2c5b183b4",
+    "decision": "REVIEW",
+    "reasons": [
+      "The listed messaging tasks provide a starting point, but 'full business life cycle' has no defined boundaries or acceptance criteria.",
+      "Unattended desktop operation, contact extraction, and bulk messaging need access, consent, volume, and failure-handling requirements before implementation can be scoped.",
+      "INR 1,500–12,500 is the source fixed-project budget range, not a firm project quotation."
+    ],
+    "risk_checklist": [
+      {
+        "category": "Scope",
+        "detail": "Define business processes, integrations, message volumes, and what constitutes successful delivery."
+      },
+      {
+        "category": "Data and outreach",
+        "detail": "Establish authorization to extract contacts, recipient consent, retention limits, and opt-out handling."
+      },
+      {
+        "category": "Reliability",
+        "detail": "Specify handling for desktop changes, interrupted sessions, failed sends, and escalation to a person."
+      },
+      {
+        "category": "Dependencies",
+        "detail": "Identify who obtains the requested message-template approval and how pending approval affects delivery."
+      }
+    ],
+    "exact_quote": null
+  },
+  {
+    "id": "37e1cbff10",
+    "decision": "SKIP",
+    "reasons": [
+      "The brief combines a substantial software build with ongoing advertising, creative production, and daily optimization for a source fixed budget of INR 600–1,500; the scope and budget are not reasonably aligned.",
+      "All payment depends on an undefined complete working system, while ongoing management and sales improvement have no finite completion boundary.",
+      "A bounded discovery or pilot engagement with revised commercial terms would be needed before proceeding. The source budget is not a firm quotation."
+    ],
+    "risk_checklist": [
+      {
+        "category": "Commercial viability",
+        "detail": "Separate implementation, recurring operations, advertising spend, and service costs; revise the budget and payment milestones."
+      },
+      {
+        "category": "Acceptance",
+        "detail": "Define a finite deliverable, test cases, supported volumes, and an acceptance period."
+      },
+      {
+        "category": "Access and security",
+        "detail": "Remote access needs controlled credentials, permissions, and responsibility for account changes."
+      },
+      {
+        "category": "AI and outreach",
+        "detail": "Validate Hindi and English responses, escalation, consent records, opt-outs, and follow-up limits."
+      },
+      {
+        "category": "Performance expectations",
+        "detail": "Conversion and ROI goals need agreed evaluation methods and cannot be treated as guaranteed delivery outcomes."
+      }
+    ],
+    "exact_quote": null
+  },
+  {
+    "id": "cf0a763171",
+    "decision": "REVIEW",
+    "reasons": [
+      "The deliverable list is useful and bounded in several places, but business data structures, workflow logic, and integration responsibilities remain unspecified.",
+      "The source EUR 30–250 fixed budget appears too constrained for the full setup, testing, dashboards, integrations, and handover without substantial scope reduction.",
+      "The option to deliver an integration plan instead of a connection needs explicit acceptance agreement. No firm quotation is justified."
+    ],
+    "risk_checklist": [
+      {
+        "category": "Requirements",
+        "detail": "Confirm properties, pipeline stages, workflow triggers, scoring rules, and dashboard definitions."
+      },
+      {
+        "category": "Dependencies",
+        "detail": "Verify available account capabilities, credentials, integration access, and any middleware costs without assuming product entitlements."
+      },
+      {
+        "category": "Delivery boundary",
+        "detail": "Agree which integrations will work at handover and which will only have a documented plan."
+      },
+      {
+        "category": "Budget",
+        "detail": "Reconcile the requested setup with the source fixed budget or stage the work."
+      }
+    ],
+    "exact_quote": null
+  },
+  {
+    "id": "b9232668a0",
+    "decision": "REVIEW",
+    "reasons": [
+      "The ongoing role has a coherent business objective, but page counts, campaign quantities, workflow complexity, and initial milestones are undefined.",
+      "Requested capabilities must be checked against the client's actual subscription and integration options; the named package alone does not establish feasibility.",
+      "AUD 25–50 per hour is a source hourly rate range, not a project total or firm quotation."
+    ],
+    "risk_checklist": [
+      {
+        "category": "Scope and sequencing",
+        "detail": "Define the initial implementation separately from ongoing optimization and the future upgrade."
+      },
+      {
+        "category": "Capability and cost",
+        "detail": "Verify available functionality and obtain agreement on additional subscriptions or integrations where needed."
+      },
+      {
+        "category": "Sensitive information",
+        "detail": "Specify collection, access, retention, and handling of migration and eligibility information."
+      },
+      {
+        "category": "Content and compliance",
+        "detail": "Assign responsibility for approving eligibility-checker logic, migration content, and privacy requirements."
+      },
+      {
+        "category": "Outcome evaluation",
+        "detail": "Agree baseline definitions and reporting methods for conversion goals; results are not guaranteed."
+      }
+    ],
+    "exact_quote": null
+  },
+  {
+    "id": "d86d4bfbaf",
+    "decision": "PASS",
+    "reasons": [
+      "The brief describes a recognizable integration task with concrete configuration, transaction-testing, error-handling, and handover deliverables.",
+      "Gateway and store-stack selection can reasonably be resolved during initial technical discovery, with security and reliability explicitly prioritized.",
+      "USD 15–25 per hour is the source hourly rate range; total effort is unknown and no firm project quotation is justified."
+    ],
+    "risk_checklist": [
+      {
+        "category": "Technical prerequisites",
+        "detail": "Confirm the store architecture, checkout flow, merchant-account readiness, and required payment operations."
+      },
+      {
+        "category": "Payment correctness",
+        "detail": "Test duplicate callbacks, retries, unsuccessful payments, refunds, and reconciliation so transaction states remain consistent."
+      },
+      {
+        "category": "Security",
+        "detail": "Protect credentials and customer data; agree concrete security acceptance criteria rather than an absolute 'fully secure' guarantee."
+      },
+      {
+        "category": "Live testing",
+        "detail": "Agree authorized transaction amounts, refund handling, and redaction of screenshots or logs."
+      }
+    ],
+    "exact_quote": null
+  },
+  {
+    "id": "87e6bbaff9",
+    "decision": "REVIEW",
+    "reasons": [
+      "The accounting objectives and acceptance examples are useful, but the unnamed legacy system's integration capabilities are central to feasibility.",
+      "Automatic posting within minutes may require a different mechanism from manual file import, so the permitted approach and operating process need clarification.",
+      "INR 750–1,250 per hour is the source hourly rate range, not a fixed project budget or firm quotation."
+    ],
+    "risk_checklist": [
+      {
+        "category": "Integration feasibility",
+        "detail": "Identify both systems, supported interfaces, access permissions, and synchronization direction."
+      },
+      {
+        "category": "Financial correctness",
+        "detail": "Define GL mappings, taxes, currencies, credits, payment allocations, rounding, and reconciliation rules."
+      },
+      {
+        "category": "Duplicate and failure handling",
+        "detail": "Specify idempotent posting, retry behavior, exception queues, and recovery from partial transfers."
+      },
+      {
+        "category": "Migration and acceptance",
+        "detail": "Agree representative sample data, record volumes, reconciliation checks, and who approves postings."
+      }
+    ],
+    "exact_quote": null
+  },
+  {
+    "id": "aad120d9e7",
+    "decision": "REVIEW",
+    "reasons": [
+      "Discovery and documentation are sensible deliverables, but the systems, processes, and number of automations are not identified.",
+      "A source USD 750–1,500 fixed budget cannot reasonably establish the price of an undefined end-to-end integration; discovery should produce a bounded implementation scope.",
+      "No firm project quotation or measured time-saving claim is justified."
+    ],
+    "risk_checklist": [
+      {
+        "category": "Scope",
+        "detail": "Inventory applications, workflows, data volumes, business rules, and priority processes."
+      },
+      {
+        "category": "Access and dependencies",
+        "detail": "Confirm interfaces, credentials, execution environments, and recurring tool costs."
+      },
+      {
+        "category": "Reliability and ownership",
+        "detail": "Define retries, duplicate prevention, audit-log retention, monitoring, and maintenance responsibility."
+      },
+      {
+        "category": "Acceptance and budget",
+        "detail": "Agree test cases and implementation boundaries after discovery, then reconcile them with the source budget."
+      }
+    ],
+    "exact_quote": null
+  },
+  {
+    "id": "55ca464706",
+    "decision": "PASS",
+    "reasons": [
+      "The pilot is narrowly defined: read patient identifiers, locate a record in a desktop application, and retrieve one field through an externally triggered workflow.",
+      "A pharmacy trial is available, making this reasonably ready for a controlled feasibility pilot with agreed test cases.",
+      "GBP 250–750 is the source fixed-project budget range, not a firm quotation or a commitment to production deployment."
+    ],
+    "risk_checklist": [
+      {
+        "category": "Patient data",
+        "detail": "Confirm authorized access, minimize exposed identifiers, and control output and log storage; use synthetic or suitably protected trial data where possible."
+      },
+      {
+        "category": "Matching accuracy",
+        "detail": "Define behavior for duplicate names, ambiguous matches, missing patients, multiple prescription dates, and unreadable fields."
+      },
+      {
+        "category": "Desktop feasibility",
+        "detail": "Validate remote-session stability, screen layout, OCR accuracy, and necessary runtime access."
+      },
+      {
+        "category": "Pilot acceptance",
+        "detail": "Specify representative cases, expected outputs, external-trigger format, and safe stopping behavior; keep activity read-only."
+      }
+    ],
+    "exact_quote": null
+  },
+  {
+    "id": "38417b2761",
+    "decision": "SKIP",
+    "reasons": [
+      "The proposed system gives autonomous AI authority over custody, payouts, refunds, and consequential reputation scores without defined dispute handling, accountable oversight, or a validated financial operating model.",
+      "Missing text obscures important requirements, and broad AI judgment across code and content has no sufficiently defined acceptance standard.",
+      "A redesigned, bounded prototype could be assessed separately. INR 750–1,250 per hour is the source hourly rate range, not a total project price or firm quotation."
+    ],
+    "risk_checklist": [
+      {
+        "category": "Funds and accountability",
+        "detail": "Establish an appropriate custody and payment arrangement, responsible operator, security controls, reconciliation, and applicable obligations before handling funds."
+      },
+      {
+        "category": "Autonomous decisions",
+        "detail": "Provide review, appeals, dispute resolution, and safeguards against erroneous or manipulated payout and refund decisions."
+      },
+      {
+        "category": "Quality verification",
+        "detail": "Define domain-specific acceptance tests and limits of AI assessment before linking judgments to payments."
+      },
+      {
+        "category": "Reputation fairness",
+        "detail": "Specify scoring evidence, correction mechanisms, transparency, and handling of contested evaluations."
+      },
+      {
+        "category": "Requirements integrity",
+        "detail": "Recover missing specifications and define a staged scope, threat model, and operating responsibilities."
+      }
+    ],
+    "exact_quote": null
+  },
+  {
+    "id": "71e21ae89d",
+    "decision": "PASS",
+    "reasons": [
+      "This is reasonably ready as a contractor-recruitment brief: it states the seniority, ongoing white-label arrangement, typical work, and desired production experience.",
+      "Individual client projects will still need their own scope and acceptance terms before implementation begins.",
+      "USD 25–50 per hour is the source hourly rate range, not a firm project quotation; the leftover drafting guidance should be removed from the published brief."
+    ],
+    "risk_checklist": [
+      {
+        "category": "Engagement terms",
+        "detail": "Agree expected availability, workload, payment arrangements, confidentiality, work ownership, and client-contact responsibilities."
+      },
+      {
+        "category": "Project definition",
+        "detail": "Set per-project deliverables, acceptance tests, dependencies, and budgets before committing delivery dates."
+      },
+      {
+        "category": "Production operations",
+        "detail": "Define access controls, monitoring, escalation, support coverage, and ownership of failures or ongoing maintenance."
+      },
+      {
+        "category": "Lead handling",
+        "detail": "Specify consent, data handling, approved response boundaries, and safeguards against incorrect qualification or double booking."
+      }
+    ],
+    "exact_quote": null
+  }
+]

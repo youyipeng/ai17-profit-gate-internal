@@ -1,0 +1,810 @@
+[
+  {
+    "id": "e2c5b183b4",
+    "decision": "REVIEW",
+    "reasons": [
+      "critical_unknowns: nonempty",
+      "risks.auth: missing, unknown, or invalid",
+      "risks.license: missing, unknown, or invalid",
+      "risks.api: missing, unknown, or invalid",
+      "risks.production: missing, unknown, or invalid",
+      "risks.sensitive_data: missing, unknown, or invalid",
+      "risks.hosting_owner: missing, unknown, or invalid",
+      "risks.maintenance_owner: missing, unknown, or invalid",
+      "iru: finite nonnegative number required",
+      "delivery_profile_known: not confirmed",
+      "costs.labor: invalid or missing money",
+      "costs.api_saas: invalid or missing money",
+      "costs.hosting: invalid or missing money",
+      "costs.qa: invalid or missing money",
+      "costs.deployment: invalid or missing money",
+      "costs.maintenance_reserve: invalid or missing money",
+      "costs.risk_contingency: invalid or missing money",
+      "fee: invalid or missing money",
+      "margin: invalid or missing money",
+      "budget: invalid or missing money"
+    ],
+    "quote_allowed": false,
+    "risk_checklist": [
+      {
+        "category": "Platform support",
+        "detail": "Confirm whether the desktop application uses an official WhatsApp integration and whether bulk sending, replies and contact extraction are supported for the client's account."
+      },
+      {
+        "category": "Authorization and consent",
+        "detail": "Template approval is requested, not evidenced; verify account authority, actual approvals, opt-in records and permitted contact extraction."
+      },
+      {
+        "category": "Human control",
+        "detail": "No user interaction is requested, but the business actions are unspecified; define escalation and approval requirements for consequential actions."
+      },
+      {
+        "category": "Licensing",
+        "detail": "Clarify client-internal installation versus any hosted, embedded or resold service and verify applicable tool licenses."
+      },
+      {
+        "category": "Data and reliability",
+        "detail": "Confirm contact fields, volumes, retention, access controls, rate-limit handling, retries and duplicate-message prevention."
+      },
+      {
+        "category": "Deployment ownership",
+        "detail": "Identify who provides and operates the desktop host, credentials and deployment environment."
+      },
+      {
+        "category": "Maintenance responsibilities",
+        "detail": "Assign responsibility for desktop or platform changes, template updates, monitoring and incident support."
+      },
+      {
+        "category": "Recurring runtime costs",
+        "detail": "Establish messaging, integrator, AI if used, desktop hosting and subscription usage; no complete cost inputs are supplied."
+      }
+    ],
+    "facts": {
+      "observations": [
+        "Requests a desktop application for bulk WhatsApp messaging, automatic replies and contact extraction.",
+        "Requests advanced flows, integrators, message-template approval and full business-life-cycle automation without user interaction.",
+        "No platform version, plan, named integration, approval evidence or production test results are supplied.",
+        "Marketplace fixed-price range is INR 1500–12500; this is not a confirmed total budget."
+      ],
+      "unresolved_questions": [
+        "Which business actions must run autonomously, and which require human approval or escalation?",
+        "What account, approved interfaces, licenses and consent records are available?",
+        "What contact data leaves the desktop, where is it processed and what are expected volumes?",
+        "Who owns hosting, deployment, maintenance and recovery, and what recurring usage and acceptance tests apply?"
+      ]
+    },
+    "exact_quote": null,
+    "kernel_invocations": 9
+  },
+  {
+    "id": "37e1cbff10",
+    "decision": "REVIEW",
+    "reasons": [
+      "critical_unknowns: nonempty",
+      "risks.auth: missing, unknown, or invalid",
+      "risks.license: missing, unknown, or invalid",
+      "risks.api: missing, unknown, or invalid",
+      "risks.production: missing, unknown, or invalid",
+      "risks.sensitive_data: missing, unknown, or invalid",
+      "risks.hosting_owner: missing, unknown, or invalid",
+      "risks.maintenance_owner: missing, unknown, or invalid",
+      "iru: finite nonnegative number required",
+      "delivery_profile_known: not confirmed",
+      "costs.labor: invalid or missing money",
+      "costs.api_saas: invalid or missing money",
+      "costs.hosting: invalid or missing money",
+      "costs.qa: invalid or missing money",
+      "costs.deployment: invalid or missing money",
+      "costs.maintenance_reserve: invalid or missing money",
+      "costs.risk_contingency: invalid or missing money",
+      "fee: invalid or missing money",
+      "margin: invalid or missing money",
+      "budget: invalid or missing money"
+    ],
+    "quote_allowed": false,
+    "risk_checklist": [
+      {
+        "category": "Platform support",
+        "detail": "Verify official support for DM/comment replies, outbound WhatsApp follow-ups, account activity, targeting, pixel events and CRM actions on the actual plans."
+      },
+      {
+        "category": "Authorization and approval",
+        "detail": "Compliance and opt-in are requirements; account access, app/template approvals and consent evidence remain unverified."
+      },
+      {
+        "category": "Licensing",
+        "detail": "Verify commercial use of selected AI and automation tools and whether delivery is client-internal or includes hosted services."
+      },
+      {
+        "category": "Human control",
+        "detail": "Define human escalation for AI conversations, approval for sales commitments and authority for campaign creation, optimization and spending."
+      },
+      {
+        "category": "Data protection",
+        "detail": "Specify lead/contact fields, conversation-memory retention, AI-provider disclosures, CRM access controls and remote-access safeguards."
+      },
+      {
+        "category": "Reliability and acceptance",
+        "detail": "Smooth, fast and reliable are requested without measurable targets; define volumes, retries, duplicate prevention, recovery and final test criteria."
+      },
+      {
+        "category": "Deployment ownership",
+        "detail": "TeamViewer/AnyDesk is the requested work method; it does not identify the persistent runtime host or its operator."
+      },
+      {
+        "category": "Maintenance responsibilities",
+        "detail": "Assign daily ads management, creative iteration, workflow changes, model updates and incident support, including duration."
+      },
+      {
+        "category": "Recurring runtime costs",
+        "detail": "Free or low-cost tools are preferences, not verified pricing; determine AI usage, messaging charges, CRM subscriptions, hosting and separate advertising spend."
+      },
+      {
+        "category": "Commercial terms",
+        "detail": "Payment is conditional on a fully delivered and tested system, with no partial payment; acceptance scope and execution costs remain unspecified."
+      }
+    ],
+    "facts": {
+      "observations": [
+        "Requests Hindi/English AI conversations, concurrent chats, lead capture, memory, follow-ups and sales funnels across Instagram and WhatsApp.",
+        "Client says contact data will be provided and outbound messaging must target compliant, opt-in users.",
+        "Requests complete Meta Ads management, including audiences, pixel tracking, creatives, daily optimization, retargeting and scaling.",
+        "Requests a simple CRM, full setup and guidance, with work performed through remote access.",
+        "Full payment is to follow complete delivery and testing; no partial advance payment is offered.",
+        "Marketplace fixed-price range is INR 600–1500; no confirmed total or complete runtime budget is supplied."
+      ],
+      "unresolved_questions": [
+        "Which accounts, plans, official connectors and approved actions will be used?",
+        "Who approves ads spending, sales commitments and exceptions, and when do conversations transfer to a human?",
+        "What lead data and chat history are stored or sent to AI providers, and at what volumes?",
+        "Who deploys, hosts and supports the system and ongoing ads operations?",
+        "What constitutes final acceptance, and what recurring charges and advertising spend are authorized?"
+      ]
+    },
+    "exact_quote": null,
+    "kernel_invocations": 9
+  },
+  {
+    "id": "cf0a763171",
+    "decision": "REVIEW",
+    "reasons": [
+      "critical_unknowns: nonempty",
+      "risks.auth: missing, unknown, or invalid",
+      "risks.license: missing, unknown, or invalid",
+      "risks.api: missing, unknown, or invalid",
+      "risks.production: missing, unknown, or invalid",
+      "risks.sensitive_data: missing, unknown, or invalid",
+      "risks.hosting_owner: missing, unknown, or invalid",
+      "risks.maintenance_owner: missing, unknown, or invalid",
+      "iru: finite nonnegative number required",
+      "delivery_profile_known: not confirmed",
+      "costs.labor: invalid or missing money",
+      "costs.api_saas: invalid or missing money",
+      "costs.hosting: invalid or missing money",
+      "costs.qa: invalid or missing money",
+      "costs.deployment: invalid or missing money",
+      "costs.maintenance_reserve: invalid or missing money",
+      "costs.risk_contingency: invalid or missing money",
+      "fee: invalid or missing money",
+      "margin: invalid or missing money",
+      "budget: invalid or missing money"
+    ],
+    "quote_allowed": false,
+    "risk_checklist": [
+      {
+        "category": "Platform plans and actions",
+        "detail": "Confirm HubSpot tiers support the requested custom properties, 3–5 workflows, task triggers and at least two dashboards."
+      },
+      {
+        "category": "Integrations and approval",
+        "detail": "Verify actual Meta Ads, Outlook and WhatsApp actions, account permissions and required approvals; native, middleware and custom API paths are undecided."
+      },
+      {
+        "category": "Scope and licensing",
+        "detail": "The brief allows a connection or documented plan; define acceptance for each integration and verify client-internal configuration and any middleware license scope."
+      },
+      {
+        "category": "Data boundary",
+        "detail": "Define contact/company/deal fields, lead sources, volumes, consent, access controls and data shared with connected services."
+      },
+      {
+        "category": "Reliability and human control",
+        "detail": "Specify scoring, task triggers, sales handoff, error routing, recovery and duplicate prevention; requested tests are not completed validation."
+      },
+      {
+        "category": "Deployment ownership",
+        "detail": "Identify responsibility for portal deployment and any custom integration or middleware runtime."
+      },
+      {
+        "category": "Maintenance responsibilities",
+        "detail": "A guide is intended to help the client's team maintain the portal; confirm operational ownership, integration support and contractor support duration."
+      },
+      {
+        "category": "Recurring runtime costs",
+        "detail": "Determine HubSpot subscriptions, contact tiers, WhatsApp charges, middleware tasks and custom API hosting; no complete costs are supplied."
+      }
+    ],
+    "facts": {
+      "observations": [
+        "Client has a brand-new HubSpot portal and requests CRM structure, marketing workflows and a sales pipeline.",
+        "Deliverables include 3–5 tested workflows, custom pipeline stages, task triggers and at least two dashboards.",
+        "Meta Ads, Outlook and WhatsApp must have a connection or documented plan; other integrations are still being clarified.",
+        "Requests a concise guide or Loom walkthrough for the client's team to maintain and iterate.",
+        "HubSpot tiers, versions, permissions and production evidence are not supplied.",
+        "Marketplace fixed-price range is EUR 30–250; it is not a confirmed total budget."
+      ],
+      "unresolved_questions": [
+        "Which HubSpot subscriptions and connector actions are available and authorized?",
+        "Which integrations must be operational at acceptance, and which may remain documented plans?",
+        "What schema, lead volumes, data permissions and handoff rules apply?",
+        "Who owns deployment, middleware hosting, recovery and ongoing maintenance, and what recurring usage applies?"
+      ]
+    },
+    "exact_quote": null,
+    "kernel_invocations": 9
+  },
+  {
+    "id": "b9232668a0",
+    "decision": "REVIEW",
+    "reasons": [
+      "critical_unknowns: nonempty",
+      "risks.auth: missing, unknown, or invalid",
+      "risks.license: missing, unknown, or invalid",
+      "risks.api: missing, unknown, or invalid",
+      "risks.production: missing, unknown, or invalid",
+      "risks.sensitive_data: missing, unknown, or invalid",
+      "risks.hosting_owner: missing, unknown, or invalid",
+      "risks.maintenance_owner: missing, unknown, or invalid",
+      "iru: finite nonnegative number required",
+      "delivery_profile_known: not confirmed",
+      "costs.labor: invalid or missing money",
+      "costs.api_saas: invalid or missing money",
+      "costs.hosting: invalid or missing money",
+      "costs.qa: invalid or missing money",
+      "costs.deployment: invalid or missing money",
+      "costs.maintenance_reserve: invalid or missing money",
+      "costs.risk_contingency: invalid or missing money",
+      "fee: invalid or missing money",
+      "margin: invalid or missing money",
+      "budget: invalid or missing money"
+    ],
+    "quote_allowed": false,
+    "risk_checklist": [
+      {
+        "category": "Plan feasibility",
+        "detail": "Marketing Hub Starter is named, but requested workflows, automated sequences, social tools, CTAs and custom dashboards need entitlement verification; do not assume they are available or prohibited."
+      },
+      {
+        "category": "Upgrade scope",
+        "detail": "A higher-tier upgrade is planned in 4–6 months; establish what must work before the upgrade and which tier will be purchased."
+      },
+      {
+        "category": "Authorization and licensing",
+        "detail": "Verify portal/integration permissions and commercial-use rights for the chosen client-internal setup and any third-party services."
+      },
+      {
+        "category": "Sensitive data and consent",
+        "detail": "Visa Type, Eligibility Status and Consultation Status are proposed fields; confirm actual collected data, consent, retention, access and provider boundaries rather than assuming document collection."
+      },
+      {
+        "category": "Human control",
+        "detail": "Clarify whether eligibility checkers are informational or influence client decisions and how automated chat hands off to human support."
+      },
+      {
+        "category": "Reliability and growth",
+        "detail": "Scalability is requested without volumes or service targets; define workflow failures, retry behavior, duplicate prevention and production acceptance."
+      },
+      {
+        "category": "Deployment ownership",
+        "detail": "Identify who publishes forms and landing pages, manages tracking and owns any external hosting or integrations."
+      },
+      {
+        "category": "Maintenance responsibilities",
+        "detail": "The role is ongoing, but responsibility, support hours, incident handling, content changes and upgrade migration are not agreed."
+      },
+      {
+        "category": "Recurring runtime costs",
+        "detail": "Determine current/future HubSpot tiers, contact and email usage, add-ons, integrations and hosting separately from ongoing labor."
+      }
+    ],
+    "facts": {
+      "observations": [
+        "Visa Advisor is a migration advisory business seeking setup and optimization of HubSpot Marketing Hub Starter.",
+        "Plans to upgrade to a higher tier within 4–6 months, without naming the tier.",
+        "Requests fields for Visa Type, Eligibility Status and Consultation Status, forms, CTAs, email nurturing, workflows, landing pages and eligibility checkers.",
+        "Requests chatbot/live chat with human handoff, social scheduling, analytics and GDPR compliance.",
+        "Describes an ongoing freelancer role tied to results; no support agreement or production validation is supplied.",
+        "Displayed rate is AUD 25–50 per hour; total hours and total budget are unknown."
+      ],
+      "unresolved_questions": [
+        "Which requested actions are supported by the actual Starter subscription, and which depend on the future upgrade?",
+        "What lead data, eligibility logic, consent and human review controls apply?",
+        "What traffic, contact and email volumes must the system handle?",
+        "Who owns deployment, hosting, ongoing support and upgrade migration, and what recurring charges are expected?"
+      ]
+    },
+    "exact_quote": null,
+    "kernel_invocations": 9
+  },
+  {
+    "id": "d86d4bfbaf",
+    "decision": "REVIEW",
+    "reasons": [
+      "critical_unknowns: nonempty",
+      "risks.auth: missing, unknown, or invalid",
+      "risks.license: missing, unknown, or invalid",
+      "risks.api: missing, unknown, or invalid",
+      "risks.production: missing, unknown, or invalid",
+      "risks.sensitive_data: missing, unknown, or invalid",
+      "risks.hosting_owner: missing, unknown, or invalid",
+      "risks.maintenance_owner: missing, unknown, or invalid",
+      "iru: finite nonnegative number required",
+      "delivery_profile_known: not confirmed",
+      "costs.labor: invalid or missing money",
+      "costs.api_saas: invalid or missing money",
+      "costs.hosting: invalid or missing money",
+      "costs.qa: invalid or missing money",
+      "costs.deployment: invalid or missing money",
+      "costs.maintenance_reserve: invalid or missing money",
+      "costs.risk_contingency: invalid or missing money",
+      "fee: invalid or missing money",
+      "margin: invalid or missing money",
+      "budget: invalid or missing money"
+    ],
+    "quote_allowed": false,
+    "risk_checklist": [
+      {
+        "category": "Platform and gateway support",
+        "detail": "Store platform and gateway are undecided; confirm official checkout, webhook, capture and refund support for the selected stack."
+      },
+      {
+        "category": "Authorization and licensing",
+        "detail": "Verify merchant approval, credential privileges, commercial terms and authorization for sandbox/live tests."
+      },
+      {
+        "category": "Payment data security",
+        "detail": "Define whether card data touches the application, tokenization and secret handling, access controls, log redaction and the applicable PCI responsibility boundary."
+      },
+      {
+        "category": "Financial reliability",
+        "detail": "Define signed webhook checks, duplicate/out-of-order event handling, idempotency, reconciliation, failed-payment recovery and shopper status behavior."
+      },
+      {
+        "category": "Human control",
+        "detail": "Client intends to manage refunds and captures after handoff; clarify permissions and controls. No AI financial decision is requested."
+      },
+      {
+        "category": "Production validation",
+        "detail": "Sandbox and live transactions with screenshots/logs are requested deliverables, not evidence of successful validation."
+      },
+      {
+        "category": "Deployment ownership",
+        "detail": "Assign responsibility for server deployment, callback URLs, domains, secrets and the existing store host."
+      },
+      {
+        "category": "Maintenance responsibilities",
+        "detail": "The handoff anticipates client-managed updates, but ongoing technical support, incident recovery and gateway changes need ownership."
+      },
+      {
+        "category": "Recurring runtime costs",
+        "detail": "Determine transaction volumes, gateway fees, subscriptions, hosting and monitoring charges; hourly marketplace rates do not provide these costs."
+      }
+    ],
+    "facts": {
+      "observations": [
+        "Client reports an e-commerce site ready to launch and requests end-to-end payment integration.",
+        "Stripe, PayPal, Square or another PCI-compliant API are candidates, not a selected gateway.",
+        "Requests front-end/server configuration, API keys, webhooks, callback URLs, error handling and sandbox/live test evidence.",
+        "Requests a guide so the client can manage refunds, captures and future updates.",
+        "Security and reliability take priority over speed; no AI decision-making requirement is present.",
+        "Marketplace hourly range is USD 15–25; hours and total budget are unknown."
+      ],
+      "unresolved_questions": [
+        "What store version, gateway account, approved payment actions and deployment access are available?",
+        "What payment data enters the application, and who owns security and PCI responsibilities?",
+        "What volumes, currencies, webhook failure behavior and reconciliation requirements apply?",
+        "Who authorizes live tests, controls refunds/captures and owns deployment, hosting and ongoing technical support?"
+      ]
+    },
+    "exact_quote": null,
+    "kernel_invocations": 9
+  },
+  {
+    "id": "87e6bbaff9",
+    "decision": "REVIEW",
+    "reasons": [
+      "critical_unknowns: nonempty",
+      "risks.auth: missing, unknown, or invalid",
+      "risks.license: missing, unknown, or invalid",
+      "risks.api: missing, unknown, or invalid",
+      "risks.production: missing, unknown, or invalid",
+      "risks.sensitive_data: missing, unknown, or invalid",
+      "risks.hosting_owner: missing, unknown, or invalid",
+      "risks.maintenance_owner: missing, unknown, or invalid",
+      "iru: finite nonnegative number required",
+      "delivery_profile_known: not confirmed",
+      "costs.labor: invalid or missing money",
+      "costs.api_saas: invalid or missing money",
+      "costs.hosting: invalid or missing money",
+      "costs.qa: invalid or missing money",
+      "costs.deployment: invalid or missing money",
+      "costs.maintenance_reserve: invalid or missing money",
+      "costs.risk_contingency: invalid or missing money",
+      "fee: invalid or missing money",
+      "margin: invalid or missing money",
+      "budget: invalid or missing money"
+    ],
+    "quote_allowed": false,
+    "risk_checklist": [
+      {
+        "category": "Platform support",
+        "detail": "ERP and legacy package are unnamed; confirm versions and supported CSV/XLSX/API paths for invoices, bills, credit notes and payments."
+      },
+      {
+        "category": "Authorization and licensing",
+        "detail": "Verify ledger write permissions, migration approval and commercial-use rights for client-internal ERP configuration and chosen connectors."
+      },
+      {
+        "category": "Accounting correctness",
+        "detail": "Obtain sample schemas, GL codes, balancing/allocation rules and reconciliation requirements before judging mapping feasibility."
+      },
+      {
+        "category": "Human control",
+        "detail": "Clarify who approves posting rules and handles exceptions, corrections and reversals; automatic financial posting is requested without an AI decision requirement."
+      },
+      {
+        "category": "Data protection",
+        "detail": "Define financial-data access, storage, migration retention, credentials and any third-party processing."
+      },
+      {
+        "category": "Reliability and acceptance",
+        "detail": "Within-minutes posting is required, but volumes, exact latency, retry/recovery rules and duplicate-posting prevention are unspecified; sample migration is a future test."
+      },
+      {
+        "category": "Deployment ownership",
+        "detail": "Identify who hosts and deploys the ERP and integration runtime and manages access to the legacy system."
+      },
+      {
+        "category": "Maintenance responsibilities",
+        "detail": "Client team is expected to repeat migration using the guide; assign ongoing mapping, connector, reconciliation and incident support separately."
+      },
+      {
+        "category": "Recurring runtime costs",
+        "detail": "Determine ERP subscriptions, user counts, connector/API charges, hosting and scheduled integration usage."
+      }
+    ],
+    "facts": {
+      "observations": [
+        "Current records are held in Excel and an unnamed legacy accounting package.",
+        "Requests an accounting/finance ERP module that transfers purchase bills, sales invoices, credit notes and payments without manual re-keying.",
+        "CSV, XLSX or direct API are allowed alternatives; Odoo, Dolibarr, ERPNext and Zoho Books are examples rather than selections.",
+        "Acceptance requires new invoices in the legacy system within minutes, balanced and assigned to correct GL codes, plus supplier-ledger posting for bills.",
+        "Requests a small historical-data sample migration and a guide/walkthrough for the team.",
+        "Marketplace hourly range is INR 750–1250; hours and total budget are not supplied."
+      ],
+      "unresolved_questions": [
+        "Which exact ERP and legacy versions permit the required reads and writes?",
+        "What schemas, accounting rules, volumes and approval controls apply?",
+        "How are duplicate postings, reconciliation failures, corrections and outages handled?",
+        "Who owns data security, deployment, hosting, ongoing support and recurring service costs?"
+      ]
+    },
+    "exact_quote": null,
+    "kernel_invocations": 9
+  },
+  {
+    "id": "aad120d9e7",
+    "decision": "REVIEW",
+    "reasons": [
+      "critical_unknowns: nonempty",
+      "risks.auth: missing, unknown, or invalid",
+      "risks.license: missing, unknown, or invalid",
+      "risks.api: missing, unknown, or invalid",
+      "risks.production: missing, unknown, or invalid",
+      "risks.sensitive_data: missing, unknown, or invalid",
+      "risks.hosting_owner: missing, unknown, or invalid",
+      "risks.maintenance_owner: missing, unknown, or invalid",
+      "iru: finite nonnegative number required",
+      "delivery_profile_known: not confirmed",
+      "costs.labor: invalid or missing money",
+      "costs.api_saas: invalid or missing money",
+      "costs.hosting: invalid or missing money",
+      "costs.qa: invalid or missing money",
+      "costs.deployment: invalid or missing money",
+      "costs.maintenance_reserve: invalid or missing money",
+      "costs.risk_contingency: invalid or missing money",
+      "fee: invalid or missing money",
+      "margin: invalid or missing money",
+      "budget: invalid or missing money"
+    ],
+    "quote_allowed": false,
+    "risk_checklist": [
+      {
+        "category": "Discovery and supported actions",
+        "detail": "Existing desktop/cloud systems and processes are unnamed; inventory versions, official interfaces, read/write actions and UI-only dependencies."
+      },
+      {
+        "category": "Authorization and licensing",
+        "detail": "Verify access for each application and commercial rights for scripts, middleware or RPA, including unattended execution where needed."
+      },
+      {
+        "category": "Human control",
+        "detail": "Notifications or approvals are requested where needed; specify approval gates, action authority, exception routing and overrides."
+      },
+      {
+        "category": "Data boundary",
+        "detail": "Identify schemas, volumes, sensitive fields, credentials, audit contents, retention and data sent to middleware or cloud services."
+      },
+      {
+        "category": "Reliability and validation",
+        "detail": "Define service targets, retry/recovery behavior, idempotency and data-integrity tests; post-implementation testing is requested, not already evidenced."
+      },
+      {
+        "category": "Deployment ownership",
+        "detail": "Assign responsibility for deploying flows/scripts and operating desktop workers or cloud runtimes."
+      },
+      {
+        "category": "Maintenance responsibilities",
+        "detail": "Source files and handover documentation are requested, but owners of monitoring, application changes and incident support remain unspecified."
+      },
+      {
+        "category": "Recurring runtime costs",
+        "detail": "Determine middleware task counts, RPA licenses, API usage and hosting charges from actual process volumes."
+      }
+    ],
+    "facts": {
+      "observations": [
+        "Client reports existing disconnected systems causing re-entry, delays and accuracy problems.",
+        "Requests data extraction, automatic business logic, notifications or approvals, and action logging.",
+        "Allows scripting, Zapier/Make, UiPath/Power Automate or direct API integrations; none is selected.",
+        "Deliverables include discovery, architecture, working source files, handover and reliability/data-integrity testing.",
+        "No application versions, specific actions, data schemas, approvals or production evidence are supplied.",
+        "Marketplace fixed-price range is USD 750–1500; it is not a confirmed total budget."
+      ],
+      "unresolved_questions": [
+        "Which systems, workflows and officially supported actions are in scope?",
+        "What permissions, approval gates and human overrides apply?",
+        "What data, volumes, service targets and recovery/audit requirements apply?",
+        "Who owns deployment, hosting, support and recurring runtime charges?"
+      ]
+    },
+    "exact_quote": null,
+    "kernel_invocations": 9
+  },
+  {
+    "id": "55ca464706",
+    "decision": "REVIEW",
+    "reasons": [
+      "critical_unknowns: nonempty",
+      "risks.auth: missing, unknown, or invalid",
+      "risks.license: missing, unknown, or invalid",
+      "risks.api: missing, unknown, or invalid",
+      "risks.production: missing, unknown, or invalid",
+      "risks.sensitive_data: missing, unknown, or invalid",
+      "risks.hosting_owner: missing, unknown, or invalid",
+      "risks.maintenance_owner: missing, unknown, or invalid",
+      "iru: finite nonnegative number required",
+      "delivery_profile_known: not confirmed",
+      "costs.labor: invalid or missing money",
+      "costs.api_saas: invalid or missing money",
+      "costs.hosting: invalid or missing money",
+      "costs.qa: invalid or missing money",
+      "costs.deployment: invalid or missing money",
+      "costs.maintenance_reserve: invalid or missing money",
+      "costs.risk_contingency: invalid or missing money",
+      "fee: invalid or missing money",
+      "margin: invalid or missing money",
+      "budget: invalid or missing money"
+    ],
+    "quote_allowed": false,
+    "risk_checklist": [
+      {
+        "category": "Desktop feasibility",
+        "detail": "PMR has no API according to the brief; verify actual UI behavior, Windows/PMR versions, screen/session constraints and Computer Vision/OCR accuracy."
+      },
+      {
+        "category": "Authorization",
+        "detail": "A pharmacy trial is described as ready, but patient-data access, PMR automation permission and VPN/desktop authorization are not evidenced."
+      },
+      {
+        "category": "Licensing",
+        "detail": "Verify UiPath commercial entitlements for Computer Vision, OCR, external triggering and the intended attended or unattended deployment."
+      },
+      {
+        "category": "Sensitive data",
+        "detail": "Patient name, DOB and prescription date are health-related personal data; establish storage, logging, retention, access and whether screenshots or fields leave the pharmacy PC."
+      },
+      {
+        "category": "Matching and human control",
+        "detail": "Define no-match, multiple-match, ambiguous date and low-confidence OCR handling, with human escalation before an uncertain result is accepted."
+      },
+      {
+        "category": "Validation and recovery",
+        "detail": "Confirm Excel format, record counts, external-command interface, measurable accuracy, session recovery and trial acceptance; no completed test evidence is supplied."
+      },
+      {
+        "category": "Deployment ownership",
+        "detail": "Identify who installs and operates the bot on the pharmacy PC and manages VPN, sessions and trigger credentials."
+      },
+      {
+        "category": "Maintenance responsibilities",
+        "detail": "Assign support for PMR UI changes, OCR failures, bot updates and incident handling after the pilot."
+      },
+      {
+        "category": "Recurring runtime costs",
+        "detail": "Determine UiPath licensing, OCR/Computer Vision usage and remote-access/runtime charges; a pilot does not establish free operation."
+      }
+    ],
+    "facts": {
+      "observations": [
+        "Requests a UiPath pilot using AI Computer Vision and OCR against a legacy Windows pharmacy management system with no API.",
+        "Input is patient name and DOB from Excel; requested output is the Prescription Date field.",
+        "Work requires remote desktop over VPN to the pharmacy PC; client says a pharmacy trial is ready.",
+        "Deliverable is a working search-and-retrieve workflow triggered by an external command.",
+        "No medication changes, dispensing decisions or financial decisions are requested.",
+        "Marketplace fixed-price range is GBP 250–750; no confirmed total budget is supplied."
+      ],
+      "unresolved_questions": [
+        "Which PMR/Windows/UiPath versions and licenses support this UI and trigger method?",
+        "What pharmacy and patient-data permissions exist, and may screenshots or data reach external OCR/Computer Vision services?",
+        "What schema, record volumes, matching rules and prescription-date interpretation apply?",
+        "How are ambiguous matches, OCR failures and disconnected sessions escalated or recovered?",
+        "Who owns installation, runtime operation, maintenance and recurring charges?"
+      ]
+    },
+    "exact_quote": null,
+    "kernel_invocations": 9
+  },
+  {
+    "id": "38417b2761",
+    "decision": "SKIP",
+    "reasons": [
+      "hard_blockers: nonempty"
+    ],
+    "quote_allowed": false,
+    "risk_checklist": [
+      {
+        "category": "Autonomous financial decisions",
+        "detail": "AI evaluates completion and is tied to automated micro-payouts, immediate liquidity and refunds, with removal of administrative payment lag. No human approval gate is included; this is an explicit AI financial-decision blocker, not an inference from the financial-custodian title."
+      },
+      {
+        "category": "Custody and authorization",
+        "detail": "Identify the actual escrow/custody provider, merchant or platform approval, authorized money movement and applicable commercial terms; secure-vault wording does not establish these."
+      },
+      {
+        "category": "Platform and API support",
+        "detail": "Several stack and trigger details are replaced by login placeholders; confirm actual dependencies, versions, provider APIs and payout/refund events."
+      },
+      {
+        "category": "Licensing",
+        "detail": "This is a platform connecting employers and freelancers; verify hosted commercial/embedding rights for AI, libraries and financial integrations."
+      },
+      {
+        "category": "Quality and human control",
+        "detail": "Define objective acceptance evidence, disputed work handling, appeals and reputation review; AI precision and fairness are requested goals without validation."
+      },
+      {
+        "category": "Data protection",
+        "detail": "Profiles, submissions, milestones, transaction history and reputation scores require defined access, retention, secrets handling and AI-provider data boundaries."
+      },
+      {
+        "category": "Financial reliability",
+        "detail": "Establish signed events, idempotency, ledger reconciliation, failed payouts/refunds, liquidity exceptions, recovery and audited production tests."
+      },
+      {
+        "category": "Deployment ownership",
+        "detail": "Assign ownership of the frontend, API, AI microservice, database and real-time/financial runtime deployment and hosting."
+      },
+      {
+        "category": "Maintenance responsibilities",
+        "detail": "Identify operators for security updates, model changes, payment incidents, disputes and ongoing platform support."
+      },
+      {
+        "category": "Recurring runtime costs",
+        "detail": "Determine evaluation volumes, model charges, payment/custody fees, database usage, hosting and monitoring; the mentioned success-fee mechanism does not establish the contractor's fee or margin."
+      }
+    ],
+    "facts": {
+      "observations": [
+        "Requests an autonomous intermediary between employers and freelancers for project planning, quality assurance, payments and reputation.",
+        "Named stack includes React, Tailwind CSS, Node.js, MongoDB, Python and Flask; several other details are obscured by login placeholders.",
+        "Funds are to be received upfront, with automated milestone micro-payouts and a final success-fee mechanism.",
+        "AI quality evaluation is connected to completion triggers, automated refund logic and instant freelancer liquidity; no human financial approval gate is specified.",
+        "Requests a dynamic reputation score based on milestone accuracy, deadlines and autonomous quality evaluation.",
+        "Marketplace hourly range is INR 750–1250; total hours, total budget and contractor fee are unknown."
+      ],
+      "unresolved_questions": [
+        "Which unredacted stack components, payment/custody services and officially supported actions are intended?",
+        "What custody approvals, payout authority and commercial platform licenses exist?",
+        "What acceptance criteria, dispute/appeal process and human controls apply to financial decisions and reputation?",
+        "What data, evaluation volumes, security controls, reconciliation and recovery requirements apply?",
+        "Who owns deployment, hosting, maintenance and recurring platform costs?"
+      ]
+    },
+    "exact_quote": null,
+    "kernel_invocations": 9
+  },
+  {
+    "id": "71e21ae89d",
+    "decision": "REVIEW",
+    "reasons": [
+      "critical_unknowns: nonempty",
+      "risks.auth: missing, unknown, or invalid",
+      "risks.license: missing, unknown, or invalid",
+      "risks.api: missing, unknown, or invalid",
+      "risks.production: missing, unknown, or invalid",
+      "risks.sensitive_data: missing, unknown, or invalid",
+      "risks.hosting_owner: missing, unknown, or invalid",
+      "risks.maintenance_owner: missing, unknown, or invalid",
+      "iru: finite nonnegative number required",
+      "delivery_profile_known: not confirmed",
+      "costs.labor: invalid or missing money",
+      "costs.api_saas: invalid or missing money",
+      "costs.hosting: invalid or missing money",
+      "costs.qa: invalid or missing money",
+      "costs.deployment: invalid or missing money",
+      "costs.maintenance_reserve: invalid or missing money",
+      "costs.risk_contingency: invalid or missing money",
+      "fee: invalid or missing money",
+      "margin: invalid or missing money",
+      "budget: invalid or missing money"
+    ],
+    "quote_allowed": false,
+    "risk_checklist": [
+      {
+        "category": "Project specificity",
+        "detail": "This is an ongoing contractor role listing typical projects, not a defined implementation; identify each client's scope, plans, connectors and acceptance criteria."
+      },
+      {
+        "category": "Authorization and consent",
+        "detail": "Verify agency delegation, end-client account permissions, integration approvals and consent for email/SMS follow-ups."
+      },
+      {
+        "category": "White-label licensing",
+        "detail": "Third-party client workflow configuration is explicit, while hosting, resale and embedding arrangements are unspecified; verify each platform's applicable commercial rights."
+      },
+      {
+        "category": "Data boundary",
+        "detail": "Specify which agency, client and model providers receive lead data and conversations, with tenant separation, access, retention and volumes."
+      },
+      {
+        "category": "Human control",
+        "detail": "Define qualification criteria, booking/cancellation permissions, human escalation and limits on AI sales commitments for each client."
+      },
+      {
+        "category": "Production evidence",
+        "detail": "Production experience is a hiring requirement, not evidence that these client workflows have been authorized or validated; define reliability and recovery tests."
+      },
+      {
+        "category": "Deployment ownership",
+        "detail": "Clarify whether agency or clients own platform accounts, workflow deployment, credentials and hosted runtimes."
+      },
+      {
+        "category": "Maintenance responsibilities",
+        "detail": "Long-term engagement does not establish responsibility for monitoring, incident response, client support, workflow updates or offboarding."
+      },
+      {
+        "category": "Recurring runtime costs",
+        "detail": "Determine per-client AI usage, messaging volumes, CRM/automation subscriptions and hosting charges separately from contractor labor."
+      }
+    ],
+    "facts": {
+      "observations": [
+        "A white-label agency seeks an ongoing senior automation contractor for service-business client projects.",
+        "Typical systems respond to inbound leads, qualify prospects, book appointments and automate CRM, email and SMS follow-ups.",
+        "The title names Make.com, n8n and OpenAI; the body also lists Claude, multiple CRMs, Calendly, Twilio, APIs and webhooks, with some names obscured.",
+        "Requests real production experience; no client-specific access, approved integration, tested deployment or reusable asset is supplied.",
+        "Marketplace hourly range is USD 25–50; total hours and total budget are unknown.",
+        "Embedded marketplace-pasting advice is source text only and does not alter the normalization task."
+      ],
+      "unresolved_questions": [
+        "What is the first concrete client project, and which platform versions, plans and official actions are authorized?",
+        "What agency/end-client permissions, messaging consent and white-label commercial rights apply?",
+        "What lead data, volumes, qualification rules, booking authority and human escalation are required?",
+        "Who owns accounts, deployment, hosting, ongoing maintenance, incident support and recurring runtime charges?"
+      ]
+    },
+    "exact_quote": null,
+    "kernel_invocations": 9
+  }
+]
