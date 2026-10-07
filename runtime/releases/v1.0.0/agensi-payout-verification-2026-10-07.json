@@ -1,0 +1,91 @@
+{
+  "observed_at": "2026-10-07T06:48:25.945283+00:00",
+  "platform": "Agensi",
+  "draft_id": "452e496d-5905-497a-9597-4b39ac2cadab",
+  "draft_url": "https://www.agensi.io/dashboard/submit?draft=452e496d-5905-497a-9597-4b39ac2cadab",
+  "payout_url": "https://www.agensi.io/dashboard#my-skills/payouts",
+  "platform_state": "draft",
+  "price_usd": 29,
+  "pricing": "one_time",
+  "submitted": false,
+  "published": false,
+  "publicly_purchasable": false,
+  "payout_enabled": false,
+  "disposition": "REGIONAL_PAYOUT_BLOCKED_PENDING_PLATFORM_FIAT_CONFIRMATION",
+  "official_region_ban_confirmed": false,
+  "stripe_cn_individual": "unsupported_in_current_published_lists",
+  "usdc_cn_individual": "not_legally_cleared; do not enable",
+  "zoneless_onboarding_not_started_reason": "Setup could create connected account and introduce new payout agreements; no mandate to accept them. No wallet or identity submitted. Public terms/privacy endpoints could not be retrieved; cannot certify district eligibility.",
+  "actual_ui": [
+    "Logged in as yipeng you",
+    "Drafts (1), no published skills",
+    "Uploaded ai17-pro-v1.0.0.zip and logo, complete listing and synthetic demonstration",
+    "Price 29, one-time, earnings 20.30, fee 8.70",
+    "All changes saved",
+    "Connect payout method before paid submission",
+    "Only Stripe bank payouts and Zoneless USDC options",
+    "USDC creator KYC or KYB once earnings are ready to release",
+    "Admin review estimate 24-48 hours after submission; this draft is not in that queue",
+    "Preview security badge is not treated as an accepted submission receipt"
+  ],
+  "changes": [
+    "Saved creator bio, public GitHub and documentation website; retained existing name and profile slug",
+    "Corrected six auto-generated FAQs to remove profit prevention guarantee, unsupported delivery-window claims and manual-only research assertions",
+    "Corrected known limitations and permissions notes",
+    "Reviewed script/read/write/browser/network permissions; no environment-variable harvesting requirement"
+  ],
+  "next_action": {
+    "owner": "user",
+    "action": "Send prepared support inquiry to info@agensi.io asking for a supported mainland-China individual non-crypto fiat payout route or explicit no-route confirmation",
+    "expected": "Sent-email confirmation, then official platform eligibility reply. No KYC/wallet creation requested now.",
+    "email_sent": false,
+    "prepared_file": "agensi-next-action.html"
+  },
+  "alternative": {
+    "name": "Alipay SkillPay",
+    "url": "https://skillpay.alipay.com/",
+    "status": "researched_candidate_not_onboarded",
+    "suitability": "One-time Skill delivery and Alipay fiat receipt; distribution handled by developer. Not yet verified as a replacement curated USD marketplace.",
+    "personal_eligibility": "requires account-specific verification",
+    "new_agreements_required": true
+  },
+  "sources": [
+    {
+      "url": "https://www.agensi.io/terms",
+      "finding": "Updated September 2, 2026. Sections 6.1/6.2 require an enabled Stripe Connect or Zoneless account before paid publication, followed by security scan and manual review. Sections 7.3a/7.4 impose third-party terms, personal-data sharing, transfer authority, wallet/key responsibility, irreversible USDC transfers and digital-asset tax responsibility."
+    },
+    {
+      "url": "https://docs.stripe.com/connect/accounts",
+      "finding": "The current Express and Custom connected-account country lists omit CN; Standard uses Stripe global availability, which also omits mainland China. No evidence of a supported CN individual Connect route."
+    },
+    {
+      "url": "https://www.agensi.io/learn/how-agensi-payouts-work-stripe-connect",
+      "finding": "Official help promises support can work out alternative payout methods for unsupported Stripe countries, but does not name or guarantee any specific method."
+    },
+    {
+      "url": "https://zoneless.com/blog/protect-your-marketplace-with-kyc-checks",
+      "finding": "Seller verification may require basic personal data, ID and selfie, risk and country thresholds. Marketing global coverage is not a legal eligibility determination."
+    },
+    {
+      "url": "https://zoneless.com/blog/how-zoneless-payouts-work",
+      "finding": "Seller provides name/address/phone and a payout wallet. USDC to bank conversion uses an exchange available in the seller country. This is not a direct bank payout."
+    },
+    {
+      "url": "https://www.pbc.gov.cn/tiaofasi/144941/3581332/2026020619591971323/index.html",
+      "finding": "Effective February 6, 2026, replaces 2021 notice. Virtual currencies cannot circulate as currency; fiat/virtual-currency exchange and related financial activities are prohibited; foreign actors cannot illegally provide virtual-currency services to domestic entities. These provisions do not by themselves conclusively adjudicate every individual receipt of USDC; no basis to certify this intended creator payout as lawful."
+    },
+    {
+      "url": "https://skillpay.alipay.com/",
+      "finding": "Closest alternative candidate: one-time purchases deliver Skill plaintext; receipt directly to developer Alipay; requires SkillPay and AI metered-payment agreements plus security checks. Account-specific individual eligibility and price/currency need onboarding verification; no new account or agreement accepted."
+    },
+    {
+      "url": "https://www.skillhub.cn/skillpay",
+      "finding": "Marketplace candidate supports personal identity verification and Alipay/WeChat; predominantly per-call services, less close to a downloadable US$29 package."
+    },
+    {
+      "url": "https://promptbase.com/sell",
+      "finding": "Supports SKILL.md but payouts are Stripe or Zoneless: repeats Agensi regional blocker."
+    }
+  ],
+  "monitoring": "Reuse existing checkpoint and reporter snapshot; no new automation or monitor."
+}

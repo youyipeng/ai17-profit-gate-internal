@@ -1,0 +1,16 @@
+To: info@agensi.io
+Subject: Mainland China individual creator - non-crypto payout eligibility for AI-17 Pro
+
+Hello Agensi team,
+
+I am yipeng you, an individual resident in mainland China. My listing Automation Deal Profit Gate - Pro is ready as a saved draft at US$29 one-time:
+https://www.agensi.io/dashboard/submit?draft=452e496d-5905-497a-9597-4b39ac2cadab
+
+Your payout guide says creators outside Stripe-supported countries can contact you for an alternative. My Creator Studio currently offers only Stripe Connect and Zoneless USDC. I have not enabled either route.
+
+Can you provide a currently available, non-crypto fiat payout method (for example eligible PayPal or bank payouts) for a mainland-China resident individual, and enable paid-skill submission on that basis? Please confirm eligibility, required KYC/tax information and agreements, payout currency, fees/minimums, and the exact activation steps. I cannot misstate my country or use another person's account.
+
+If no such method exists, please confirm that this account cannot currently publish a paid skill. I am not authorizing account creation, wallet setup, transfer of funds, or acceptance of any new payment agreement through this inquiry.
+
+Thank you,
+yipeng you

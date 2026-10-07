@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generation": 47,
+  "generation": 48,
   "status": "READY",
   "next_step": 10,
   "completed": [
@@ -1589,7 +1589,7 @@
     }
   ],
   "blocker": null,
-  "updated_at": "2026-10-07T06:24:59.762595Z",
+  "updated_at": "2026-10-07T06:49:56.820080Z",
   "linear_outbox": [],
   "public_release_allowed": true,
   "experiments": [
@@ -3106,13 +3106,40 @@
         "release_smoke_install_included_in_platform_counts": true
       },
       "agensi": {
-        "state": "draft_saved_payout_required",
+        "state": "draft_saved_regional_payout_blocked",
         "pro_usd": 29,
         "publicly_purchasable": false,
         "platform_review_required_after_submission": true,
         "draft_url": "https://www.agensi.io/dashboard/submit?draft=452e496d-5905-497a-9597-4b39ac2cadab",
-        "eligibility": "REVIEW: mainland China individual is not a supported standard Stripe signup; USDC route has not been cleared",
-        "user_action": "A supported lawful creator payout route must be confirmed before submission"
+        "eligibility": "CN individual Stripe Connect unsupported in official lists; USDC legal eligibility not cleared. No enabled payout method. Official alternative fiat payout requires support confirmation; not an official Agensi blanket country ban.",
+        "user_action": "Send prepared support inquiry to info@agensi.io asking for a supported mainland-China individual non-crypto fiat payout route or explicit no-route confirmation",
+        "platform_state": "draft",
+        "submitted": false,
+        "disposition": "REGIONAL_PAYOUT_BLOCKED_PENDING_PLATFORM_FIAT_CONFIRMATION",
+        "official_region_ban_confirmed": false,
+        "payout_path": null,
+        "support_email_sent": false,
+        "verified_at": "2026-10-07T06:48:25.945283+00:00",
+        "evidence_path": "runtime/releases/v1.0.0/agensi-payout-verification-2026-10-07.json",
+        "submission_ready": {
+          "zip": true,
+          "logo": true,
+          "price": true,
+          "copy": true,
+          "synthetic_demo": true,
+          "faq": true,
+          "compatibility": true,
+          "limitations": true,
+          "permission_notes": true
+        },
+        "alternative": {
+          "name": "Alipay SkillPay",
+          "url": "https://skillpay.alipay.com/",
+          "status": "researched_candidate_not_onboarded",
+          "suitability": "One-time Skill delivery and Alipay fiat receipt; distribution handled by developer. Not yet verified as a replacement curated USD marketplace.",
+          "personal_eligibility": "requires account-specific verification",
+          "new_agreements_required": true
+        }
       },
       "gumroad": {
         "state": "published",
@@ -3208,7 +3235,9 @@
       }
     },
     "latest_public_documentation_commit": "a1bc47debde7045bdd01bc111c40e5edcf63a1fa",
-    "linear_milestone_updated_at": "2026-10-07T06:24:59.762595Z"
+    "linear_milestone_updated_at": "2026-10-07T06:24:59.762595Z",
+    "agensi_gate": "REGIONAL_PAYOUT_BLOCKED_PENDING_PLATFORM_FIAT_CONFIRMATION",
+    "reporter_note": "Agensi is NOT published or submitted; US$29 saved draft. No supported lawful payout enabled for current CN individual. Prepared support inquiry for non-crypto fiat alternative; not sent. Never ask user to create wallet or send identity/secrets to chat. Existing monitoring unchanged."
   },
   "linear_outbox_acknowledgement": {
     "count": 5,
