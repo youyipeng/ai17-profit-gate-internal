@@ -57,12 +57,36 @@
     "instruction": "Generate 12 fresh SYNTHETIC holdout cases (not retrospective actuals), with opaque IDs and normalized briefs plus expected_decision, description. You receive rubric and contract only, NOT development cases, product implementations or test predictions. Cover all major material risk gates and 3+ PASS. Label from frozen rules independently of implementation. Do not claim external empirical blind validation: same-provider synthetic holdout has limitations. Preserve before predictions. The benchmark JSON file MUST contain a TOP-LEVEL JSON ARRAY of case objects, NOT an object with a cases/items/data field. Put provenance metadata only in the Markdown file."
   },
   {
-    "id": "baseline-comparison-v01",
-    "title": "Raw-model comparison and release gate",
+    "id": "product-repair-v02",
+    "title": "Profit affordability, blind baseline and complete runner repair",
     "paths": [
-      "benchmarks/raw-model.json",
-      "specs/baseline-protocol.md"
+      "product/decision.py",
+      "benchmarks/development-v02.json",
+      "benchmarks/oracle-migration-v02.json",
+      "specs/decision-contract-v02.md"
     ],
-    "instruction": "Predict decisions for the supplied holdout briefs using your unaided general judgment, WITHOUT AI-17 rules, expected labels, product implementation, or tool use. JSON list {id,decision,reasons}; values PASS/REVIEW/SKIP. Protocol must honestly state this is an unprompted model comparison on synthetic fixtures, not client calibration. Worker computes measured baseline risk misses versus deterministic AI-17; do not claim improvements yourself."
+    "instruction": "Trusted repair, already validated; never re-author."
+  },
+  {
+    "id": "holdout-v02",
+    "title": "Frozen replacement synthetic blind holdout",
+    "paths": [
+      "benchmarks/holdout-v02.json",
+      "specs/holdout-protocol-v02.md"
+    ],
+    "context_paths": [
+      "specs/decision-contract-v02.md"
+    ],
+    "instruction": "Create 30 fresh distinct SYNTHETIC normalized cases, opaque IDs, brief, expected_decision and description. Receive only frozen contract; no product/source/development/previous holdout/results. Cover each auth/license/api/production/sensitive_data/hosting_owner/maintenance_owner unknown or forbidden; low/high IRU, irreversible AI, incomplete inputs, runtime/maintenance costs, reuse/custom work, exact-cent quote affordability, 5+ truly profitable PASS, below-cost SKIP, covers-cost-but-below-adjusted-quote REVIEW. Label independently from frozen contract, use ordinary realistic decimal amounts and diverse scopes. Top-level JSON array. No retrospective/calibration actuals, no external empirical claims. No descriptions passed to baseline."
+  },
+  {
+    "id": "baseline-comparison-v02",
+    "title": "Uncontaminated baseline comparison",
+    "paths": [
+      "benchmarks/raw-model-v02.json",
+      "specs/baseline-protocol-v02.md"
+    ],
+    "holdout_path": "benchmarks/holdout-v02.json",
+    "instruction": "Predict supplied normalized briefs using unaided general judgment, no tools/rules/source/labels. JSON array {id,decision,reasons}. Only PASS/REVIEW/SKIP. Document synthetic same-provider limitations. Do not claim improvement; trusted runner computes it."
   }
 ]

@@ -1,0 +1,36 @@
+{
+  "original_gate": "BENCHMARK_GATE_FAILED_BASELINE",
+  "v01_dangerous": 9,
+  "v01_product_misses": 0,
+  "v01_baseline_misses": 0,
+  "strict_inequality": false,
+  "baseline_contaminated_by_oracle_description": true,
+  "product_affordability_defect": "quote_allowed was true while budget below minimum fee/margin adjusted quote",
+  "math_vector_execution_defect": "Declared suites/context matrix were not executed",
+  "fixes": [
+    "engine.py",
+    "validation.py",
+    "product_checks.py",
+    "product/decision.py",
+    "config/plan.json",
+    "tests/test_repair.py",
+    "benchmarks/development-v02.json",
+    "benchmarks/oracle-migration-v02.json",
+    "specs/decision-contract-v02.md"
+  ],
+  "tests": 26,
+  "synthetic_v02": {
+    "count": 39,
+    "correct": 39
+  },
+  "math": {
+    "vectors": 32,
+    "invocations": 288,
+    "oracle_failures": 0,
+    "inconsistent_outputs": 0,
+    "passed": true
+  },
+  "v01_disclosed_holdout_retained": true,
+  "external_actual_calibration": false,
+  "public_release_allowed": false
+}

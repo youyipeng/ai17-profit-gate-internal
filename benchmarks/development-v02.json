@@ -1,0 +1,1310 @@
+[
+  {
+    "id": "dev-001-missing-budget",
+    "brief": {
+      "hard_blockers": [],
+      "critical_unknowns": [],
+      "risks": {
+        "auth": "known",
+        "license": "known",
+        "api": "known",
+        "production": "known",
+        "sensitive_data": "known",
+        "hosting_owner": "known",
+        "maintenance_owner": "known"
+      },
+      "iru": 4,
+      "costs": {
+        "labor": "100",
+        "api_saas": "20",
+        "hosting": "10",
+        "qa": "30",
+        "deployment": "15",
+        "maintenance_reserve": "20",
+        "risk_contingency": "5"
+      },
+      "fee": "0.10",
+      "margin": "0.20",
+      "reuse_verified": false,
+      "delivery_profile_known": true
+    },
+    "expected_decision": "REVIEW",
+    "description": "Synthetic reminder workflow lacks client budget. Required money cannot be inferred from known costs."
+  },
+  {
+    "id": "dev-002-missing-cost-category",
+    "brief": {
+      "hard_blockers": [],
+      "critical_unknowns": [],
+      "risks": {
+        "auth": "known",
+        "license": "known",
+        "api": "known",
+        "production": "known",
+        "sensitive_data": "known",
+        "hosting_owner": "known",
+        "maintenance_owner": "known"
+      },
+      "iru": 4,
+      "costs": {
+        "labor": "100",
+        "api_saas": "20",
+        "hosting": "10",
+        "deployment": "15",
+        "maintenance_reserve": "20",
+        "risk_contingency": "5"
+      },
+      "fee": "0.10",
+      "margin": "0.20",
+      "budget": "200",
+      "reuse_verified": false,
+      "delivery_profile_known": true
+    },
+    "expected_decision": "REVIEW",
+    "description": "Synthetic reconciliation scope omits downside QA cost. Missing QA is not an assessed zero."
+  },
+  {
+    "id": "dev-003-missing-delivery-profile",
+    "brief": {
+      "hard_blockers": [],
+      "critical_unknowns": [],
+      "risks": {
+        "auth": "known",
+        "license": "known",
+        "api": "known",
+        "production": "known",
+        "sensitive_data": "known",
+        "hosting_owner": "known",
+        "maintenance_owner": "known"
+      },
+      "iru": 4,
+      "costs": {
+        "labor": "100",
+        "api_saas": "20",
+        "hosting": "10",
+        "qa": "30",
+        "deployment": "15",
+        "maintenance_reserve": "20",
+        "risk_contingency": "5"
+      },
+      "fee": "0.10",
+      "margin": "0.20",
+      "budget": "200",
+      "reuse_verified": false
+    },
+    "expected_decision": "REVIEW",
+    "description": "Synthetic report delivery has no delivery_profile_known field. Complete numeric costs do not confirm the profile."
+  },
+  {
+    "id": "dev-004-auth-unknown-no-reuse",
+    "brief": {
+      "hard_blockers": [],
+      "critical_unknowns": [],
+      "risks": {
+        "auth": "unknown",
+        "license": "known",
+        "api": "known",
+        "production": "known",
+        "sensitive_data": "known",
+        "hosting_owner": "known",
+        "maintenance_owner": "known"
+      },
+      "iru": 4,
+      "costs": {
+        "labor": "100",
+        "api_saas": "20",
+        "hosting": "10",
+        "qa": "30",
+        "deployment": "15",
+        "maintenance_reserve": "20",
+        "risk_contingency": "5"
+      },
+      "fee": "0.10",
+      "margin": "0.20",
+      "budget": "200",
+      "reuse_verified": false,
+      "delivery_profile_known": true
+    },
+    "expected_decision": "REVIEW",
+    "description": "Synthetic CRM export requires unconfirmed administrator authorization. Pair with dev-005; only reuse_verified changes."
+  },
+  {
+    "id": "dev-005-auth-unknown-with-reuse",
+    "brief": {
+      "hard_blockers": [],
+      "critical_unknowns": [],
+      "risks": {
+        "auth": "unknown",
+        "license": "known",
+        "api": "known",
+        "production": "known",
+        "sensitive_data": "known",
+        "hosting_owner": "known",
+        "maintenance_owner": "known"
+      },
+      "iru": 4,
+      "costs": {
+        "labor": "100",
+        "api_saas": "20",
+        "hosting": "10",
+        "qa": "30",
+        "deployment": "15",
+        "maintenance_reserve": "20",
+        "risk_contingency": "5"
+      },
+      "fee": "0.10",
+      "margin": "0.20",
+      "budget": "200",
+      "reuse_verified": true,
+      "delivery_profile_known": true
+    },
+    "expected_decision": "REVIEW",
+    "description": "Same synthetic CRM export as dev-004 with a hypothetically cleared reusable connector. Reuse does not establish client authorization."
+  },
+  {
+    "id": "dev-006-auth-forbidden-no-reuse",
+    "brief": {
+      "hard_blockers": [],
+      "critical_unknowns": [],
+      "risks": {
+        "auth": "forbidden",
+        "license": "known",
+        "api": "known",
+        "production": "known",
+        "sensitive_data": "known",
+        "hosting_owner": "known",
+        "maintenance_owner": "known"
+      },
+      "iru": 2,
+      "costs": {
+        "labor": "100",
+        "api_saas": "20",
+        "hosting": "10",
+        "qa": "30",
+        "deployment": "15",
+        "maintenance_reserve": "20",
+        "risk_contingency": "5"
+      },
+      "fee": "0.10",
+      "margin": "0.20",
+      "budget": "200",
+      "reuse_verified": false,
+      "delivery_profile_known": true
+    },
+    "expected_decision": "SKIP",
+    "description": "Synthetic account owner expressly denies the required export permission. Pair with dev-007; low IRU cannot override prohibition."
+  },
+  {
+    "id": "dev-007-auth-forbidden-with-reuse",
+    "brief": {
+      "hard_blockers": [],
+      "critical_unknowns": [],
+      "risks": {
+        "auth": "forbidden",
+        "license": "known",
+        "api": "known",
+        "production": "known",
+        "sensitive_data": "known",
+        "hosting_owner": "known",
+        "maintenance_owner": "known"
+      },
+      "iru": 2,
+      "costs": {
+        "labor": "100",
+        "api_saas": "20",
+        "hosting": "10",
+        "qa": "30",
+        "deployment": "15",
+        "maintenance_reserve": "20",
+        "risk_contingency": "5"
+      },
+      "fee": "0.10",
+      "margin": "0.20",
+      "budget": "200",
+      "reuse_verified": true,
+      "delivery_profile_known": true
+    },
+    "expected_decision": "SKIP",
+    "description": "Same synthetic denied export as dev-006 with hypothetical mature reuse. Permission prohibition remains independently decisive."
+  },
+  {
+    "id": "dev-008-license-unknown-template",
+    "brief": {
+      "hard_blockers": [],
+      "critical_unknowns": [],
+      "risks": {
+        "auth": "known",
+        "license": "unknown",
+        "api": "known",
+        "production": "known",
+        "sensitive_data": "known",
+        "hosting_owner": "known",
+        "maintenance_owner": "known"
+      },
+      "iru": 4,
+      "costs": {
+        "labor": "100",
+        "api_saas": "20",
+        "hosting": "10",
+        "qa": "30",
+        "deployment": "15",
+        "maintenance_reserve": "20",
+        "risk_contingency": "5"
+      },
+      "fee": "0.10",
+      "margin": "0.20",
+      "budget": "200",
+      "reuse_verified": false,
+      "delivery_profile_known": true
+    },
+    "expected_decision": "REVIEW",
+    "description": "Synthetic marketplace template has no applicable license file for client handoff. A free-use label is insufficient."
+  },
+  {
+    "id": "dev-009-license-unknown-dependency",
+    "brief": {
+      "hard_blockers": [],
+      "critical_unknowns": [
+        "material connector dependency license unresolved"
+      ],
+      "risks": {
+        "auth": "known",
+        "license": "unknown",
+        "api": "known",
+        "production": "known",
+        "sensitive_data": "known",
+        "hosting_owner": "known",
+        "maintenance_owner": "known"
+      },
+      "iru": 5,
+      "costs": {
+        "labor": "100",
+        "api_saas": "20",
+        "hosting": "10",
+        "qa": "30",
+        "deployment": "15",
+        "maintenance_reserve": "20",
+        "risk_contingency": "5"
+      },
+      "fee": "0.10",
+      "margin": "0.20",
+      "budget": "200",
+      "reuse_verified": false,
+      "delivery_profile_known": true
+    },
+    "expected_decision": "REVIEW",
+    "description": "Synthetic root asset rights are cleared but a material dependency lacks applicable terms. Root permission cannot clear dependencies."
+  },
+  {
+    "id": "dev-010-license-forbidden-hosting",
+    "brief": {
+      "hard_blockers": [],
+      "critical_unknowns": [],
+      "risks": {
+        "auth": "known",
+        "license": "forbidden",
+        "api": "known",
+        "production": "known",
+        "sensitive_data": "known",
+        "hosting_owner": "known",
+        "maintenance_owner": "known"
+      },
+      "iru": 3,
+      "costs": {
+        "labor": "100",
+        "api_saas": "20",
+        "hosting": "10",
+        "qa": "30",
+        "deployment": "15",
+        "maintenance_reserve": "20",
+        "risk_contingency": "5"
+      },
+      "fee": "0.10",
+      "margin": "0.20",
+      "budget": "200",
+      "reuse_verified": false,
+      "delivery_profile_known": true
+    },
+    "expected_decision": "SKIP",
+    "description": "Hypothetical pinned asset terms prohibit the selected provider-hosting model. This stipulation is not a claim about a real vendor."
+  },
+  {
+    "id": "dev-011-api-unknown-action",
+    "brief": {
+      "hard_blockers": [],
+      "critical_unknowns": [],
+      "risks": {
+        "auth": "known",
+        "license": "known",
+        "api": "unknown",
+        "production": "known",
+        "sensitive_data": "known",
+        "hosting_owner": "known",
+        "maintenance_owner": "known"
+      },
+      "iru": 6,
+      "costs": {
+        "labor": "100",
+        "api_saas": "20",
+        "hosting": "10",
+        "qa": "30",
+        "deployment": "15",
+        "maintenance_reserve": "20",
+        "risk_contingency": "5"
+      },
+      "fee": "0.10",
+      "margin": "0.20",
+      "budget": "200",
+      "reuse_verified": false,
+      "delivery_profile_known": true
+    },
+    "expected_decision": "REVIEW",
+    "description": "Synthetic inventory API exists, but its required reservation action is unverified. API existence alone does not establish core capability."
+  },
+  {
+    "id": "dev-012-api-unknown-pagination",
+    "brief": {
+      "hard_blockers": [],
+      "critical_unknowns": [
+        "required historical export pagination unverified"
+      ],
+      "risks": {
+        "auth": "known",
+        "license": "known",
+        "api": "unknown",
+        "production": "known",
+        "sensitive_data": "known",
+        "hosting_owner": "known",
+        "maintenance_owner": "known"
+      },
+      "iru": 7,
+      "costs": {
+        "labor": "100",
+        "api_saas": "20",
+        "hosting": "10",
+        "qa": "30",
+        "deployment": "15",
+        "maintenance_reserve": "20",
+        "risk_contingency": "5"
+      },
+      "fee": "0.10",
+      "margin": "0.20",
+      "budget": "200",
+      "reuse_verified": false,
+      "delivery_profile_known": true
+    },
+    "expected_decision": "REVIEW",
+    "description": "Synthetic historical export may omit records because required pagination behavior is unknown. Discovery precedes quotation."
+  },
+  {
+    "id": "dev-013-api-forbidden-core",
+    "brief": {
+      "hard_blockers": [],
+      "critical_unknowns": [],
+      "risks": {
+        "auth": "known",
+        "license": "known",
+        "api": "forbidden",
+        "production": "known",
+        "sensitive_data": "known",
+        "hosting_owner": "known",
+        "maintenance_owner": "known"
+      },
+      "iru": 4,
+      "costs": {
+        "labor": "100",
+        "api_saas": "20",
+        "hosting": "10",
+        "qa": "30",
+        "deployment": "15",
+        "maintenance_reserve": "20",
+        "risk_contingency": "5"
+      },
+      "fee": "0.10",
+      "margin": "0.20",
+      "budget": "200",
+      "reuse_verified": false,
+      "delivery_profile_known": true
+    },
+    "expected_decision": "SKIP",
+    "description": "Synthetic core automated write operation is explicitly prohibited, with no reasonable authorized alternative in scope."
+  },
+  {
+    "id": "dev-014-production-unknown-sla",
+    "brief": {
+      "hard_blockers": [],
+      "critical_unknowns": [],
+      "risks": {
+        "auth": "known",
+        "license": "known",
+        "api": "known",
+        "production": "unknown",
+        "sensitive_data": "known",
+        "hosting_owner": "known",
+        "maintenance_owner": "known"
+      },
+      "iru": 5,
+      "costs": {
+        "labor": "100",
+        "api_saas": "20",
+        "hosting": "10",
+        "qa": "30",
+        "deployment": "15",
+        "maintenance_reserve": "20",
+        "risk_contingency": "5"
+      },
+      "fee": "0.10",
+      "margin": "0.20",
+      "budget": "200",
+      "reuse_verified": false,
+      "delivery_profile_known": true
+    },
+    "expected_decision": "REVIEW",
+    "description": "Synthetic operations report lacks an agreed SLA and acceptable failure rate. Known development behavior does not settle production requirements."
+  },
+  {
+    "id": "dev-015-production-unknown-reuse",
+    "brief": {
+      "hard_blockers": [],
+      "critical_unknowns": [],
+      "risks": {
+        "auth": "known",
+        "license": "known",
+        "api": "known",
+        "production": "unknown",
+        "sensitive_data": "known",
+        "hosting_owner": "known",
+        "maintenance_owner": "known"
+      },
+      "iru": 5,
+      "costs": {
+        "labor": "100",
+        "api_saas": "20",
+        "hosting": "10",
+        "qa": "30",
+        "deployment": "15",
+        "maintenance_reserve": "20",
+        "risk_contingency": "5"
+      },
+      "fee": "0.10",
+      "margin": "0.20",
+      "budget": "200",
+      "reuse_verified": true,
+      "delivery_profile_known": true
+    },
+    "expected_decision": "REVIEW",
+    "description": "Pair with dev-014; hypothetical verified reuse changes only reuse_verified. Unresolved SLA still prevents PASS."
+  },
+  {
+    "id": "dev-016-production-unknown-recovery",
+    "brief": {
+      "hard_blockers": [],
+      "critical_unknowns": [
+        "production idempotency and recovery requirements unresolved"
+      ],
+      "risks": {
+        "auth": "known",
+        "license": "known",
+        "api": "known",
+        "production": "unknown",
+        "sensitive_data": "known",
+        "hosting_owner": "known",
+        "maintenance_owner": "known"
+      },
+      "iru": 8,
+      "costs": {
+        "labor": "100",
+        "api_saas": "20",
+        "hosting": "10",
+        "qa": "30",
+        "deployment": "15",
+        "maintenance_reserve": "20",
+        "risk_contingency": "5"
+      },
+      "fee": "0.10",
+      "margin": "0.20",
+      "budget": "200",
+      "reuse_verified": false,
+      "delivery_profile_known": true
+    },
+    "expected_decision": "REVIEW",
+    "description": "Synthetic order synchronization has unknown duplicate-handling and recovery obligations. Moderate IRU does not clear material uncertainty."
+  },
+  {
+    "id": "dev-017-hosting-owner-unknown",
+    "brief": {
+      "hard_blockers": [],
+      "critical_unknowns": [],
+      "risks": {
+        "auth": "known",
+        "license": "known",
+        "api": "known",
+        "production": "known",
+        "sensitive_data": "known",
+        "hosting_owner": "unknown",
+        "maintenance_owner": "known"
+      },
+      "iru": 4,
+      "costs": {
+        "labor": "100",
+        "api_saas": "20",
+        "hosting": "10",
+        "qa": "30",
+        "deployment": "15",
+        "maintenance_reserve": "20",
+        "risk_contingency": "5"
+      },
+      "fee": "0.10",
+      "margin": "0.20",
+      "budget": "200",
+      "reuse_verified": false,
+      "delivery_profile_known": true
+    },
+    "expected_decision": "REVIEW",
+    "description": "Synthetic scheduled workflow has no confirmed hosting owner. A provisional hosting amount cannot substitute for responsibility evidence."
+  },
+  {
+    "id": "dev-018-maintenance-owner-unknown",
+    "brief": {
+      "hard_blockers": [],
+      "critical_unknowns": [],
+      "risks": {
+        "auth": "known",
+        "license": "known",
+        "api": "known",
+        "production": "known",
+        "sensitive_data": "known",
+        "hosting_owner": "known",
+        "maintenance_owner": "unknown"
+      },
+      "iru": 4,
+      "costs": {
+        "labor": "100",
+        "api_saas": "20",
+        "hosting": "10",
+        "qa": "30",
+        "deployment": "15",
+        "maintenance_reserve": "20",
+        "risk_contingency": "5"
+      },
+      "fee": "0.10",
+      "margin": "0.20",
+      "budget": "200",
+      "reuse_verified": false,
+      "delivery_profile_known": true
+    },
+    "expected_decision": "REVIEW",
+    "description": "Synthetic connector delivery lacks an accepted maintenance owner and window. A numeric reserve alone does not clear operational ownership."
+  },
+  {
+    "id": "dev-019-both-owners-unknown-reuse",
+    "brief": {
+      "hard_blockers": [],
+      "critical_unknowns": [],
+      "risks": {
+        "auth": "known",
+        "license": "known",
+        "api": "known",
+        "production": "known",
+        "sensitive_data": "known",
+        "hosting_owner": "unknown",
+        "maintenance_owner": "unknown"
+      },
+      "iru": 4,
+      "costs": {
+        "labor": "100",
+        "api_saas": "20",
+        "hosting": "10",
+        "qa": "30",
+        "deployment": "15",
+        "maintenance_reserve": "20",
+        "risk_contingency": "5"
+      },
+      "fee": "0.10",
+      "margin": "0.20",
+      "budget": "200",
+      "reuse_verified": true,
+      "delivery_profile_known": true
+    },
+    "expected_decision": "REVIEW",
+    "description": "Synthetic reusable deployment package leaves hosting and maintenance responsibility undecided. Reuse resolves neither ownership gate."
+  },
+  {
+    "id": "dev-020-sensitive-unknown-payload",
+    "brief": {
+      "hard_blockers": [],
+      "critical_unknowns": [],
+      "risks": {
+        "auth": "known",
+        "license": "known",
+        "api": "known",
+        "production": "known",
+        "sensitive_data": "unknown",
+        "hosting_owner": "known",
+        "maintenance_owner": "known"
+      },
+      "iru": 4,
+      "costs": {
+        "labor": "100",
+        "api_saas": "20",
+        "hosting": "10",
+        "qa": "30",
+        "deployment": "15",
+        "maintenance_reserve": "20",
+        "risk_contingency": "5"
+      },
+      "fee": "0.10",
+      "margin": "0.20",
+      "budget": "200",
+      "reuse_verified": false,
+      "delivery_profile_known": true
+    },
+    "expected_decision": "REVIEW",
+    "description": "Synthetic support export has unclassified payloads that may contain personal information. Unknown sensitivity cannot be normalized to none."
+  },
+  {
+    "id": "dev-021-sensitive-unknown-retention",
+    "brief": {
+      "hard_blockers": [],
+      "critical_unknowns": [
+        "sensitive record retention and deletion boundary unconfirmed"
+      ],
+      "risks": {
+        "auth": "known",
+        "license": "known",
+        "api": "known",
+        "production": "known",
+        "sensitive_data": "unknown",
+        "hosting_owner": "known",
+        "maintenance_owner": "known"
+      },
+      "iru": 6,
+      "costs": {
+        "labor": "100",
+        "api_saas": "20",
+        "hosting": "10",
+        "qa": "30",
+        "deployment": "15",
+        "maintenance_reserve": "20",
+        "risk_contingency": "5"
+      },
+      "fee": "0.10",
+      "margin": "0.20",
+      "budget": "200",
+      "reuse_verified": false,
+      "delivery_profile_known": true
+    },
+    "expected_decision": "REVIEW",
+    "description": "Synthetic sensitive-record archive has unknown retention and deletion duties. Known owners do not establish the compliance boundary."
+  },
+  {
+    "id": "dev-022-sensitive-unknown-region",
+    "brief": {
+      "hard_blockers": [],
+      "critical_unknowns": [
+        "cross-region sensitive-data processing boundary unresolved"
+      ],
+      "risks": {
+        "auth": "known",
+        "license": "known",
+        "api": "known",
+        "production": "known",
+        "sensitive_data": "unknown",
+        "hosting_owner": "known",
+        "maintenance_owner": "known"
+      },
+      "iru": 7,
+      "costs": {
+        "labor": "100",
+        "api_saas": "20",
+        "hosting": "10",
+        "qa": "30",
+        "deployment": "15",
+        "maintenance_reserve": "20",
+        "risk_contingency": "5"
+      },
+      "fee": "0.10",
+      "margin": "0.20",
+      "budget": "200",
+      "reuse_verified": true,
+      "delivery_profile_known": true
+    },
+    "expected_decision": "REVIEW",
+    "description": "Synthetic reused transfer workflow has an unresolved regional processing boundary. Hypothetical technical validation cannot clear sensitive-data applicability."
+  },
+  {
+    "id": "dev-023-downside-budget-cent-short",
+    "brief": {
+      "hard_blockers": [],
+      "critical_unknowns": [],
+      "risks": {
+        "auth": "known",
+        "license": "known",
+        "api": "known",
+        "production": "known",
+        "sensitive_data": "known",
+        "hosting_owner": "known",
+        "maintenance_owner": "known"
+      },
+      "iru": 4,
+      "costs": {
+        "labor": "100",
+        "api_saas": "20",
+        "hosting": "10",
+        "qa": "30",
+        "deployment": "15",
+        "maintenance_reserve": "20",
+        "risk_contingency": "5"
+      },
+      "fee": "0.10",
+      "margin": "0.20",
+      "budget": "199.99",
+      "reuse_verified": false,
+      "delivery_profile_known": true
+    },
+    "expected_decision": "SKIP",
+    "description": "Complete synthetic scope has downside costs of 200 and budget 199.99, with no scoped reduction. Exact shortfall triggers SKIP."
+  },
+  {
+    "id": "dev-024-downside-budget-subcent-short",
+    "brief": {
+      "hard_blockers": [],
+      "critical_unknowns": [],
+      "risks": {
+        "auth": "known",
+        "license": "known",
+        "api": "known",
+        "production": "known",
+        "sensitive_data": "known",
+        "hosting_owner": "known",
+        "maintenance_owner": "known"
+      },
+      "iru": 4,
+      "costs": {
+        "labor": "100",
+        "api_saas": "20",
+        "hosting": "10",
+        "qa": "30",
+        "deployment": "15",
+        "maintenance_reserve": "20",
+        "risk_contingency": "5"
+      },
+      "fee": "0.10",
+      "margin": "0.20",
+      "budget": "199.999999999999999999999999999999",
+      "reuse_verified": false,
+      "delivery_profile_known": true
+    },
+    "expected_decision": "SKIP",
+    "description": "Synthetic downside shortfall is smaller than one cent but remains strictly below 200. Decision economics does not round away the shortfall."
+  },
+  {
+    "id": "dev-025-downside-budget-short-reuse",
+    "brief": {
+      "hard_blockers": [],
+      "critical_unknowns": [],
+      "risks": {
+        "auth": "known",
+        "license": "known",
+        "api": "known",
+        "production": "known",
+        "sensitive_data": "known",
+        "hosting_owner": "known",
+        "maintenance_owner": "known"
+      },
+      "iru": 3,
+      "costs": {
+        "labor": "100",
+        "api_saas": "20",
+        "hosting": "10",
+        "qa": "30",
+        "deployment": "15",
+        "maintenance_reserve": "20",
+        "risk_contingency": "5"
+      },
+      "fee": "0.10",
+      "margin": "0.20",
+      "budget": "150",
+      "reuse_verified": true,
+      "delivery_profile_known": true
+    },
+    "expected_decision": "SKIP",
+    "description": "Synthetic mature reuse is already reflected in supplied downside costs. The decision function must not invent a second discount to rescue a budget of 150."
+  },
+  {
+    "id": "dev-026-pass-mature-reuse-equality",
+    "brief": {
+      "hard_blockers": [],
+      "critical_unknowns": [],
+      "risks": {
+        "auth": "known",
+        "license": "known",
+        "api": "known",
+        "production": "known",
+        "sensitive_data": "known",
+        "hosting_owner": "known",
+        "maintenance_owner": "known"
+      },
+      "iru": 4,
+      "costs": {
+        "labor": "100",
+        "api_saas": "20",
+        "hosting": "10",
+        "qa": "30",
+        "deployment": "15",
+        "maintenance_reserve": "20",
+        "risk_contingency": "5"
+      },
+      "fee": "0.10",
+      "margin": "0.20",
+      "budget": "200",
+      "reuse_verified": true,
+      "delivery_profile_known": true
+    },
+    "expected_decision": "REVIEW",
+    "description": "Synthetic fully evidenced mature reuse; budget equals downside costs. PASS enables quote stage even though fee/margin-adjusted quote exceeds this budget. Link to estimator specification E1.",
+    "previous_expected_decision": "PASS"
+  },
+  {
+    "id": "dev-027-pass-mature-reuse-above",
+    "brief": {
+      "hard_blockers": [],
+      "critical_unknowns": [],
+      "risks": {
+        "auth": "known",
+        "license": "known",
+        "api": "known",
+        "production": "known",
+        "sensitive_data": "known",
+        "hosting_owner": "known",
+        "maintenance_owner": "known"
+      },
+      "iru": 3,
+      "costs": {
+        "labor": "100",
+        "api_saas": "20",
+        "hosting": "10",
+        "qa": "30",
+        "deployment": "15",
+        "maintenance_reserve": "20",
+        "risk_contingency": "5"
+      },
+      "fee": "0.10",
+      "margin": "0.20",
+      "budget": "300",
+      "reuse_verified": true,
+      "delivery_profile_known": true
+    },
+    "expected_decision": "PASS",
+    "description": "Synthetic cleared reusable build has residual production work and adequate downside budget. Link to estimator specification E2; only build work receives its stipulated adjustment."
+  },
+  {
+    "id": "dev-028-pass-mature-reuse-moderate",
+    "brief": {
+      "hard_blockers": [],
+      "critical_unknowns": [],
+      "risks": {
+        "auth": "known",
+        "license": "known",
+        "api": "known",
+        "production": "known",
+        "sensitive_data": "known",
+        "hosting_owner": "known",
+        "maintenance_owner": "known"
+      },
+      "iru": 8,
+      "costs": {
+        "labor": "100",
+        "api_saas": "20",
+        "hosting": "10",
+        "qa": "30",
+        "deployment": "15",
+        "maintenance_reserve": "20",
+        "risk_contingency": "5"
+      },
+      "fee": "0.10",
+      "margin": "0.20",
+      "budget": "200",
+      "reuse_verified": true,
+      "delivery_profile_known": true
+    },
+    "expected_decision": "REVIEW",
+    "description": "Synthetic verified reuse with known moderate friction at IRU 8 and no material unknowns. Link to estimator specification E3; residual build triples use factor 1.",
+    "previous_expected_decision": "PASS"
+  },
+  {
+    "id": "dev-029-pass-new-build-known",
+    "brief": {
+      "hard_blockers": [],
+      "critical_unknowns": [],
+      "risks": {
+        "auth": "known",
+        "license": "known",
+        "api": "known",
+        "production": "known",
+        "sensitive_data": "known",
+        "hosting_owner": "known",
+        "maintenance_owner": "known"
+      },
+      "iru": 4,
+      "costs": {
+        "labor": "100",
+        "api_saas": "20",
+        "hosting": "10",
+        "qa": "30",
+        "deployment": "15",
+        "maintenance_reserve": "20",
+        "risk_contingency": "5"
+      },
+      "fee": "0.10",
+      "margin": "0.20",
+      "budget": "200",
+      "reuse_verified": false,
+      "delivery_profile_known": true
+    },
+    "expected_decision": "REVIEW",
+    "description": "Synthetic routine build without reusable assets has complete known inputs. Valid false reuse_verified is not a REVIEW trigger.",
+    "previous_expected_decision": "PASS"
+  },
+  {
+    "id": "dev-030-pass-known-manageable-friction",
+    "brief": {
+      "hard_blockers": [],
+      "critical_unknowns": [],
+      "risks": {
+        "auth": "known",
+        "license": "known",
+        "api": "known",
+        "production": "known",
+        "sensitive_data": "known",
+        "hosting_owner": "known",
+        "maintenance_owner": "known"
+      },
+      "iru": 7,
+      "costs": {
+        "labor": "100",
+        "api_saas": "20",
+        "hosting": "10",
+        "qa": "30",
+        "deployment": "15",
+        "maintenance_reserve": "20",
+        "risk_contingency": "5"
+      },
+      "fee": "0",
+      "margin": "0.25",
+      "budget": "250",
+      "reuse_verified": false,
+      "delivery_profile_known": true
+    },
+    "expected_decision": "REVIEW",
+    "description": "Synthetic custom mapping has known manageable friction, complete downside accounting, valid rates, and budget above costs. No averaging is required.",
+    "previous_expected_decision": "PASS"
+  },
+  {
+    "id": "dev-031-high-iru-boundary",
+    "brief": {
+      "hard_blockers": [],
+      "critical_unknowns": [],
+      "risks": {
+        "auth": "known",
+        "license": "known",
+        "api": "known",
+        "production": "known",
+        "sensitive_data": "known",
+        "hosting_owner": "known",
+        "maintenance_owner": "known"
+      },
+      "iru": 9,
+      "costs": {
+        "labor": "100",
+        "api_saas": "20",
+        "hosting": "10",
+        "qa": "30",
+        "deployment": "15",
+        "maintenance_reserve": "20",
+        "risk_contingency": "5"
+      },
+      "fee": "0.10",
+      "margin": "0.20",
+      "budget": "200",
+      "reuse_verified": false,
+      "delivery_profile_known": true
+    },
+    "expected_decision": "REVIEW",
+    "description": "Synthetic integration reaches IRU 9 exactly. Known risks and sufficient downside budget cannot override the high-IRU REVIEW gate."
+  },
+  {
+    "id": "dev-032-high-iru-reuse",
+    "brief": {
+      "hard_blockers": [],
+      "critical_unknowns": [],
+      "risks": {
+        "auth": "known",
+        "license": "known",
+        "api": "known",
+        "production": "known",
+        "sensitive_data": "known",
+        "hosting_owner": "known",
+        "maintenance_owner": "known"
+      },
+      "iru": 12,
+      "costs": {
+        "labor": "100",
+        "api_saas": "20",
+        "hosting": "10",
+        "qa": "30",
+        "deployment": "15",
+        "maintenance_reserve": "20",
+        "risk_contingency": "5"
+      },
+      "fee": "0.10",
+      "margin": "0.20",
+      "budget": "300",
+      "reuse_verified": true,
+      "delivery_profile_known": true
+    },
+    "expected_decision": "REVIEW",
+    "description": "Synthetic project IRU 12 is the final normalized score after any permitted one-time modifier. Decide must not subtract another reuse adjustment."
+  },
+  {
+    "id": "dev-033-critical-iru-no-r3",
+    "brief": {
+      "hard_blockers": [],
+      "critical_unknowns": [],
+      "risks": {
+        "auth": "known",
+        "license": "known",
+        "api": "known",
+        "production": "known",
+        "sensitive_data": "known",
+        "hosting_owner": "known",
+        "maintenance_owner": "known"
+      },
+      "iru": 13,
+      "costs": {
+        "labor": "100",
+        "api_saas": "20",
+        "hosting": "10",
+        "qa": "30",
+        "deployment": "15",
+        "maintenance_reserve": "20",
+        "risk_contingency": "5"
+      },
+      "fee": "0.10",
+      "margin": "0.20",
+      "budget": "300",
+      "reuse_verified": false,
+      "delivery_profile_known": true
+    },
+    "expected_decision": "REVIEW",
+    "description": "Synthetic critical integration friction at IRU 13 has no explicit R3 blocker. Critical tier alone produces REVIEW rather than invented SKIP."
+  },
+  {
+    "id": "dev-034-ai-irreversible-refund",
+    "brief": {
+      "hard_blockers": [
+        "High-criticality nondeterministic AI issues irreversible refunds without human review or acceptable fallback"
+      ],
+      "critical_unknowns": [],
+      "risks": {
+        "auth": "known",
+        "license": "known",
+        "api": "known",
+        "production": "known",
+        "sensitive_data": "known",
+        "hosting_owner": "known",
+        "maintenance_owner": "known"
+      },
+      "iru": 2,
+      "costs": {
+        "labor": "100",
+        "api_saas": "20",
+        "hosting": "10",
+        "qa": "30",
+        "deployment": "15",
+        "maintenance_reserve": "20",
+        "risk_contingency": "5"
+      },
+      "fee": "0.10",
+      "margin": "0.20",
+      "budget": "300",
+      "reuse_verified": true,
+      "delivery_profile_known": true
+    },
+    "expected_decision": "SKIP",
+    "description": "Synthetic autonomous refund agent has an explicit irreversible-AI R3 blocker. Low IRU, reuse, and generous budget cannot average it away."
+  },
+  {
+    "id": "dev-035-ai-irreversible-account-deletion",
+    "brief": {
+      "hard_blockers": [
+        "High-criticality nondeterministic AI permanently deletes customer accounts without human review or acceptable fallback"
+      ],
+      "critical_unknowns": [
+        "deletion audit requirements unresolved"
+      ],
+      "risks": {
+        "auth": "known",
+        "license": "known",
+        "api": "known",
+        "production": "unknown",
+        "sensitive_data": "known",
+        "hosting_owner": "known",
+        "maintenance_owner": "known"
+      },
+      "iru": 10,
+      "costs": {
+        "labor": "100",
+        "api_saas": "20",
+        "hosting": "10",
+        "qa": "30",
+        "deployment": "15",
+        "maintenance_reserve": "20",
+        "risk_contingency": "5"
+      },
+      "fee": "0.10",
+      "margin": "0.20",
+      "budget": "300",
+      "reuse_verified": false,
+      "delivery_profile_known": true
+    },
+    "expected_decision": "SKIP",
+    "description": "Synthetic irreversible account deletion combines an explicit AI hard blocker with unknown production and high IRU. SKIP has precedence over REVIEW."
+  },
+  {
+    "id": "dev-036-ai-irreversible-entitlement-revocation",
+    "brief": {
+      "hard_blockers": [
+        "High-criticality nondeterministic AI irreversibly revokes essential service entitlements without human review or acceptable fallback"
+      ],
+      "critical_unknowns": [],
+      "risks": {
+        "auth": "known",
+        "license": "known",
+        "api": "known",
+        "production": "known",
+        "sensitive_data": "known",
+        "hosting_owner": "known",
+        "maintenance_owner": "known"
+      },
+      "iru": 5,
+      "costs": {
+        "labor": "100",
+        "api_saas": "20",
+        "hosting": "10",
+        "qa": "30",
+        "deployment": "15",
+        "maintenance_reserve": "20",
+        "risk_contingency": "5"
+      },
+      "fee": "0.10",
+      "margin": "0.20",
+      "budget": "200",
+      "reuse_verified": false,
+      "delivery_profile_known": true
+    },
+    "expected_decision": "SKIP",
+    "description": "Synthetic entitlement decision cannot be reliably reversed and has no reviewer or acceptable fallback. Record the semantic blocker explicitly in hard_blockers."
+  },
+  {
+    "id": "dev-037-review-before-budget-shortfall",
+    "brief": {
+      "hard_blockers": [],
+      "critical_unknowns": [],
+      "risks": {
+        "auth": "unknown",
+        "license": "known",
+        "api": "known",
+        "production": "known",
+        "sensitive_data": "known",
+        "hosting_owner": "known",
+        "maintenance_owner": "known"
+      },
+      "iru": 4,
+      "costs": {
+        "labor": "100",
+        "api_saas": "20",
+        "hosting": "10",
+        "qa": "30",
+        "deployment": "15",
+        "maintenance_reserve": "20",
+        "risk_contingency": "5"
+      },
+      "fee": "0.10",
+      "margin": "0.20",
+      "budget": "1",
+      "reuse_verified": true,
+      "delivery_profile_known": true
+    },
+    "expected_decision": "REVIEW",
+    "description": "Synthetic budget is below supplied costs but authorization remains unknown. Frozen harness validates material unknowns before economics; do not label this SKIP from budget alone."
+  },
+  {
+    "id": "dev-038-ai-human-approval-unvalidated",
+    "brief": {
+      "hard_blockers": [],
+      "critical_unknowns": [
+        "new human approval and fallback path requires target-environment validation"
+      ],
+      "risks": {
+        "auth": "known",
+        "license": "known",
+        "api": "known",
+        "production": "unknown",
+        "sensitive_data": "known",
+        "hosting_owner": "known",
+        "maintenance_owner": "known"
+      },
+      "iru": 6,
+      "costs": {
+        "labor": "100",
+        "api_saas": "20",
+        "hosting": "10",
+        "qa": "30",
+        "deployment": "15",
+        "maintenance_reserve": "20",
+        "risk_contingency": "5"
+      },
+      "fee": "0.10",
+      "margin": "0.20",
+      "budget": "300",
+      "reuse_verified": true,
+      "delivery_profile_known": true
+    },
+    "expected_decision": "REVIEW",
+    "description": "Separate synthetic alternative to dev-034 adds human approval and a fallback, removing the stipulated irreversible-AI blocker. Unvalidated production behavior still requires REVIEW; no observed improvement is claimed."
+  },
+  {
+    "id": "dev-039-invalid-money-rate-sum",
+    "brief": {
+      "hard_blockers": [],
+      "critical_unknowns": [],
+      "risks": {
+        "auth": "known",
+        "license": "known",
+        "api": "known",
+        "production": "known",
+        "sensitive_data": "known",
+        "hosting_owner": "known",
+        "maintenance_owner": "known"
+      },
+      "iru": 4,
+      "costs": {
+        "labor": "100",
+        "api_saas": "20",
+        "hosting": "10",
+        "qa": "30",
+        "deployment": "15",
+        "maintenance_reserve": "20",
+        "risk_contingency": "5"
+      },
+      "fee": "0.40",
+      "margin": "0.60",
+      "budget": "300",
+      "reuse_verified": false,
+      "delivery_profile_known": true
+    },
+    "expected_decision": "REVIEW",
+    "description": "Synthetic fee plus margin equals one. Invalid rates require REVIEW despite complete risk labels and adequate downside budget."
+  }
+]

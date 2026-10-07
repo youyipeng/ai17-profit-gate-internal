@@ -231,10 +231,10 @@ class CodexModel:
                 'Ordinary uncertainty in a product brief means the PRODUCT decides REVIEW; it is not a blocker to authoring internal rules. '
                 'Never fabricate tests, outcomes, sources, customer actuals or improvement.\nSTEP: '+json.dumps(step)+'\nCONTEXT:\n'+context)
         if repair: prompt+='\nValidation failed: '+repair+'. Correct this step only.'
-        if step['id']=='baseline-comparison-v01':
+        if step['id'].startswith('baseline-comparison-'):
             prompt=('Return JSON matching output schema. Predict decisions for the following normalized automation project briefs '
                     'using unaided general judgment. Do not use any tools or lookup product rules. Do not claim measured performance. '
-                    'Only allowed files: benchmarks/raw-model.json and specs/baseline-protocol.md. '+step['instruction']+'\nBRIEFS:\n'+context)
+                    'Only allowed files: '+', '.join(step['paths'])+'. '+step['instruction']+'\nBRIEFS:\n'+context)
         inference=self.runtime/'inference'
         inference.mkdir(exist_ok=True)
         binary=self.config['codex_binary']
@@ -248,7 +248,7 @@ class CodexModel:
         cmd=[binary,'exec','--ignore-user-config','--ignore-rules','--ephemeral','--skip-git-repo-check',
              '-C',str(inference),'-s','read-only','--json','--color','never','--output-schema',str(self.root/'config/result-schema.json'),
              '-o',str(output),'-c','approval_policy="never"','-c','mcp_servers={}',
-             '-c','web_search="'+('disabled' if step['id']=='baseline-comparison-v01' else 'live')+'"']
+             '-c','web_search="'+('disabled' if step['id'].startswith('baseline-comparison-') else 'live')+'"']
         for feature in ('apps','plugins','shell_tool','unified_exec','multi_agent','browser_use','computer_use','image_generation','view_image','workspace_dependencies','skill_search','sleep_tool'):
             cmd+=['-c','features.'+feature+'=false']
         cmd+=['-']
@@ -361,16 +361,17 @@ class Worker:
 
     def context(self,cp,head,step):
         paths=[p for x in cp['completed'] for p in x['hashes']]
-        if step['id']=='baseline-comparison-v01':
-            holdout=json.loads(self.store.files(['benchmarks/holdout.json'],head)['benchmarks/holdout.json'])
-            return json.dumps([{'id':x['id'],'brief':x['brief'],'description':x['description']} for x in holdout])
-        if step['id']=='holdout-v01':
-            paths=['specs/benchmark-harness.md','specs/input-schema-v0.1.md','specs/risk-rubric-iru-v0.1.md']
+        if step['id'].startswith('baseline-comparison-'):
+            holdout_path=step.get('holdout_path','benchmarks/holdout.json')
+            holdout=json.loads(self.store.files([holdout_path],head)[holdout_path])
+            return json.dumps([{'id':x['id'],'brief':x['brief']} for x in holdout])
+        if step['id'].startswith('holdout-'):
+            paths=step.get('context_paths',['specs/benchmark-harness.md','specs/input-schema-v0.1.md','specs/risk-rubric-iru-v0.1.md'])
         else: paths+=['specs/input-schema-v0.1.md','specs/risk-rubric-iru-v0.1.md']
         files=self.store.files(list(dict.fromkeys(paths)),head)
-        for item in cp['completed']:
-            for path,h in item['hashes'].items():
-                if path in files and digest(files[path])!=h: raise Gate('ARTIFACT_HASH_MISMATCH')
+        latest={p:h for item in cp['completed'] for p,h in item['hashes'].items()}
+        for path,h in latest.items():
+            if path in files and digest(files[path])!=h: raise Gate('ARTIFACT_HASH_MISMATCH')
         return json.dumps(files,ensure_ascii=False)
 
     def one(self,resume=False):
@@ -418,6 +419,12 @@ class Worker:
         receipt_path='runtime/receipts/'+step['id']+'.json'
         receipts=json.dumps({'step':step['id'],'receipt':receipt,'validation':validation},indent=2)+'\n'
         published=dict(files); published[receipt_path]=receipts
+        if validation.get('release_gate_passed') is False:
+            cp.setdefault('experiments',[]).append({'id':step['id'],'at':now(),'hashes':{p:digest(s) for p,s in published.items()},'validation':validation})
+            cp.update(status='BLOCKED',blocker='BENCHMARK_GATE_FAILED_BASELINE',generation=cp['generation']+1,updated_at=now())
+            self.store.publish(head,published,cp); self.update_health(cp)
+            (self.runtime/'checkpoint.json').write_text(json.dumps(cp,indent=2),encoding='utf-8')
+            return False
         cp['completed'].append({'id':step['id'],'at':now(),'hashes':{p:digest(s) for p,s in published.items()},'validation':validation})
         cp.update(next_step=cp['next_step']+1,status='READY',blocker=None,generation=cp['generation']+1,updated_at=now())
         if cp['next_step'] in (2,4,7):

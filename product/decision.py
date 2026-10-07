@@ -40,7 +40,7 @@ def _context(values):
     lowest = min([0] + [value.as_tuple().exponent for value in nonzero])
     highest = max([0] + [value.adjusted() for value in nonzero])
     return decimal.Context(
-        prec=max(28, highest - lowest + 20),
+        prec=max(28, 2 * (highest - lowest + 1) + 32),
         rounding=decimal.ROUND_HALF_EVEN,
         Emin=decimal.MIN_EMIN, Emax=decimal.MAX_EMAX, clamp=0,
     )
@@ -143,6 +143,14 @@ def decide(brief):
             downside = sum(amounts, decimal.Decimal('0'))
             if money['budget'] < downside:
                 return _result('SKIP', ['budget: below total downside costs'])
+            denominator = decimal.Decimal('1') - money['fee'] - money['margin']
+            scaled = downside * decimal.Decimal('100')
+            cents = scaled // denominator
+            if cents * denominator < scaled:
+                cents += decimal.Decimal('1')
+            minimum_quote = cents / decimal.Decimal('100')
+            if money['budget'] < minimum_quote:
+                return _result('REVIEW', ['budget: below fee and margin adjusted minimum quote'])
     except (decimal.DecimalException, ValueError, OverflowError):
         return _result('REVIEW', ['money: arithmetic capacity exceeded'])
-    return _result('PASS', ['complete known brief; budget covers downside costs'])
+    return _result('PASS', ['complete known brief; budget covers fee and margin adjusted quote'])

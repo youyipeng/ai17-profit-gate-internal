@@ -1,0 +1,26 @@
+[
+  {
+    "id": "dev-026-pass-mature-reuse-equality",
+    "v01": "PASS",
+    "v02": "REVIEW",
+    "reason": "Budget covers downside costs but not ROUND_UP(sum(costs)/(1-fee-margin), cents)."
+  },
+  {
+    "id": "dev-028-pass-mature-reuse-moderate",
+    "v01": "PASS",
+    "v02": "REVIEW",
+    "reason": "Budget covers downside costs but not ROUND_UP(sum(costs)/(1-fee-margin), cents)."
+  },
+  {
+    "id": "dev-029-pass-new-build-known",
+    "v01": "PASS",
+    "v02": "REVIEW",
+    "reason": "Budget covers downside costs but not ROUND_UP(sum(costs)/(1-fee-margin), cents)."
+  },
+  {
+    "id": "dev-030-pass-known-manageable-friction",
+    "v01": "PASS",
+    "v02": "REVIEW",
+    "reason": "Budget covers downside costs but not ROUND_UP(sum(costs)/(1-fee-margin), cents)."
+  }
+]

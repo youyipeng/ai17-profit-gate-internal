@@ -1,0 +1,22 @@
+{
+  "frozen_at": "2026-10-07T02:15:07.282736Z",
+  "parent_commit": "7e6dac9272c07f3ce1b358556aecbe9407785af3",
+  "candidate_and_runner_hashes": {
+    "engine.py": "0d5ecb028f1e91d77700e9778bd2471d27411eb5478076556bb18f66500bfcdd",
+    "validation.py": "dea1ec782699320524fa8e045a5892a050fe8be51f8b8bcd8e2920cff7208048",
+    "product_checks.py": "f605198c67f7b62f0b90f817871ee9b5eb68bf6f88be1642791e0a33ccf59885",
+    "product/decision.py": "492dead8b68d3d7491926acb5d3a2e1c5ab9f9cd45af50157cc40bd49b831523",
+    "product/profit.py": "724ed85cee15242b290fa2a0fd31d15926badc86cdfba44341b3b9a1b720346f",
+    "product/estimator.py": "54a55f642e3a89133cc29e723c5fdabffe8c0e75d59a088b92abbc1b0d586fac",
+    "specs/decision-contract-v02.md": "7dca69edade519885d2b9864e9000d98ec56eaf63de29bb658a79a2396d99f7f",
+    "config/plan.json": "f023dcf3050aa5aa58e6148872317b24f74b1aff86943556ac9bcc69d6836a14"
+  },
+  "holdout_not_yet_authored": true,
+  "baseline_inputs": [
+    "id",
+    "brief"
+  ],
+  "preserve_v01": true,
+  "threshold_unchanged": true,
+  "no_adaptive_resampling": true
+}

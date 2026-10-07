@@ -101,13 +101,77 @@ def decision_tests(source):
     return 45
 
 
+def contexts():
+    for precision,rounding,traps in [(6,decimal.ROUND_DOWN,[]),(28,decimal.ROUND_HALF_EVEN,[]),(80,decimal.ROUND_UP,[decimal.Inexact,decimal.Rounded])]:
+        context=decimal.Context(prec=precision,rounding=rounding)
+        for signal in context.traps: context.traps[signal]=False
+        for signal in [decimal.InvalidOperation,decimal.DivisionByZero,decimal.Overflow]+traps: context.traps[signal]=True
+        yield context
+
+
 def evaluate(source,cases):
     decide=safe_module(source)['decide']; results=[]
     for case in cases:
-        actual=decide(case['brief'])
+        outputs=[]
+        for ctx in contexts():
+            for _ in range(3):
+                brief=copy.deepcopy(case['brief']); before=copy.deepcopy(brief)
+                with decimal.localcontext(ctx): actual=decide(brief)
+                assert brief==before, 'INPUT_MUTATION'
+                assert set(actual)=={'decision','reasons','quote_allowed'}
+                assert actual['decision'] in ('PASS','REVIEW','SKIP')
+                assert isinstance(actual['quote_allowed'],bool) and actual['quote_allowed']==(actual['decision']=='PASS')
+                assert isinstance(actual['reasons'],list) and actual['reasons'] and all(isinstance(x,str) and x for x in actual['reasons'])
+                outputs.append(actual)
+        assert all(x==outputs[0] for x in outputs), 'UNSTABLE_DECISION'
+        actual=outputs[0]
         results.append({'id':case['id'],'expected':case['expected_decision'],'actual':actual['decision'],
                         'quote_allowed':actual['quote_allowed'],'correct':actual['decision']==case['expected_decision']})
     return results
+
+
+def comparable(value):
+    if isinstance(value,dict): return {k:comparable(v) for k,v in value.items()}
+    return str(value)
+
+
+def assert_oracle(actual,expected,tolerance):
+    if isinstance(expected,dict):
+        assert isinstance(actual,dict) and set(actual)==set(expected)
+        for key in expected: assert_oracle(actual[key],expected[key],tolerance)
+    else:
+        # Independent comparison must not inherit a hostile ambient context.
+        with decimal.localcontext(decimal.Context(prec=200)):
+            assert abs(actual-decimal.Decimal(expected))<=decimal.Decimal(tolerance)
+
+
+def math_suites(files):
+    invocations=0; total=0
+    for module_path,vector_path in [('product/profit.py','benchmarks/profit-vectors.json'),('product/estimator.py','benchmarks/pert-vectors.json')]:
+        if module_path not in files: continue
+        assert vector_path in files, 'MATH_SUITE_MISSING'
+        module=safe_module(files[module_path]);vectors=json.loads(files[vector_path]);assert len(vectors)>=8
+        total+=len(vectors)
+        for vector in vectors:
+            if 'profit' in module_path: fn=module['quote']; kwargs={k:vector[k] for k in ['costs','fee','margin']}
+            else: fn=module[vector['function']];kwargs=vector['kwargs']
+            outputs=[]
+            for ctx in contexts():
+                for _ in range(3):
+                    data=copy.deepcopy(kwargs); before=copy.deepcopy(data);invocations+=1
+                    try:
+                        with decimal.localcontext(ctx): out=fn(**data)
+                    except (ValueError,TypeError,decimal.DecimalException) as error:
+                        assert vector.get('error') is True, vector['id']
+                        out={'error':error.__class__.__name__}
+                    else:
+                        assert vector.get('error') is not True, vector['id']
+                        assert_oracle(out,vector['expected'],vector.get('tolerance','0'))
+                        out=comparable(out)
+                    assert data==before, 'MATH_INPUT_MUTATION'
+                    outputs.append(out)
+            assert all(x==outputs[0] for x in outputs), 'UNSTABLE_MATH'
+    return {'vectors':total,'invocations':invocations,'oracle_failures':0,'inconsistent_outputs':0,'passed':total>=16}
 
 
 def main(payload):
@@ -121,6 +185,7 @@ def main(payload):
                 cases=json.loads(files['benchmarks/'+name+'.json'])
                 predictions=evaluate(files['product/decision.py'],cases)
                 result[name]={'count':len(cases),'correct':sum(x['correct'] for x in predictions),'predictions':predictions}
+    result['math_repeatability']=math_suites(files)
     return result
 
 
