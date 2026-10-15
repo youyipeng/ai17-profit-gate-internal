@@ -1,5 +1,5 @@
 {
-  "observed_at": "2026-10-15T12:31:48.976751Z",
+  "observed_at": "2026-10-15T12:48:44.386974Z",
   "organic_installs": null,
   "sales": null,
   "paid_customer_feedback": null,
@@ -21,8 +21,8 @@
   },
   "public_pages": {
     "github": {
-      "http": 504,
-      "content_verified": false
+      "http": 200,
+      "content_verified": true
     },
     "skills_sh": {
       "http": 200,
