@@ -1,5 +1,5 @@
 {
-  "observed_at": "2026-10-16T07:34:34.973908Z",
+  "observed_at": "2026-10-16T08:29:37.094444Z",
   "organic_installs": null,
   "sales": null,
   "paid_customer_feedback": null,
@@ -14,8 +14,8 @@
       "window": "GitHub 14-day traffic; release checks may be included"
     },
     "clones": {
-      "count": 76,
-      "uniques": 46,
+      "count": 78,
+      "uniques": 48,
       "window": "GitHub 14-day traffic; release checks may be included"
     }
   },
@@ -25,8 +25,8 @@
       "content_verified": true
     },
     "skills_sh": {
-      "http": 403,
-      "content_verified": false
+      "http": 200,
+      "content_verified": true
     },
     "gumroad": {
       "http": 200,
