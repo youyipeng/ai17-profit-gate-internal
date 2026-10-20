@@ -1,5 +1,5 @@
 {
-  "observed_at": "2026-10-20T01:36:30.233662Z",
+  "observed_at": "2026-10-20T01:52:03.298607Z",
   "organic_installs": null,
   "sales": null,
   "paid_customer_feedback": null,
@@ -32,7 +32,8 @@
       "state": "transport_unavailable"
     },
     "gumroad_bundle": {
-      "state": "transport_unavailable"
+      "http": 200,
+      "content_verified": null
     }
   },
   "manual_analytics_blockers": [
