@@ -1,5 +1,5 @@
 {
-  "observed_at": "2026-10-20T08:01:22.810629Z",
+  "observed_at": "2026-10-20T08:35:00.337665Z",
   "organic_installs": null,
   "sales": null,
   "paid_customer_feedback": null,
@@ -9,9 +9,7 @@
     "open_issues": 0,
     "feedback": [],
     "views": {
-      "count": 0,
-      "uniques": 0,
-      "window": "GitHub 14-day traffic; release checks may be included"
+      "state": "analytics_permission_or_transport_blocker"
     },
     "clones": {
       "count": 79,
@@ -29,8 +27,7 @@
       "content_verified": true
     },
     "gumroad": {
-      "http": 200,
-      "content_verified": null
+      "state": "transport_unavailable"
     },
     "gumroad_bundle": {
       "http": 200,
