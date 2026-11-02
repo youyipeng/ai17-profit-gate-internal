@@ -1,5 +1,5 @@
 {
-  "observed_at": "2026-11-02T07:11:33.860238Z",
+  "observed_at": "2026-11-02T08:18:00.429101Z",
   "organic_installs": null,
   "sales": null,
   "paid_customer_feedback": null,
@@ -25,16 +25,15 @@
       "content_verified": true
     },
     "skills_sh": {
-      "http": 403,
-      "content_verified": false
+      "http": 200,
+      "content_verified": true
     },
     "gumroad": {
       "http": 200,
       "content_verified": null
     },
     "gumroad_bundle": {
-      "http": 200,
-      "content_verified": null
+      "state": "transport_unavailable"
     }
   },
   "manual_analytics_blockers": [
