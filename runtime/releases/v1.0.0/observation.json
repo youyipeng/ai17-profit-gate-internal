@@ -1,10 +1,13 @@
 {
-  "observed_at": "2026-11-04T10:21:58.505477Z",
+  "observed_at": "2026-11-04T10:38:34.957341Z",
   "organic_installs": null,
   "sales": null,
   "paid_customer_feedback": null,
   "github": {
-    "state": "api_unavailable",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "feedback": [],
     "views": {
       "count": 0,
       "uniques": 0,
