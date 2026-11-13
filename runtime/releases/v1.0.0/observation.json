@@ -1,5 +1,5 @@
 {
-  "observed_at": "2026-11-13T07:20:20.070526Z",
+  "observed_at": "2026-11-13T08:10:00.757469Z",
   "organic_installs": null,
   "sales": null,
   "paid_customer_feedback": null,
@@ -14,8 +14,8 @@
       "window": "GitHub 14-day traffic; release checks may be included"
     },
     "clones": {
-      "count": 8,
-      "uniques": 6,
+      "count": 12,
+      "uniques": 8,
       "window": "GitHub 14-day traffic; release checks may be included"
     }
   },
