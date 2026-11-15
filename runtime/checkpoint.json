@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generation": 301,
+  "generation": 302,
   "status": "READY",
   "next_step": 10,
   "completed": [
@@ -1589,7 +1589,7 @@
     }
   ],
   "blocker": null,
-  "updated_at": "2026-11-15T01:35:06.481364Z",
+  "updated_at": "2026-11-15T08:23:06.422862Z",
   "linear_outbox": [],
   "public_release_allowed": true,
   "experiments": [
@@ -3310,24 +3310,19 @@
     "acknowledged_at": "2026-10-07T04:11:18.181153Z"
   },
   "post_release_observation": {
-    "observed_at": "2026-11-15T01:34:51.487899Z",
+    "observed_at": "2026-11-15T08:22:12.802241Z",
     "organic_installs": null,
     "sales": null,
     "paid_customer_feedback": null,
     "github": {
-      "stars": 0,
-      "forks": 0,
-      "open_issues": 0,
-      "feedback": [],
+      "state": "api_unavailable",
       "views": {
         "count": 0,
         "uniques": 0,
         "window": "GitHub 14-day traffic; release checks may be included"
       },
       "clones": {
-        "count": 14,
-        "uniques": 10,
-        "window": "GitHub 14-day traffic; release checks may be included"
+        "state": "analytics_permission_or_transport_blocker"
       }
     },
     "public_pages": {
@@ -3336,14 +3331,15 @@
         "content_verified": true
       },
       "skills_sh": {
-        "http": 200,
-        "content_verified": true
+        "state": "transport_unavailable"
       },
       "gumroad": {
-        "state": "transport_unavailable"
+        "http": 200,
+        "content_verified": null
       },
       "gumroad_bundle": {
-        "state": "transport_unavailable"
+        "http": 200,
+        "content_verified": null
       }
     },
     "manual_analytics_blockers": [
@@ -3352,6 +3348,6 @@
       "Gumroad sales analytics has no configured supported account API credential; browser/dashboard review required"
     ],
     "calibration": "No real delivered-project outcomes received. No coefficients changed.",
-    "signature": "efc1b77e4aee54b2fcc68a8e14a2c61588105f4f26bcbd1ed8cb7407d8138eb3"
+    "signature": "77f77ceddc0f7cb688bb846bcb9bc29a43829b024add0b1fb7b2e6bd6791ec10"
   }
 }

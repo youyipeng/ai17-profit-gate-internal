@@ -1,22 +1,17 @@
 {
-  "observed_at": "2026-11-15T01:34:51.487899Z",
+  "observed_at": "2026-11-15T08:22:12.802241Z",
   "organic_installs": null,
   "sales": null,
   "paid_customer_feedback": null,
   "github": {
-    "stars": 0,
-    "forks": 0,
-    "open_issues": 0,
-    "feedback": [],
+    "state": "api_unavailable",
     "views": {
       "count": 0,
       "uniques": 0,
       "window": "GitHub 14-day traffic; release checks may be included"
     },
     "clones": {
-      "count": 14,
-      "uniques": 10,
-      "window": "GitHub 14-day traffic; release checks may be included"
+      "state": "analytics_permission_or_transport_blocker"
     }
   },
   "public_pages": {
@@ -25,14 +20,15 @@
       "content_verified": true
     },
     "skills_sh": {
-      "http": 200,
-      "content_verified": true
+      "state": "transport_unavailable"
     },
     "gumroad": {
-      "state": "transport_unavailable"
+      "http": 200,
+      "content_verified": null
     },
     "gumroad_bundle": {
-      "state": "transport_unavailable"
+      "http": 200,
+      "content_verified": null
     }
   },
   "manual_analytics_blockers": [
