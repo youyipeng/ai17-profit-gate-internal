@@ -1,5 +1,5 @@
 {
-  "observed_at": "2026-11-16T03:03:57.661516Z",
+  "observed_at": "2026-11-16T04:08:39.183289Z",
   "organic_installs": null,
   "sales": null,
   "paid_customer_feedback": null,
@@ -9,18 +9,17 @@
     "open_issues": 0,
     "feedback": [],
     "views": {
-      "state": "analytics_permission_or_transport_blocker"
+      "count": 0,
+      "uniques": 0,
+      "window": "GitHub 14-day traffic; release checks may be included"
     },
     "clones": {
-      "count": 14,
-      "uniques": 10,
-      "window": "GitHub 14-day traffic; release checks may be included"
+      "state": "analytics_permission_or_transport_blocker"
     }
   },
   "public_pages": {
     "github": {
-      "http": 200,
-      "content_verified": true
+      "state": "transport_unavailable"
     },
     "skills_sh": {
       "http": 200,
