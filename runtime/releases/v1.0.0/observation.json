@@ -1,10 +1,13 @@
 {
-  "observed_at": "2026-11-23T07:38:31.335303Z",
+  "observed_at": "2026-11-23T08:16:12.533860Z",
   "organic_installs": null,
   "sales": null,
   "paid_customer_feedback": null,
   "github": {
-    "state": "api_unavailable",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "feedback": [],
     "views": {
       "count": 0,
       "uniques": 0,
@@ -26,10 +29,12 @@
       "content_verified": true
     },
     "gumroad": {
-      "state": "transport_unavailable"
+      "http": 200,
+      "content_verified": null
     },
     "gumroad_bundle": {
-      "state": "transport_unavailable"
+      "http": 200,
+      "content_verified": null
     }
   },
   "manual_analytics_blockers": [
