@@ -1,5 +1,5 @@
 {
-  "observed_at": "2026-11-27T17:58:31.019172Z",
+  "observed_at": "2026-11-27T18:15:30.581831Z",
   "organic_installs": null,
   "sales": null,
   "paid_customer_feedback": null,
@@ -21,12 +21,12 @@
   },
   "public_pages": {
     "github": {
-      "http": 200,
-      "content_verified": true
+      "http": 504,
+      "content_verified": false
     },
     "skills_sh": {
-      "http": 403,
-      "content_verified": false
+      "http": 200,
+      "content_verified": true
     },
     "gumroad": {
       "http": 200,
