@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generation": 560,
+  "generation": 561,
   "status": "READY",
   "next_step": 10,
   "completed": [
@@ -1589,7 +1589,7 @@
     }
   ],
   "blocker": null,
-  "updated_at": "2026-12-02T05:09:08.645931Z",
+  "updated_at": "2026-12-02T05:26:12.016698Z",
   "linear_outbox": [],
   "public_release_allowed": true,
   "experiments": [
@@ -3310,7 +3310,7 @@
     "acknowledged_at": "2026-10-07T04:11:18.181153Z"
   },
   "post_release_observation": {
-    "observed_at": "2026-12-02T05:08:01.373381Z",
+    "observed_at": "2026-12-02T05:25:12.198338Z",
     "organic_installs": null,
     "sales": null,
     "paid_customer_feedback": null,
@@ -3340,10 +3340,12 @@
         "content_verified": false
       },
       "gumroad": {
-        "state": "transport_unavailable"
+        "http": 200,
+        "content_verified": null
       },
       "gumroad_bundle": {
-        "state": "transport_unavailable"
+        "http": 200,
+        "content_verified": null
       }
     },
     "manual_analytics_blockers": [
@@ -3352,6 +3354,6 @@
       "Gumroad sales analytics has no configured supported account API credential; browser/dashboard review required"
     ],
     "calibration": "No real delivered-project outcomes received. No coefficients changed.",
-    "signature": "394b32daabbf50155300ac22d0d42a32dff95bb203203605b7f60dd15a018392"
+    "signature": "add27e6952cff3777014445f2ec1d3579657b070f79ef63a3e6435553dff38ae"
   }
 }
