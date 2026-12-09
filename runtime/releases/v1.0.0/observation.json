@@ -1,13 +1,10 @@
 {
-  "observed_at": "2026-12-09T14:34:48.112325Z",
+  "observed_at": "2026-12-09T14:53:06.817510Z",
   "organic_installs": null,
   "sales": null,
   "paid_customer_feedback": null,
   "github": {
-    "stars": 0,
-    "forks": 0,
-    "open_issues": 0,
-    "feedback": [],
+    "state": "api_unavailable",
     "views": {
       "count": 0,
       "uniques": 0,
@@ -33,8 +30,7 @@
       "content_verified": null
     },
     "gumroad_bundle": {
-      "http": 200,
-      "content_verified": null
+      "state": "transport_unavailable"
     }
   },
   "manual_analytics_blockers": [
