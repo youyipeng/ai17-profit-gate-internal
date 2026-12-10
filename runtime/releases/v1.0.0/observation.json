@@ -1,5 +1,5 @@
 {
-  "observed_at": "2026-12-10T02:46:38.841264Z",
+  "observed_at": "2026-12-10T03:02:37.126960Z",
   "organic_installs": null,
   "sales": null,
   "paid_customer_feedback": null,
@@ -21,10 +21,12 @@
   },
   "public_pages": {
     "github": {
-      "state": "transport_unavailable"
+      "http": 200,
+      "content_verified": true
     },
     "skills_sh": {
-      "state": "transport_unavailable"
+      "http": 200,
+      "content_verified": true
     },
     "gumroad": {
       "state": "transport_unavailable"
