@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generation": 699,
+  "generation": 700,
   "status": "READY",
   "next_step": 10,
   "completed": [
@@ -1589,7 +1589,7 @@
     }
   ],
   "blocker": null,
-  "updated_at": "2026-12-10T07:14:33.664087Z",
+  "updated_at": "2026-12-10T07:32:20.286629Z",
   "linear_outbox": [],
   "public_release_allowed": true,
   "experiments": [
@@ -3310,19 +3310,24 @@
     "acknowledged_at": "2026-10-07T04:11:18.181153Z"
   },
   "post_release_observation": {
-    "observed_at": "2026-12-10T07:13:07.616871Z",
+    "observed_at": "2026-12-10T07:31:06.627351Z",
     "organic_installs": null,
     "sales": null,
     "paid_customer_feedback": null,
     "github": {
-      "state": "api_unavailable",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "feedback": [],
       "views": {
         "count": 0,
         "uniques": 0,
         "window": "GitHub 14-day traffic; release checks may be included"
       },
       "clones": {
-        "state": "analytics_permission_or_transport_blocker"
+        "count": 5,
+        "uniques": 4,
+        "window": "GitHub 14-day traffic; release checks may be included"
       }
     },
     "public_pages": {
@@ -3331,8 +3336,7 @@
         "content_verified": true
       },
       "skills_sh": {
-        "http": 200,
-        "content_verified": true
+        "state": "transport_unavailable"
       },
       "gumroad": {
         "http": 200,
@@ -3349,6 +3353,6 @@
       "Gumroad sales analytics has no configured supported account API credential; browser/dashboard review required"
     ],
     "calibration": "No real delivered-project outcomes received. No coefficients changed.",
-    "signature": "897d18188a08091d2071ae79fca6158a1ac7a45f4829d4f5aca7a86820eb89b5"
+    "signature": "64771c1a81731bc15f98395fd2b613588dc3d2b7a24bacbbf2c3356a358764d1"
   }
 }
